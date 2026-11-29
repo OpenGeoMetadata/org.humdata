@@ -12,13 +12,13 @@
   "id": "c470eff7-fff2-48d6-81e7-df050d7965b2",
   "is_requestdata_type": false,
   "isopen": true,
-  "last_modified": "2026-11-27T11:49:39.447937",
+  "last_modified": "2026-11-28T08:44:10.771511",
   "license_id": "cc-by",
   "license_title": "Creative Commons Attribution International (CC BY)",
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "007a9022-36d4-410c-a346-21770b1b31be",
   "metadata_created": "2026-11-27T11:49:36.552322",
-  "metadata_modified": "2026-11-27T11:49:48.400065",
+  "metadata_modified": "2026-11-28T10:32:50.069746",
   "methodology": "Acute Food Insecurity projections by FEWS NET based on ongoing monitoring of the factors that influence food security – staple food prices, household income, rainfall, crop production, conflict, etc. ",
   "name": "burundi-acute-food-insecurity-classification",
   "notes": "Current (October 2026) food security outcomes and forward-looking analysis representing the most likely food security outcomes for the near term (October 2026 - January 2027) and medium term (February 2027 - May 2027) periods.",
@@ -38,7 +38,7 @@
   },
   "owner_org": "f9695fdf-9252-44e1-b3d5-1d73e669ef5a",
   "package_creator": "hussein_lightwalla",
-  "pageviews_last_14_days": 4,
+  "pageviews_last_14_days": 5,
   "private": false,
   "qa_completed": false,
   "solr_additions": "{\"countries\": [\"Burundi\"]}",
@@ -49,24 +49,6 @@
   "type": "dataset",
   "url": null,
   "version": null,
-  "extras": [
-    {
-      "key": "datacollection_id",
-      "value": "409087"
-    },
-    {
-      "key": "end_date",
-      "value": "2027-05-31"
-    },
-    {
-      "key": "reporting_date",
-      "value": "2026-10-01"
-    },
-    {
-      "key": "start_date",
-      "value": "2026-10-01"
-    }
-  ],
   "groups": [
     {
       "description": "",
@@ -137,11 +119,11 @@
       "description": null,
       "download_url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=CS",
       "format": "PNG",
-      "hash": "",
+      "hash": "4a98a05e921fd79c056b7c03b67a4a79",
       "hdx_rel_url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=CS",
       "id": "177ed5f6-41b1-4ef8-9c82-c027bd38dbfc",
-      "last_modified": "2026-11-27T11:49:36.535737",
-      "metadata_modified": "2026-11-27T11:49:39.448303",
+      "last_modified": "2026-11-28T08:44:10.771511",
+      "metadata_modified": "2026-11-28T10:32:50.101407",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -149,7 +131,7 @@
       "package_id": "c470eff7-fff2-48d6-81e7-df050d7965b2",
       "position": 2,
       "resource_type": null,
-      "size": null,
+      "size": 552421,
       "state": "active",
       "url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=CS",
       "url_type": null
@@ -162,11 +144,11 @@
       "description": null,
       "download_url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=ML1",
       "format": "PNG",
-      "hash": "",
+      "hash": "c18aff9b9194c7a56fb4c76ebdad803b",
       "hdx_rel_url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=ML1",
       "id": "fb0ce739-c340-4175-8100-a4d728620a16",
-      "last_modified": "2026-11-27T11:49:36.536058",
-      "metadata_modified": "2026-11-27T11:49:39.448416",
+      "last_modified": "2026-11-28T08:44:10.771511",
+      "metadata_modified": "2026-11-28T10:32:50.101547",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -174,7 +156,7 @@
       "package_id": "c470eff7-fff2-48d6-81e7-df050d7965b2",
       "position": 3,
       "resource_type": null,
-      "size": null,
+      "size": 554022,
       "state": "active",
       "url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=ML1",
       "url_type": null
@@ -187,11 +169,11 @@
       "description": null,
       "download_url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=ML2",
       "format": "PNG",
-      "hash": "",
+      "hash": "0f6db85ed68d3b76b4c9222f85f5224d",
       "hdx_rel_url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=ML2",
       "id": "bc7a7ca5-6503-4695-a9ec-df1202a36fe0",
-      "last_modified": "2026-11-27T11:49:36.536241",
-      "metadata_modified": "2026-11-27T11:49:39.448524",
+      "last_modified": "2026-11-28T08:44:10.771511",
+      "metadata_modified": "2026-11-28T10:32:50.101679",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -199,7 +181,7 @@
       "package_id": "c470eff7-fff2-48d6-81e7-df050d7965b2",
       "position": 4,
       "resource_type": null,
-      "size": null,
+      "size": 551255,
       "state": "active",
       "url": "https://fdw.fews.net/en/viz/viz_visualizations_ipc_ipccountryregionstaticmap.png_attachment?show_logos=True&data_center_image=True&datacollection__collection_date=2026-10-01&dataseries__geographic_unit__country=BI&dataseries__ipcclassification__scenario=ML2",
       "url_type": null

@@ -18,7 +18,7 @@
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "007a9022-36d4-410c-a346-21770b1b31be",
   "metadata_created": "2026-11-27T11:25:05.568171",
-  "metadata_modified": "2026-11-27T11:28:54.091089",
+  "metadata_modified": "2026-11-28T10:17:54.983418",
   "methodology": "Acute Food Insecurity projections by FEWS NET based on ongoing monitoring of the factors that influence food security – staple food prices, household income, rainfall, crop production, conflict, etc.",
   "name": "bdi-acute-food-insecurity-classification-historical",
   "notes": "Analysis representing food security outcomes for Burundi for Near Term and Medium Term periods dating from 2020-02-01",
@@ -38,7 +38,7 @@
   },
   "owner_org": "f9695fdf-9252-44e1-b3d5-1d73e669ef5a",
   "package_creator": "hussein_lightwalla",
-  "pageviews_last_14_days": 16,
+  "pageviews_last_14_days": 19,
   "private": false,
   "qa_completed": false,
   "solr_additions": "{\"countries\": [\"Burundi\"]}",
@@ -61,6 +61,7 @@
   ],
   "resources": [
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2026-11-27T11:25:05.572943",
@@ -72,7 +73,7 @@
       "hdx_rel_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=geojson&preference=best&start_date=2020-01-01&end_date=2020-12-31",
       "id": "8b2684f2-6157-473b-8b59-d01189fdb06e",
       "last_modified": "2026-11-27T11:25:05.543939",
-      "metadata_modified": "2026-11-27T11:28:43.115897",
+      "metadata_modified": "2026-11-28T10:17:55.017304",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -87,6 +88,7 @@
       "url_type": null
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2026-11-27T11:25:05.572948",
@@ -98,7 +100,7 @@
       "hdx_rel_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=geojson&preference=best&start_date=2021-01-01&end_date=2021-12-31",
       "id": "188d2556-2495-4926-9e8f-59c31c2df7ea",
       "last_modified": "2026-11-27T11:25:05.544145",
-      "metadata_modified": "2026-11-27T11:28:52.830710",
+      "metadata_modified": "2026-11-28T10:17:55.017452",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -113,6 +115,7 @@
       "url_type": null
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2026-11-27T11:25:05.572950",
@@ -124,7 +127,7 @@
       "hdx_rel_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=geojson&preference=best&start_date=2022-01-01&end_date=2022-12-31",
       "id": "d34a859f-fead-4b9d-89b3-8b83bcd3d973",
       "last_modified": "2026-11-27T11:25:05.544307",
-      "metadata_modified": "2026-11-27T11:28:51.349927",
+      "metadata_modified": "2026-11-28T10:17:55.017542",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -139,6 +142,7 @@
       "url_type": null
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2026-11-27T11:25:05.572955",
@@ -150,7 +154,7 @@
       "hdx_rel_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=geojson&preference=best&start_date=2023-01-01&end_date=2023-12-31",
       "id": "d0b289b2-a59a-4b54-a4e7-1708997bc283",
       "last_modified": "2026-11-27T11:25:05.544469",
-      "metadata_modified": "2026-11-27T11:28:52.360982",
+      "metadata_modified": "2026-11-28T10:17:55.017635",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -165,6 +169,7 @@
       "url_type": null
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2026-11-27T11:25:05.572958",
@@ -176,7 +181,7 @@
       "hdx_rel_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=geojson&preference=best&start_date=2024-01-01&end_date=2024-12-31",
       "id": "fe1ba06b-538b-482c-a03d-d67fd32ad830",
       "last_modified": "2026-11-27T11:25:05.544694",
-      "metadata_modified": "2026-11-27T11:28:51.938035",
+      "metadata_modified": "2026-11-28T10:17:55.017703",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -191,6 +196,7 @@
       "url_type": null
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2026-11-27T11:25:05.572965",
@@ -202,7 +208,7 @@
       "hdx_rel_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=geojson&preference=best&start_date=2025-01-01&end_date=2025-12-31",
       "id": "0b31cbc2-f91d-4046-a676-8c5601a49263",
       "last_modified": "2026-11-27T11:25:05.544866",
-      "metadata_modified": "2026-11-27T11:28:53.296963",
+      "metadata_modified": "2026-11-28T10:17:55.017768",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -217,6 +223,7 @@
       "url_type": null
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2026-11-27T11:25:05.572967",
@@ -228,7 +235,7 @@
       "hdx_rel_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=geojson&preference=best&start_date=2026-01-01&end_date=2026-12-31",
       "id": "7b80f249-521b-4a08-8089-7d69010ce459",
       "last_modified": "2026-11-27T11:25:05.545021",
-      "metadata_modified": "2026-11-27T11:28:54.147499",
+      "metadata_modified": "2026-11-28T10:17:55.017830",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -251,11 +258,11 @@
       "download_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=csv&preference=best",
       "format": "CSV",
       "fs_check_info": "[{\"state\": \"success\", \"message\": \"File structure check completed\", \"timestamp\": \"2026-11-27T11:28:22.285126\", \"sheet_changes\": [], \"hxl_proxy_response\": {\"url_or_filename\": \"/dataset/b28c23f0-728b-494f-8804-17d2f434d25a/resource/7c655cf4-981e-495b-9ebf-7886a8cf95b0/download\", \"format\": \"CSV\", \"sheets\": [{\"name\": \"__DEFAULT__\", \"nrows\": 988, \"ncols\": 42, \"is_hidden\": false, \"has_merged_cells\": false, \"is_hxlated\": false, \"header_hash\": \"d10dc8f61fa71b42f3c1c1b2537613cb\", \"hxl_header_hash\": null, \"headers\": [\"\\ufeffsource_organization\", \"source_document\", \"country\", \"country_code\", \"geographic_group\", \"fewsnet_region\", \"geographic_unit_full_name\", \"geographic_unit_name\", \"unit_type\", \"fnid\", \"classification_scale\", \"scenario_name\", \"preference_rating\", \"is_allowing_for_assistance\", \"projection_start\", \"projection_end\", \"status\", \"value\", \"pct_phase3\", \"pct_phase4\", \"pct_phase5\", \"description\", \"id\", \"datacollectionperiod\", \"datacollection\", \"scenario\", \"geographic_unit\", \"datasourceorganization\", \"datasourcedocument\", \"document_type\", \"dataseries\", \"dataseries_name\", \"specialization_type\", \"dataseries_specialization_type\", \"data_usage_policy\", \"created\", \"modified\", \"status_changed\", \"collection_status\", \"collection_status_changed\", \"collection_schedule\", \"reporting_date\"], \"hxl_headers\": null}]}}]",
-      "hash": "",
+      "hash": "W/\"68fa3b28b1eb58deff29faf95910f80b\"",
       "hdx_rel_url": "https://fdw.fews.net/api/ipcphase?country_code=BI&format=csv&preference=best",
       "id": "7c655cf4-981e-495b-9ebf-7886a8cf95b0",
       "last_modified": "2026-11-27T11:25:05.545171",
-      "metadata_modified": "2026-11-27T11:28:22.501413",
+      "metadata_modified": "2026-11-28T10:17:55.017914",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,

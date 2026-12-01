@@ -1,14 +1,14 @@
 {
   "id": "hdx-1b26ea94-4d28-4167-9209-4984ab087973",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:17Z",
+  "gbl_mdModified_dt": "2026-11-30T20:30:31Z",
   "dct_title_s": "Dominican Republic - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Dominican Republic administrative level 0-4 boundaries (COD-AB) dataset version 01. This dataset is structured into 4 levels: - Admin 1: 10 region - Admin 2: 32 province or national district (distrito nacional) - Admin 3: 155 municipio - Admin 4: 386 dm(?) Dates associated with this dataset: - 17 February 2025: dataset reviewed for accuracy and completeness - 29 June 2021: valid for use by the humanitarian community - 06 September 2017: last edit to the dataset before publishing - 06 September 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Dominican Republic administrative level 0-4 boundaries (COD-AB) dataset version 01. This dataset is structured into 4 levels: - Admin 1: 10 region - Admin 2: 32 province or national district (distrito nacional) - Admin 3: 155 municipio - Admin 4: 386 dm(?) Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 29 June 2021: valid for use by the humanitarian community - 06 September 2017: last edit to the dataset before publishing - 06 September 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -33,14 +33,15 @@
   "locn_geometry": "ENVELOPE(-71.95, -68.32, 19.88, 17.6)",
   "dcat_bbox": "ENVELOPE(-71.95, -68.32, 19.88, 17.6)",
   "dct_temporal_sm": [
-    "2021-2025"
+    "2021-2026"
   ],
   "gbl_indexYear_im": [
     2021,
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-dom\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/1b26ea94-4d28-4167-9209-4984ab087973/resource/07c43489-74e9-44d9-b753-b6b1669de114/download/dom_admin_boundaries.gdb.zip\",\"label\":\"dom_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/1b26ea94-4d28-4167-9209-4984ab087973/resource/fbef96f2-a759-4aec-a33f-3e98e00e0107/download/dom_admin_boundaries.shp.zip\",\"label\":\"dom_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/1b26ea94-4d28-4167-9209-4984ab087973/resource/66c7a7c9-5be1-4b1a-8b5a-a559e0c970a8/download/dom_admin_boundaries.geojson.zip\",\"label\":\"dom_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/1b26ea94-4d28-4167-9209-4984ab087973/resource/a7dec461-4f33-4117-b043-ccf9a471580c/download/dom_admin_boundaries.xlsx\",\"label\":\"dom_admin_boundaries.xlsx (XLSX)\"}]}"

@@ -1,14 +1,14 @@
 {
   "id": "hdx-0bedcaf3-88cd-4591-b9d5-5d3220e26abf",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:10Z",
+  "gbl_mdModified_dt": "2026-11-30T20:31:16Z",
   "dct_title_s": "Sri Lanka - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Sri Lanka administrative level 0-4 boundaries (COD-AB) dataset version 03. This dataset is structured into 4 levels: - Admin 1: 9 - Admin 2: 25 - Admin 3: 339 - Admin 4: 14043 Dates associated with this dataset: - 30 October 2025: dataset reviewed for accuracy and completeness - 16 August 2022: valid for use by the humanitarian community - 02 August 2022: last edit to the dataset before publishing - 02 August 2022: boundaries created by the source Contributed by [OCHA Regional Office for Asia and the Pacific (ROAP)](https://data.humdata.org/organization/ocha-roap). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Sri Lanka administrative level 0-4 boundaries (COD-AB) dataset version 03. This dataset is structured into 4 levels: - Admin 1: 9 - Admin 2: 25 - Admin 3: 339 - Admin 4: 14043 Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 16 August 2022: valid for use by the humanitarian community - 02 August 2022: last edit to the dataset before publishing - 02 August 2022: boundaries created by the source Contributed by [OCHA Regional Office for Asia and the Pacific (ROAP)](https://data.humdata.org/organization/ocha-roap). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -33,13 +33,14 @@
   "locn_geometry": "ENVELOPE(79.7, 81.79, 9.82, 5.97)",
   "dcat_bbox": "ENVELOPE(79.7, 81.79, 9.82, 5.97)",
   "dct_temporal_sm": [
-    "2022-2025"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-lka\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/0bedcaf3-88cd-4591-b9d5-5d3220e26abf/resource/3bc0e89f-92c9-42f7-86f6-062949cbf8f1/download/lka_admin_boundaries.gdb.zip\",\"label\":\"lka_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/0bedcaf3-88cd-4591-b9d5-5d3220e26abf/resource/39b80702-0c9c-4525-8490-ba4b13080459/download/lka_admin_boundaries.shp.zip\",\"label\":\"lka_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/0bedcaf3-88cd-4591-b9d5-5d3220e26abf/resource/ac173fa4-dd42-4be4-aaed-a2e445525865/download/lka_admin_boundaries.geojson.zip\",\"label\":\"lka_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/0bedcaf3-88cd-4591-b9d5-5d3220e26abf/resource/89f5e8ba-4385-48ad-a328-2006ab717ab3/download/lka_admin_boundaries.xlsx\",\"label\":\"lka_admin_boundaries.xlsx (XLSX)\"}]}"

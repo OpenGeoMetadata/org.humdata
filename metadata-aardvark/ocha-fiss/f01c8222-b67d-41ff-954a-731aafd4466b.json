@@ -1,14 +1,14 @@
 {
   "id": "hdx-f01c8222-b67d-41ff-954a-731aafd4466b",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:39:20Z",
+  "gbl_mdModified_dt": "2026-11-30T20:32:15Z",
   "dct_title_s": "Chad - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Chad administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 23 Province - Admin 2: 70 Departement Dates associated with this dataset: - 30 October 2025: dataset reviewed for accuracy and completeness - 12 February 2025: valid for use by the humanitarian community - 04 September 2012: last edit to the dataset before publishing - 04 September 2012: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Chad administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 23 Province - Admin 2: 70 Departement Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 12 February 2025: valid for use by the humanitarian community - 04 September 2012: last edit to the dataset before publishing - 04 September 2012: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -33,10 +33,11 @@
   "locn_geometry": "ENVELOPE(13.54, 23.89, 23.41, 7.42)",
   "dcat_bbox": "ENVELOPE(13.54, 23.89, 23.41, 7.42)",
   "dct_temporal_sm": [
-    "2025"
+    "2025-2026"
   ],
   "gbl_indexYear_im": [
-    2025
+    2025,
+    2026
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-tcd\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/f01c8222-b67d-41ff-954a-731aafd4466b/resource/0e50e9d0-f748-4f04-8704-3967c6a32f95/download/tcd_admin_boundaries.gdb.zip\",\"label\":\"tcd_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/f01c8222-b67d-41ff-954a-731aafd4466b/resource/5307927e-9d4f-4b5f-9996-e55c3750a2ab/download/tcd_admin_boundaries.shp.zip\",\"label\":\"tcd_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f01c8222-b67d-41ff-954a-731aafd4466b/resource/575b9fe1-a995-43b8-9e12-de98d4d7d7d1/download/tcd_admin_boundaries.geojson.zip\",\"label\":\"tcd_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/f01c8222-b67d-41ff-954a-731aafd4466b/resource/124de5ed-a073-4ac9-9d96-e1317206ccf2/download/tcd_admin_boundaries.xlsx\",\"label\":\"tcd_admin_boundaries.xlsx (XLSX)\"}]}"

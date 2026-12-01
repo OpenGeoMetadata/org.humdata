@@ -1,14 +1,14 @@
 {
   "id": "hdx-3ac9b527-dff2-4b9f-a16e-476aa821896a",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:24Z",
+  "gbl_mdModified_dt": "2026-11-30T20:31:24Z",
   "dct_title_s": "Myanmar - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Myanmar administrative level 0-5 boundaries (COD-AB) dataset version 01. This dataset is structured into 5 levels: - Admin 1: 18 State/Region - Admin 2: 80 District - Admin 3: 330 Township - Admin 4: 14174 Town / Village tract, partial coverage - Admin 5: 1999 , partial coverage Dates associated with this dataset: - 30 October 2025: dataset reviewed for accuracy and completeness - 15 February 2024: valid for use by the humanitarian community - 11 March 2024: last edit to the dataset before publishing - 11 March 2024: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Myanmar administrative level 0-5 boundaries (COD-AB) dataset version 01. This dataset is structured into 5 levels: - Admin 1: 18 State/Region - Admin 2: 80 District - Admin 3: 330 Township - Admin 4: 14174 Town / Village tract, partial coverage - Admin 5: 1999 , partial coverage Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 15 February 2024: valid for use by the humanitarian community - 11 March 2024: last edit to the dataset before publishing - 11 March 2024: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -35,11 +35,12 @@
   "locn_geometry": "ENVELOPE(92.3, 101.18, 28.34, 9.93)",
   "dcat_bbox": "ENVELOPE(92.3, 101.18, 28.34, 9.93)",
   "dct_temporal_sm": [
-    "2024-2025"
+    "2024-2026"
   ],
   "gbl_indexYear_im": [
     2024,
-    2025
+    2025,
+    2026
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-mmr\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/3ac9b527-dff2-4b9f-a16e-476aa821896a/resource/6e20c699-99f5-4e8b-b38d-165626b8c660/download/mmr_admin_boundaries.gdb.zip\",\"label\":\"mmr_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/3ac9b527-dff2-4b9f-a16e-476aa821896a/resource/8823f5a3-4e2c-499d-bccc-b89c4a5a1cd5/download/mmr_admin_boundaries.shp.zip\",\"label\":\"mmr_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/3ac9b527-dff2-4b9f-a16e-476aa821896a/resource/ad536327-6196-4cc4-9ee9-1b2f20457087/download/mmr_admin_boundaries.geojson.zip\",\"label\":\"mmr_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/3ac9b527-dff2-4b9f-a16e-476aa821896a/resource/70867a74-910a-4476-8451-7ddabfe888c7/download/mmr_admin_boundaries.xlsx\",\"label\":\"mmr_admin_boundaries.xlsx (XLSX)\"}]}"

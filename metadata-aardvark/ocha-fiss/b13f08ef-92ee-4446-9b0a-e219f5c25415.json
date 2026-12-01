@@ -1,14 +1,14 @@
 {
   "id": "hdx-b13f08ef-92ee-4446-9b0a-e219f5c25415",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:00Z",
+  "gbl_mdModified_dt": "2026-11-30T20:30:22Z",
   "dct_title_s": "Cameroon - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Cameroon administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 10 Region (Région) - Admin 2: 58 Department (Département) - Admin 3: 360 Arrondissement Dates associated with this dataset: - 30 October 2025: dataset reviewed for accuracy and completeness - 04 January 2019: valid for use by the humanitarian community - 22 August 1987: last edit to the dataset before publishing - 22 August 1987: boundaries created by the source Contributed by [OCHA Cameroon](https://data.humdata.org/organization/ocha-cameroon). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Cameroon administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 10 Region (Région) - Admin 2: 58 Department (Département) - Admin 3: 360 Arrondissement Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 04 January 2019: valid for use by the humanitarian community - 22 August 1987: last edit to the dataset before publishing - 22 August 1987: boundaries created by the source Contributed by [OCHA Cameroon](https://data.humdata.org/organization/ocha-cameroon). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -33,7 +33,7 @@
   "locn_geometry": "ENVELOPE(8.49, 16.01, 12.86, 1.73)",
   "dcat_bbox": "ENVELOPE(8.49, 16.01, 12.86, 1.73)",
   "dct_temporal_sm": [
-    "2019-2025"
+    "2019-2026"
   ],
   "gbl_indexYear_im": [
     2019,
@@ -42,7 +42,8 @@
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-cmr\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/b13f08ef-92ee-4446-9b0a-e219f5c25415/resource/63fb0853-2f40-4f52-a175-17b8e5202586/download/cmr_admin_boundaries.gdb.zip\",\"label\":\"cmr_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/b13f08ef-92ee-4446-9b0a-e219f5c25415/resource/918153c4-4474-4734-9cf5-1a4eb74a9c84/download/cmr_admin_boundaries.shp.zip\",\"label\":\"cmr_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/b13f08ef-92ee-4446-9b0a-e219f5c25415/resource/2248ac6d-9675-47de-90d3-1e7ce6e601b1/download/cmr_admin_boundaries.geojson.zip\",\"label\":\"cmr_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/b13f08ef-92ee-4446-9b0a-e219f5c25415/resource/138363cd-875e-474a-9896-9c8edfac766b/download/cmr_admin_boundaries.xlsx\",\"label\":\"cmr_admin_boundaries.xlsx (XLSX)\"}]}"

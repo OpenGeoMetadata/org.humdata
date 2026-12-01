@@ -1,14 +1,14 @@
 {
   "id": "hdx-cff13277-eac9-49b0-8436-e80f42eb4684",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:36:51Z",
+  "gbl_mdModified_dt": "2026-11-30T20:30:12Z",
   "dct_title_s": "Bhutan - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Bhutan administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 20 - Admin 2: 205 Dates associated with this dataset: - 30 October 2025: dataset reviewed for accuracy and completeness - 26 October 2020: valid for use by the humanitarian community - 01 January 2020: last edit to the dataset before publishing - 01 January 2020: boundaries created by the source Contributed by [OCHA Regional Office for Asia and the Pacific (ROAP)](https://data.humdata.org/organization/ocha-roap). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Bhutan administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 20 - Admin 2: 205 Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 26 October 2020: valid for use by the humanitarian community - 01 January 2020: last edit to the dataset before publishing - 01 January 2020: boundaries created by the source Contributed by [OCHA Regional Office for Asia and the Pacific (ROAP)](https://data.humdata.org/organization/ocha-roap). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -33,7 +33,7 @@
   "locn_geometry": "ENVELOPE(88.81, 92.1, 28.3, 26.72)",
   "dcat_bbox": "ENVELOPE(88.81, 92.1, 28.3, 26.72)",
   "dct_temporal_sm": [
-    "2020-2025"
+    "2020-2026"
   ],
   "gbl_indexYear_im": [
     2020,
@@ -41,7 +41,8 @@
     2022,
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-btn\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/cff13277-eac9-49b0-8436-e80f42eb4684/resource/1aeea616-7521-47ad-a4d6-f04a7bb277fe/download/btn_admin_boundaries.gdb.zip\",\"label\":\"btn_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/cff13277-eac9-49b0-8436-e80f42eb4684/resource/9dea41bc-2339-429c-a6cf-40a82bf67422/download/btn_admin_boundaries.shp.zip\",\"label\":\"btn_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/cff13277-eac9-49b0-8436-e80f42eb4684/resource/c82bb508-86e6-4b61-bbe4-93bdf3d24faa/download/btn_admin_boundaries.geojson.zip\",\"label\":\"btn_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/cff13277-eac9-49b0-8436-e80f42eb4684/resource/2289b89d-a9eb-4066-9c4e-92f5f404a53f/download/btn_admin_boundaries.xlsx\",\"label\":\"btn_admin_boundaries.xlsx (XLSX)\"}]}"

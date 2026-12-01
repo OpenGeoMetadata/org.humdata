@@ -1,14 +1,14 @@
 {
   "id": "hdx-c0e0998c-b45a-4aea-ac06-c1de1d94e596",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:35Z",
+  "gbl_mdModified_dt": "2026-11-30T20:31:38Z",
   "dct_title_s": "Niger - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Niger administrative level 0-3 boundaries (COD-AB) dataset version 02. This dataset is structured into 3 levels: - Admin 1: 8 Region (Région) - Admin 2: 67 SD0 - Admin 3: 266 Commune Dates associated with this dataset: - 30 October 2025: dataset reviewed for accuracy and completeness - 20 July 2023: valid for use by the humanitarian community - 01 January 2006: last edit to the dataset before publishing - 01 January 2006: boundaries created by the source Contributed by [OCHA Niger](https://data.humdata.org/organization/ocha-niger). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Niger administrative level 0-3 boundaries (COD-AB) dataset version 02. This dataset is structured into 3 levels: - Admin 1: 8 Region (Région) - Admin 2: 67 SD0 - Admin 3: 266 Commune Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 20 July 2023: valid for use by the humanitarian community - 01 January 2006: last edit to the dataset before publishing - 01 January 2006: boundaries created by the source Contributed by [OCHA Niger](https://data.humdata.org/organization/ocha-niger). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -33,12 +33,13 @@
   "locn_geometry": "ENVELOPE(0.3, 15.9, 23.47, 11.66)",
   "dcat_bbox": "ENVELOPE(0.3, 15.9, 23.47, 11.66)",
   "dct_temporal_sm": [
-    "2023-2025"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
     2023,
     2024,
-    2025
+    2025,
+    2026
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-ner\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/c0e0998c-b45a-4aea-ac06-c1de1d94e596/resource/daf753dc-3e53-4864-be4b-c78a55235ce4/download/ner_admin_boundaries.gdb.zip\",\"label\":\"ner_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/c0e0998c-b45a-4aea-ac06-c1de1d94e596/resource/b2a4cf8d-da46-4f52-bed0-865160470dac/download/ner_admin_boundaries.shp.zip\",\"label\":\"ner_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/c0e0998c-b45a-4aea-ac06-c1de1d94e596/resource/52a76bdf-7c22-43d4-9e2d-bad40351007c/download/ner_admin_boundaries.geojson.zip\",\"label\":\"ner_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/c0e0998c-b45a-4aea-ac06-c1de1d94e596/resource/b5143bc8-4a17-4cc1-8b3d-d122a17b841b/download/ner_admin_boundaries.xlsx\",\"label\":\"ner_admin_boundaries.xlsx (XLSX)\"}]}"

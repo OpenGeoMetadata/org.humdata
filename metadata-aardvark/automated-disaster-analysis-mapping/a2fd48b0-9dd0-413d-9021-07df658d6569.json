@@ -1,0 +1,43 @@
+{
+  "id": "hdx-a2fd48b0-9dd0-413d-9021-07df658d6569",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-03T21:23:08Z",
+  "dct_title_s": "Türkiye - Earthquake on Dec 03 2026",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "**ADAM ID: **[sm\\_us6000ufap](https://api.adam.geospatial.wfp.org/api/collections/adam.adam_eq_events/items?uid=sm_us6000ufap) Magnitude 5.4 earthquake at 10.0 depth occurred on Dec 03 2026 27km E of Tosya. The epicentre of the earthquake was located at latitude 40.9149 longitude 34.2592. It impacted 65578 people within 50km. WFP’s Automated Disaster Analysis and Mapping (ADAM) system is an operational system for collecting, analysing and mapping geospatial and socio-economic information following sudden onset humanitarian emergencies."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "WFP ADAM API"
+  ],
+  "dcat_keyword_sm": [
+    "affected population",
+    "earthquake-tsunami",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "affected population",
+    "earthquake-tsunami",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Türkiye"
+  ],
+  "locn_geometry": "ENVELOPE(26.04, 44.79, 42.14, 35.82)",
+  "dcat_bbox": "ENVELOPE(26.04, 44.79, 42.14, 35.82)",
+  "dct_temporal_sm": [
+    "2026"
+  ],
+  "gbl_indexYear_im": [
+    2026
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/tur-earthquake-sm-us6000ufap\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/a2fd48b0-9dd0-413d-9021-07df658d6569/resource/8fc50185-bc27-4d59-9f15-4d706464ef23/download/tur_wfpadam_earthquake_20261203.geojson\",\"label\":\"tur_wfpadam_earthquake_20261203.geojson (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/a2fd48b0-9dd0-413d-9021-07df658d6569/resource/91aae38d-c7cb-4ea4-ab49-1b966c168b8a/download/tur_wfpadam_earthquake_20261203.csv\",\"label\":\"tur_wfpadam_earthquake_20261203.csv (CSV)\"},{\"url\":\"https://data.humdata.org/dataset/a2fd48b0-9dd0-413d-9021-07df658d6569/resource/6933b5e3-4b23-4a69-af31-0db6c88cbb52/download/tur_wfpadam_earthquake_20261203.xlsx\",\"label\":\"tur_wfpadam_earthquake_20261203.xlsx (XLSX)\"}],\"http://geojson.org/geojson-spec.html\":\"https://data.humdata.org/dataset/a2fd48b0-9dd0-413d-9021-07df658d6569/resource/8fc50185-bc27-4d59-9f15-4d706464ef23/download/tur_wfpadam_earthquake_20261203.geojson\"}"
+}

@@ -1,7 +1,7 @@
 {
   "id": "hdx-21207e12-af61-43a0-8707-bb0e3b5c1ffc",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:33:04Z",
+  "gbl_mdModified_dt": "2026-12-06T08:39:45Z",
   "dct_title_s": "Belarus: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(23.2, 32.69, 56.17, 51.32)",
   "dcat_bbox": "ENVELOPE(23.2, 32.69, 56.17, 51.32)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-belarus\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_BY_20220630.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-belarus\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_BY_20220630.gpkg.gz\",\"label\":\"kontur_population_BY_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_BY_20231101.gpkg.gz\",\"label\":\"kontur_population_BY_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_BY_20261201.gpkg.gz\",\"label\":\"kontur_population_BY_20261201.gpkg (Geopackage)\"}]}"
 }

@@ -1,7 +1,7 @@
 {
   "id": "hdx-779fbeb4-da5f-4d36-accc-8edef6e859fd",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:37:46Z",
+  "gbl_mdModified_dt": "2026-12-06T09:19:56Z",
   "dct_title_s": "Romania: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(20.22, 29.63, 48.22, 43.69)",
   "dcat_bbox": "ENVELOPE(20.22, 29.63, 48.22, 43.69)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-romania\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_RO_20220630.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-romania\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_RO_20220630.gpkg.gz\",\"label\":\"kontur_population_RO_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_RO_20231101.gpkg.gz\",\"label\":\"kontur_population_RO_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_RO_20261201.gpkg.gz\",\"label\":\"kontur_population_RO_20261201.gpkg (Geopackage)\"}]}"
 }

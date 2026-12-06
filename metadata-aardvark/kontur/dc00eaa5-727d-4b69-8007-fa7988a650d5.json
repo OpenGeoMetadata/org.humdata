@@ -1,7 +1,7 @@
 {
   "id": "hdx-dc00eaa5-727d-4b69-8007-fa7988a650d5",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:41:43Z",
+  "gbl_mdModified_dt": "2026-12-06T09:11:51Z",
   "dct_title_s": "Netherlands: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(3.31, 7.09, 53.51, 50.8)",
   "dcat_bbox": "ENVELOPE(3.31, 7.09, 53.51, 50.8)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-netherlands\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_NL_20220630.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-netherlands\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_NL_20220630.gpkg.gz\",\"label\":\"kontur_population_NL_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_NL_20231101.gpkg.gz\",\"label\":\"kontur_population_NL_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_NL_20261201.gpkg.gz\",\"label\":\"kontur_population_NL_20261201.gpkg (Geopackage)\"}]}"
 }

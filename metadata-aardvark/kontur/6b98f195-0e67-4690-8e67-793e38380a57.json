@@ -1,7 +1,7 @@
 {
   "id": "hdx-6b98f195-0e67-4690-8e67-793e38380a57",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:31:11Z",
+  "gbl_mdModified_dt": "2026-12-06T09:03:06Z",
   "dct_title_s": "Lebanon: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(35.13, 36.61, 34.64, 33.09)",
   "dcat_bbox": "ENVELOPE(35.13, 36.61, 34.64, 33.09)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-lebanon\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_LB_20220630.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-lebanon\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_LB_20220630.gpkg.gz\",\"label\":\"kontur_population_LB_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_LB_20231101.gpkg.gz\",\"label\":\"kontur_population_LB_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_LB_20261201.gpkg.gz\",\"label\":\"kontur_population_LB_20261201.gpkg (Geopackage)\"}]}"
 }

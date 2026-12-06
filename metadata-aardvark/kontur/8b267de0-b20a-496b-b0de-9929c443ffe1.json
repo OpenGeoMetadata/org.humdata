@@ -1,7 +1,7 @@
 {
   "id": "hdx-8b267de0-b20a-496b-b0de-9929c443ffe1",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T07:37:52Z",
+  "gbl_mdModified_dt": "2026-12-06T08:46:35Z",
   "dct_title_s": "Christmas Island: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(105.58, 105.72, -10.43, -10.57)",
   "dcat_bbox": "ENVELOPE(105.58, 105.72, -10.43, -10.57)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-christmas-island\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CX_20220630.gpkg.gz\",\"label\":\"kontur_population_CX_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CX_20231101.gpkg.gz\",\"label\":\"kontur_population_CX_20231101.gpkg (Geopackage)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-christmas-island\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CX_20220630.gpkg.gz\",\"label\":\"kontur_population_CX_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CX_20231101.gpkg.gz\",\"label\":\"kontur_population_CX_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CX_20261201.gpkg.gz\",\"label\":\"kontur_population_CX_20261201.gpkg (Geopackage)\"}]}"
 }

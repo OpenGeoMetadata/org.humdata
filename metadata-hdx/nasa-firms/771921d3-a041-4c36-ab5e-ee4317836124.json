@@ -1,6 +1,6 @@
 {
   "archived": false,
-  "batch": "2a6a69ec-13d7-47b5-99b0-301b0d95582b",
+  "batch": "7b96250b-83f1-423b-a603-9cc1947c8bf0",
   "caveats": "NASA's \"Southern Africa\" file is bounded by a fixed lat/lon box, which may include parts of adjacent countries beyond the locations listed for this dataset. For arbitrary bounding boxes or country-level extracts, use the FIRMS Area API (https://firms.modaps.eosdis.nasa.gov/api/area/) with a free MAP_KEY.",
   "creator_user_id": "0ad0784a-b5e1-45d4-bf2d-5530f5d1d239",
   "data_update_frequency": "1",
@@ -18,7 +18,7 @@
   "license_title": "Public Domain / No restrictions (CC0)",
   "maintainer": "b682f6f7-cd7e-4bd4-8aa7-f74138dc6313",
   "metadata_created": "2026-05-13T14:39:47.912684",
-  "metadata_modified": "2026-12-05T09:53:25.194488",
+  "metadata_modified": "2026-12-05T09:53:54.273104",
   "methodology": "Other",
   "methodology_other": "Active fire / thermal anomaly detections derived from MODIS (1 km) instruments aboard the Terra and Aqua satellites. Detections are produced by NASA's Land, Atmosphere Near real-time Capability for EOS (LANCE) and distributed via FIRMS. See https://earthdata.nasa.gov/faq/firms-faq for algorithm details, known limitations, and disclaimer.\n\nEach detection is a 1 km pixel where the sensor identified a thermal anomaly. Common attributes include latitude, longitude, brightness temperature, scan/track pixel size, acquisition date/time (UTC), detection confidence, fire radiative power (FRP), and day/night flag.",
   "name": "nasa-firms-active-fire-southern-africa-modis",
@@ -305,7 +305,6 @@
       "url_type": "api"
     },
     {
-      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2026-05-13T14:39:47.914424",
@@ -317,7 +316,7 @@
       "hdx_rel_url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/kml/MODIS_C6_1_Southern_Africa_7d.kml",
       "id": "888c1f9a-14c9-4cb3-96bd-e5c0ea43eed2",
       "last_modified": "2026-05-13T14:39:47.904624",
-      "metadata_modified": "2026-12-05T09:53:18.919701",
+      "metadata_modified": "2026-12-05T09:53:54.308944",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,

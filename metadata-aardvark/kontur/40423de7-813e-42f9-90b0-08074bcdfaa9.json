@@ -1,7 +1,7 @@
 {
   "id": "hdx-40423de7-813e-42f9-90b0-08074bcdfaa9",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:36:45Z",
+  "gbl_mdModified_dt": "2026-12-06T09:12:46Z",
   "dct_title_s": "Niger: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(0.3, 15.9, 23.47, 11.66)",
   "dcat_bbox": "ENVELOPE(0.3, 15.9, 23.47, 11.66)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-niger\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_NE_20220630.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-niger\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_NE_20220630.gpkg.gz\",\"label\":\"kontur_population_NE_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_NE_20231101.gpkg.gz\",\"label\":\"kontur_population_NE_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_NE_20261201.gpkg.gz\",\"label\":\"kontur_population_NE_20261201.gpkg (Geopackage)\"}]}"
 }

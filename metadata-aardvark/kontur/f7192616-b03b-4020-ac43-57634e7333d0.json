@@ -1,7 +1,7 @@
 {
   "id": "hdx-f7192616-b03b-4020-ac43-57634e7333d0",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:36:06Z",
+  "gbl_mdModified_dt": "2026-12-06T08:58:18Z",
   "dct_title_s": "Iceland: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(-24.33, -13.61, 66.53, 63.5)",
   "dcat_bbox": "ENVELOPE(-24.33, -13.61, 66.53, 63.5)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-iceland\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_IS_20220630.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-iceland\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_IS_20220630.gpkg.gz\",\"label\":\"kontur_population_IS_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_IS_20231101.gpkg.gz\",\"label\":\"kontur_population_IS_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_IS_20261201.gpkg.gz\",\"label\":\"kontur_population_IS_20261201.gpkg (Geopackage)\"}]}"
 }

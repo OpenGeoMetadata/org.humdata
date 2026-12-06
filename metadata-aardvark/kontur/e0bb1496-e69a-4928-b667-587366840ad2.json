@@ -1,7 +1,7 @@
 {
   "id": "hdx-e0bb1496-e69a-4928-b667-587366840ad2",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:40:40Z",
+  "gbl_mdModified_dt": "2026-12-06T08:37:49Z",
   "dct_title_s": "Armenia: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(43.58, 46.51, 41.25, 38.74)",
   "dcat_bbox": "ENVELOPE(43.58, 46.51, 41.25, 38.74)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-armenia\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_AM_20220630.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-armenia\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_AM_20220630.gpkg.gz\",\"label\":\"kontur_population_AM_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_AM_20231101.gpkg.gz\",\"label\":\"kontur_population_AM_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_AM_20261201.gpkg.gz\",\"label\":\"kontur_population_AM_20261201.gpkg (Geopackage)\"}]}"
 }

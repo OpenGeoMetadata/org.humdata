@@ -1,7 +1,7 @@
 {
   "id": "hdx-8340af47-c8db-4da1-b18e-5ead48cf6997",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T07:39:58Z",
+  "gbl_mdModified_dt": "2026-12-06T08:48:42Z",
   "dct_title_s": "Curaçao: Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,14 @@
   "locn_geometry": "ENVELOPE(-69.18, -68.73, 12.4, 12.04)",
   "dcat_bbox": "ENVELOPE(-69.18, -68.73, 12.4, 12.04)",
   "dct_temporal_sm": [
-    "2023"
+    "2023-2026"
   ],
   "gbl_indexYear_im": [
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-curacao\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CW_20220630.gpkg.gz\",\"label\":\"kontur_population_CW_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CW_20231101.gpkg.gz\",\"label\":\"kontur_population_CW_20231101.gpkg (Geopackage)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-curacao\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CW_20220630.gpkg.gz\",\"label\":\"kontur_population_CW_20220630.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CW_20231101.gpkg.gz\",\"label\":\"kontur_population_CW_20231101.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_CW_20261201.gpkg.gz\",\"label\":\"kontur_population_CW_20261201.gpkg (Geopackage)\"}]}"
 }

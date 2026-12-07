@@ -1,7 +1,7 @@
 {
   "id": "hdx-8dc59b7d-c137-4a39-8b11-765386592d1e",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:48:57Z",
+  "gbl_mdModified_dt": "2026-12-06T11:26:17Z",
   "dct_title_s": "Togo: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(-0.05, 1.87, 11.02, 5.93)",
   "dcat_bbox": "ENVELOPE(-0.05, 1.87, 11.02, 5.93)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-togo\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_TG_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-togo\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_TG_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_TG_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_TG_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_TG_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_TG_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_TG_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_TG_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_TG_20261201.gpkg (Geopackage)\"}]}"
 }

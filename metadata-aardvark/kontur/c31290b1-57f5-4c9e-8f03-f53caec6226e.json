@@ -1,7 +1,7 @@
 {
   "id": "hdx-c31290b1-57f5-4c9e-8f03-f53caec6226e",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:53:54Z",
+  "gbl_mdModified_dt": "2026-12-06T11:16:34Z",
   "dct_title_s": "Poland: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(14.07, 24.03, 54.85, 49.03)",
   "dcat_bbox": "ENVELOPE(14.07, 24.03, 54.85, 49.03)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-poland\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_PL_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-poland\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_PL_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_PL_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_PL_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_PL_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_PL_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_PL_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_PL_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_PL_20261201.gpkg (Geopackage)\"}]}"
 }

@@ -1,7 +1,7 @@
 {
   "id": "hdx-1c05b0c2-e247-4951-9c98-22e380dc1a1f",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:43:53Z",
+  "gbl_mdModified_dt": "2026-12-07T09:10:25Z",
   "dct_title_s": "Guinea-Bissau: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(-16.68, -13.7, 12.63, 11.04)",
   "dcat_bbox": "ENVELOPE(-16.68, -13.7, 12.63, 11.04)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-guinea-bissau\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_GW_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-guinea-bissau\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_GW_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_GW_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_GW_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_GW_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_GW_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_GW_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_GW_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_GW_20261201.gpkg (Geopackage)\"}]}"
 }

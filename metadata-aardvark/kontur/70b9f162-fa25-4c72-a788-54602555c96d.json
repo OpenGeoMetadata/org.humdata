@@ -1,7 +1,7 @@
 {
   "id": "hdx-70b9f162-fa25-4c72-a788-54602555c96d",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:55:10Z",
+  "gbl_mdModified_dt": "2026-12-07T10:21:15Z",
   "dct_title_s": "United States: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(-125.0, -66.96, 49.5, 25.0)",
   "dcat_bbox": "ENVELOPE(-125.0, -66.96, 49.5, 25.0)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-united-states\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_US_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-united-states\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_US_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_US_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_US_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_US_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_US_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_US_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_US_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_US_20261201.gpkg (Geopackage)\"}]}"
 }

@@ -1,7 +1,7 @@
 {
   "id": "hdx-20f160b3-62be-4e7c-bf80-f1076999bb2a",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T07:46:24Z",
+  "gbl_mdModified_dt": "2026-12-07T09:37:41Z",
   "dct_title_s": "Falkland Islands (Malvinas): Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(-61.2, -57.75, -51.1, -52.3)",
   "dcat_bbox": "ENVELOPE(-61.2, -57.75, -51.1, -52.3)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-falkland-islands-malvinas\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_FK_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_FK_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_FK_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_FK_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_FK_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_FK_20230628.gpkg (Geopackage)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-falkland-islands-malvinas\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_FK_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_FK_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_FK_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_FK_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_FK_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_FK_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_FK_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_FK_20261201.gpkg (Geopackage)\"}]}"
 }

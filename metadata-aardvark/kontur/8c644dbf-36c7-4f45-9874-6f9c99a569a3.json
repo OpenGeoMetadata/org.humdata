@@ -1,7 +1,7 @@
 {
   "id": "hdx-8c644dbf-36c7-4f45-9874-6f9c99a569a3",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:53:09Z",
+  "gbl_mdModified_dt": "2026-12-06T11:30:18Z",
   "dct_title_s": "Vanuatu: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(166.63, 167.84, -14.63, -16.6)",
   "dcat_bbox": "ENVELOPE(166.63, 167.84, -14.63, -16.6)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-vanuatu\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_VU_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-vanuatu\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_VU_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_VU_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_VU_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_VU_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_VU_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_VU_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_VU_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_VU_20261201.gpkg (Geopackage)\"}]}"
 }

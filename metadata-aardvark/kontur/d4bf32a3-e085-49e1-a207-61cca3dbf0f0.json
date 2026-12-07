@@ -1,7 +1,7 @@
 {
   "id": "hdx-d4bf32a3-e085-49e1-a207-61cca3dbf0f0",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:47:51Z",
+  "gbl_mdModified_dt": "2026-12-06T11:04:58Z",
   "dct_title_s": "Lebanon: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,12 +33,15 @@
   "locn_geometry": "ENVELOPE(35.13, 36.61, 34.64, 33.09)",
   "dcat_bbox": "ENVELOPE(35.13, 36.61, 34.64, 33.09)",
   "dct_temporal_sm": [
-    "2022-2023"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
     2022,
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-lebanon\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_LB_20230628.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-lebanon\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_LB_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_LB_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_LB_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_LB_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_LB_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_LB_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_LB_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_LB_20261201.gpkg (Geopackage)\"}]}"
 }

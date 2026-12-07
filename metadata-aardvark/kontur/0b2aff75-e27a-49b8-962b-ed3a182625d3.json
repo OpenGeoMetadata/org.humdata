@@ -1,7 +1,7 @@
 {
   "id": "hdx-0b2aff75-e27a-49b8-962b-ed3a182625d3",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:45:33Z",
+  "gbl_mdModified_dt": "2026-12-07T09:13:56Z",
   "dct_title_s": "Venezuela: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(-73.3, -59.76, 12.16, 0.72)",
   "dcat_bbox": "ENVELOPE(-73.3, -59.76, 12.16, 0.72)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-venezuela\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_VE_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-venezuela\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_VE_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_VE_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_VE_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_VE_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_VE_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_VE_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_VE_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_VE_20261201.gpkg (Geopackage)\"}]}"
 }

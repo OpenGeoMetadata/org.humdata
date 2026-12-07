@@ -1,7 +1,7 @@
 {
   "id": "hdx-3b66cb09-71e2-47ad-ab72-5f12e84c0201",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:54:37Z",
+  "gbl_mdModified_dt": "2026-12-07T09:32:57Z",
   "dct_title_s": "Iran (Islamic Republic Of): Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(44.11, 63.32, 39.71, 25.08)",
   "dcat_bbox": "ENVELOPE(44.11, 63.32, 39.71, 25.08)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-iran-islamic-republic-of\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_IR_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-iran-islamic-republic-of\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_IR_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_IR_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_IR_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_IR_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_IR_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_IR_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_IR_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_IR_20261201.gpkg (Geopackage)\"}]}"
 }

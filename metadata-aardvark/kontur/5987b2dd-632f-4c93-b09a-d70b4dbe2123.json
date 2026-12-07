@@ -1,7 +1,7 @@
 {
   "id": "hdx-5987b2dd-632f-4c93-b09a-d70b4dbe2123",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:51:03Z",
+  "gbl_mdModified_dt": "2026-12-07T09:59:41Z",
   "dct_title_s": "Belize: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(-89.23, -88.11, 18.5, 15.89)",
   "dcat_bbox": "ENVELOPE(-89.23, -88.11, 18.5, 15.89)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-belize\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_BZ_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-belize\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_BZ_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_BZ_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_BZ_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_BZ_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_BZ_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_BZ_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_BZ_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_BZ_20261201.gpkg (Geopackage)\"}]}"
 }

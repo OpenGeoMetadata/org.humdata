@@ -1,7 +1,7 @@
 {
   "id": "hdx-9b9af77e-1d8c-4eaa-8f8a-21d28e0ebd96",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:46:06Z",
+  "gbl_mdModified_dt": "2026-12-06T11:10:51Z",
   "dct_title_s": "Morocco: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(-17.02, -1.12, 35.76, 21.42)",
   "dcat_bbox": "ENVELOPE(-17.02, -1.12, 35.76, 21.42)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-morocco\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_MA_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-morocco\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_MA_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_MA_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_MA_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_MA_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_MA_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_MA_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_MA_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_MA_20261201.gpkg (Geopackage)\"}]}"
 }

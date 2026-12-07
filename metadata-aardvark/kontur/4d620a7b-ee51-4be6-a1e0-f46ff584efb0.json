@@ -1,7 +1,7 @@
 {
   "id": "hdx-4d620a7b-ee51-4be6-a1e0-f46ff584efb0",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:45:27Z",
+  "gbl_mdModified_dt": "2026-12-07T09:55:37Z",
   "dct_title_s": "Uruguay: Administrative Division with Aggregated Population",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,11 +33,15 @@
   "locn_geometry": "ENVELOPE(-58.43, -53.21, -30.11, -34.95)",
   "dcat_bbox": "ENVELOPE(-58.43, -53.21, -30.11, -34.95)",
   "dct_temporal_sm": [
-    "2022"
+    "2022-2026"
   ],
   "gbl_indexYear_im": [
-    2022
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-uruguay\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_UY_20220407.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-boundaries-uruguay\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_boundaries_UY_20220407.gpkg.gz\",\"label\":\"kontur_boundaries_UY_20220407.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_UY_20230628.gpkg.gz\",\"label\":\"kontur_boundaries_UY_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_topology_boundaries_UY_20230628.gpkg.gz\",\"label\":\"kontur_topology_boundaries_UY_20230628.gpkg (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_boundaries_UY_20261201.gpkg.gz\",\"label\":\"kontur_boundaries_UY_20261201.gpkg (Geopackage)\"}]}"
 }

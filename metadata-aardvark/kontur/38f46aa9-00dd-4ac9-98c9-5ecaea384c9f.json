@@ -1,7 +1,7 @@
 {
   "id": "hdx-38f46aa9-00dd-4ac9-98c9-5ecaea384c9f",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-05-07T12:30:14Z",
+  "gbl_mdModified_dt": "2026-12-07T09:32:53Z",
   "dct_title_s": "Kontur Population: Global Population Density for 400m H3 Hexagons",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,14 +33,17 @@
   "locn_geometry": "ENVELOPE(-180.0, 180.0, 90.0, -90.0)",
   "dcat_bbox": "ENVELOPE(-180.0, 180.0, 90.0, -90.0)",
   "dct_temporal_sm": [
-    "2020-2023"
+    "2020-2026"
   ],
   "gbl_indexYear_im": [
     2020,
     2021,
     2022,
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "Geopackage",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-dataset\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_population_20231101.gpkg.gz\",\"label\":\"Geopackage\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/kontur-population-dataset\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.eu-central-1.amazonaws.com/kontur_datasets/kontur_population_20231101.gpkg.gz\",\"label\":\"kontur_population_20231101.gpkg.gz (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_20220630.gpkg.gz\",\"label\":\"kontur_population_20220630.gpkg.gz (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/38f46aa9-00dd-4ac9-98c9-5ecaea384c9f/resource/5973b5fc-44dd-468a-b216-b39a9bbd162f/download/kontur_population_20211109.gpkg.gz\",\"label\":\"kontur_population_20211109.gpkg.gz (Geopackage)\"},{\"url\":\"https://adhoc.kontur.io/data/kontur_population_20200928.gpkg.gz\",\"label\":\"kontur_population_20200928.gpkg.gz (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/38f46aa9-00dd-4ac9-98c9-5ecaea384c9f/resource/44ce1193-2ee7-4228-8756-f01360400050/download/kontur_population.gpkg.gz\",\"label\":\"kontur_population_20200311.gpkg.gz (Geopackage)\"},{\"url\":\"https://geodata-eu-central-1-kontur-public.s3.amazonaws.com/kontur_datasets/kontur_population_20261201.gpkg.gz\",\"label\":\"kontur_population_20261201.gpkg.gz (Geopackage)\"}]}"
 }

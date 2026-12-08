@@ -1,27 +1,31 @@
 {
   "id": "hdx-5abb5b0c-f3e1-40c2-b633-9edfb0321924",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:36:17Z",
+  "gbl_mdModified_dt": "2026-12-08T00:03:23Z",
   "dct_title_s": "Aruba - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Aruba administrative level 0 boundaries (COD-AB) dataset. These administrative boundaries were established in: 1986 NOTE: The time period of the dataset is based on Aruba's 1 January 1986 succession from the former Netherlands Antilles. This COD-AB was most recently reviewed for accuracy and necessary changes in December 2024. The COD-AB does not require any update. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Aruba [COD-PS](https://data.humdata.org/dataset/cod-ps-abw). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 17, 2025."
+    "Aruba administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 8 - Admin 2: 55 Dates associated with this dataset: - 31 August 2023: valid for use by the humanitarian community - 31 August 2023: last edit to the dataset before publishing - 31 August 2023: boundaries created by the source Contributed by [UNHCR - The UN Refugee Agency](https://data.humdata.org/organization/unhcr). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "www.gadm.org"
+    "Center for International Earth Science Information Network (CIESIN) - Columbia University"
   ],
   "dcat_keyword_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Aruba"
@@ -29,49 +33,11 @@
   "locn_geometry": "ENVELOPE(-70.07, -69.87, 12.64, 12.41)",
   "dcat_bbox": "ENVELOPE(-70.07, -69.87, 12.64, 12.41)",
   "dct_temporal_sm": [
-    "1986-2024"
+    "2023"
   ],
   "gbl_indexYear_im": [
-    1986,
-    1987,
-    1988,
-    1989,
-    1990,
-    1991,
-    1992,
-    1993,
-    1994,
-    1995,
-    1996,
-    1997,
-    1998,
-    1999,
-    2000,
-    2001,
-    2002,
-    2003,
-    2004,
-    2005,
-    2006,
-    2007,
-    2008,
-    2009,
-    2010,
-    2011,
-    2012,
-    2013,
-    2014,
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024
+    2023
   ],
-  "dct_format_s": "XLS",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-abw\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/5abb5b0c-f3e1-40c2-b633-9edfb0321924/resource/4ea03d7d-ca52-44f2-950a-3e32fb7a2de3/download/abw_admgz.xls\",\"label\":\"abw_admgz.xls (XLS)\"},{\"url\":\"https://data.humdata.org/dataset/5abb5b0c-f3e1-40c2-b633-9edfb0321924/resource/9c746c58-96c0-4676-8488-fc4bd3558064/download/abw_admbnda_adm0_2020.zip\",\"label\":\"abw_admbnda_adm0_2020.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/5abb5b0c-f3e1-40c2-b633-9edfb0321924/resource/29e28cce-7c13-428e-80a5-dd283424ba78/download/abw_admbnda_adm0_2020.emf\",\"label\":\"abw_admbnda_adm0_2020.emf (EMF)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-abw\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/5abb5b0c-f3e1-40c2-b633-9edfb0321924/resource/2c2e47eb-4686-45e0-b288-b0037c6677ee/download/abw_admin_boundaries.gdb.zip\",\"label\":\"abw_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/5abb5b0c-f3e1-40c2-b633-9edfb0321924/resource/a30cefe7-3a19-4393-89af-cbb6534f81fc/download/abw_admin_boundaries.shp.zip\",\"label\":\"abw_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/5abb5b0c-f3e1-40c2-b633-9edfb0321924/resource/31efa969-ffd4-488a-9bb3-8af2f99edeec/download/abw_admin_boundaries.geojson.zip\",\"label\":\"abw_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/5abb5b0c-f3e1-40c2-b633-9edfb0321924/resource/ca192603-1b73-47b7-829d-7c5a4df2df2b/download/abw_admin_boundaries.xlsx\",\"label\":\"abw_admin_boundaries.xlsx (XLSX)\"}]}"
 }

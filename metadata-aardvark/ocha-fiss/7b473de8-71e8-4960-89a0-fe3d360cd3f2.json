@@ -1,14 +1,14 @@
 {
   "id": "hdx-7b473de8-71e8-4960-89a0-fe3d360cd3f2",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:39:19Z",
+  "gbl_mdModified_dt": "2026-12-08T02:36:06Z",
   "dct_title_s": "Turks and Caicos Islands - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "\"Turks and Caicos Islands administrative level 0-2 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. NOTE: COD-PS covers only ADM0. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Turks and Caicos Islands [COD-PS](https://data.humdata.org/dataset/cod-ps-tca). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 6 feature(s). The normal administrative level 1 feature type is \"\"District\"\". Administrative level 2 contains 30 feature(s). The normal administrative level 2 feature type is \"\"currently not known\"\". Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 9, 2025.\""
+    "Turks and Caicos Islands administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 6 Dates associated with this dataset: - 09 September 2017: valid for use by the humanitarian community - 07 September 2023: last edit to the dataset before publishing - 09 September 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,11 +19,13 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Turks and Caicos Islands"
@@ -36,6 +38,6 @@
   "gbl_indexYear_im": [
     2017
   ],
-  "dct_format_s": "SHP",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-tca\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/7b473de8-71e8-4960-89a0-fe3d360cd3f2/resource/97324089-ba12-400b-9717-f3871423f8ef/download/tca_admbnda_gadm_shp.zip\",\"label\":\"tca_admbnda_gadm_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/7b473de8-71e8-4960-89a0-fe3d360cd3f2/resource/3aa32ef2-eb7d-4b88-b263-3deb71f0e854/download/tca_admbnda_gadm_emf.zip\",\"label\":\"tca_admbnda_gadm_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/7b473de8-71e8-4960-89a0-fe3d360cd3f2/resource/ffa30dab-945c-47c2-b105-3c9faf09041d/download/tca_gazetteer.xlsx\",\"label\":\"tca_gazetteer.xlsx (XLSX)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-tca\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/7b473de8-71e8-4960-89a0-fe3d360cd3f2/resource/776d84d3-200e-4eb3-8529-23ae77a736e8/download/tca_admin_boundaries.gdb.zip\",\"label\":\"tca_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/7b473de8-71e8-4960-89a0-fe3d360cd3f2/resource/33f8e2de-8b1b-49d2-8a14-f78c8d094789/download/tca_admin_boundaries.shp.zip\",\"label\":\"tca_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/7b473de8-71e8-4960-89a0-fe3d360cd3f2/resource/52b5b4a4-ca33-4d19-9e65-03b64f7c96fa/download/tca_admin_boundaries.geojson.zip\",\"label\":\"tca_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/7b473de8-71e8-4960-89a0-fe3d360cd3f2/resource/f2f95f2a-38d6-4bb3-ab01-fc3cf5f9e056/download/tca_admin_boundaries.xlsx\",\"label\":\"tca_admin_boundaries.xlsx (XLSX)\"}]}"
 }

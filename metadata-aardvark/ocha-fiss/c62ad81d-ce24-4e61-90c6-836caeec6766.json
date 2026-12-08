@@ -1,14 +1,14 @@
 {
   "id": "hdx-c62ad81d-ce24-4e61-90c6-836caeec6766",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:36:22Z",
+  "gbl_mdModified_dt": "2026-12-08T00:10:06Z",
   "dct_title_s": "Albania - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Albania administrative level 0-3 boundaries (COD-AB) dataset. These administrative boundaries were established in: 2015 NOTE: See COD-AB caveats about a multi-part ADM2 feature. See Caveats about two ADM2 featgure names. The HDX metadata dates are based on the enactment of the most recent administrative structure adjustments on June 21 2015. This COD-AB was most recently reviewed for accuracy and necessary changes in November 2024. The COD-AB does not require any update. Sourced from www.gadm.org and UNHCR Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Albania [COD-PS](https://data.humdata.org/dataset/cod-ps-alb). No edge-matched (COD-EM) version of this COD-AB has yet been prepared. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 12 feature(s). The normal administrative level 1 feature type is 'County'. Administrative level 2 contains 61 feature(s). The normal administrative level 2 feature type is 'Municipality'. Administrative level 3 contains 374 feature(s). The normal administrative level 3 feature type is 'Administrative Unit'. Recommended cartographic projection: Europe Albers Equal Area Conic This metadata was last updated on January 17, 2025."
+    "Albania administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 12 - Admin 2: 61 - Admin 3: 374 Dates associated with this dataset: - 21 June 2015: valid for use by the humanitarian community - 21 December 2019: last edit to the dataset before publishing - 21 June 2015: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,11 +19,13 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Albania"
@@ -36,6 +38,6 @@
   "gbl_indexYear_im": [
     2015
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-alb\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/c62ad81d-ce24-4e61-90c6-836caeec6766/resource/cfd4c958-a5e6-4f71-b267-15c1227d2c60/download/alb_adm_gz_2019_v6.xlsx\",\"label\":\"alb_adm_gz_2019_v6.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/c62ad81d-ce24-4e61-90c6-836caeec6766/resource/8b4c10c8-9351-44e0-91af-6181e3b335e4/download/alb_adm_2019b_shp.zip\",\"label\":\"alb_adm_2019b_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/c62ad81d-ce24-4e61-90c6-836caeec6766/resource/1bfd8957-251e-4cda-9839-0d5fca1dbad0/download/alb_adm_2019b_emf.zip\",\"label\":\"alb_adm_2019b_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/c62ad81d-ce24-4e61-90c6-836caeec6766/resource/7fdd64fe-af3b-497f-bd11-ae92638cb58a/download/alb_adm_2019_gdb.gdb.zip\",\"label\":\"alb_adm_2019_GDB.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-alb\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/c62ad81d-ce24-4e61-90c6-836caeec6766/resource/7600e562-92b1-47e5-8110-f017cb2d644a/download/alb_admin_boundaries.gdb.zip\",\"label\":\"alb_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/c62ad81d-ce24-4e61-90c6-836caeec6766/resource/cbe8280e-1c6f-4675-9c69-c9a35bee590b/download/alb_admin_boundaries.shp.zip\",\"label\":\"alb_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/c62ad81d-ce24-4e61-90c6-836caeec6766/resource/52cdd283-8bc5-4249-81cd-1214ac077ef6/download/alb_admin_boundaries.geojson.zip\",\"label\":\"alb_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/c62ad81d-ce24-4e61-90c6-836caeec6766/resource/3f4ecc4c-975e-4be6-b822-58357775ca48/download/alb_admin_boundaries.xlsx\",\"label\":\"alb_admin_boundaries.xlsx (XLSX)\"}]}"
 }

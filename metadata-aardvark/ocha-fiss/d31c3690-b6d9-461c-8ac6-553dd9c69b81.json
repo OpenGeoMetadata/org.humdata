@@ -1,29 +1,31 @@
 {
   "id": "hdx-d31c3690-b6d9-461c-8ac6-553dd9c69b81",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:39:35Z",
+  "gbl_mdModified_dt": "2026-12-08T03:16:58Z",
   "dct_title_s": "Uruguay - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Uruguay administrative level 0-2 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Uruguay [COD-PS](https://data.humdata.org/dataset/cod-ps-ury). No edge-matched (COD-EM) version of this COD-AB has yet been prepared. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 19 feature(s). The normal administrative level 1 feature type is \"\"department (departamento)\"\". Administrative level 2 contains 204 feature(s). The normal administrative level 2 feature type is \"\"poblacion (población)\"\". Recommended cartographic projection: South America Albers Equal Area Conic This metadata was last updated on January 9, 2025."
+    "Uruguay administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 19 - Admin 2: 203 Dates associated with this dataset: - 15 April 2023: valid for use by the humanitarian community - 15 April 2023: last edit to the dataset before publishing - 15 April 2023: boundaries created by the source Contributed by [UNHCR - The UN Refugee Agency](https://data.humdata.org/organization/unhcr). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "www.gadm.org"
+    "Instituto Nacional de Estadistica"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Uruguay"
@@ -31,11 +33,11 @@
   "locn_geometry": "ENVELOPE(-58.43, -53.21, -30.11, -34.95)",
   "dcat_bbox": "ENVELOPE(-58.43, -53.21, -30.11, -34.95)",
   "dct_temporal_sm": [
-    "2017"
+    "2023"
   ],
   "gbl_indexYear_im": [
-    2017
+    2023
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-ury\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/d31c3690-b6d9-461c-8ac6-553dd9c69b81/resource/67cfdd31-7a90-49cf-aae2-6bf424a40990/download/ury_admgaz_2020.xlsx\",\"label\":\"ury_admgaz_2020.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/d31c3690-b6d9-461c-8ac6-553dd9c69b81/resource/75c7c51c-8f05-4b49-8b47-2f94112f986c/download/ury_adm_2020_shp.zip\",\"label\":\"ury_adm_2020_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/d31c3690-b6d9-461c-8ac6-553dd9c69b81/resource/540827a4-77e4-474d-a78c-c02a93f17cb6/download/ury_adm_2020_emf.zip\",\"label\":\"ury_adm_2020_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/d31c3690-b6d9-461c-8ac6-553dd9c69b81/resource/01cf4d27-85b6-4ea9-bf7f-e97eb7e62a19/download/ury_adm_2020.gdb.zip\",\"label\":\"ury_adm_2020.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-ury\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/d31c3690-b6d9-461c-8ac6-553dd9c69b81/resource/488e339d-44e4-4124-9c13-85397a51d638/download/ury_admin_boundaries.gdb.zip\",\"label\":\"ury_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/d31c3690-b6d9-461c-8ac6-553dd9c69b81/resource/a977a091-8d0b-47ad-9b54-1fe2070b0937/download/ury_admin_boundaries.shp.zip\",\"label\":\"ury_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/d31c3690-b6d9-461c-8ac6-553dd9c69b81/resource/b927f286-fdfa-4fe4-82bd-18321d2488e9/download/ury_admin_boundaries.geojson.zip\",\"label\":\"ury_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/d31c3690-b6d9-461c-8ac6-553dd9c69b81/resource/c6ff9a36-431f-4dfb-be51-ce40a7a1279d/download/ury_admin_boundaries.xlsx\",\"label\":\"ury_admin_boundaries.xlsx (XLSX)\"}]}"
 }

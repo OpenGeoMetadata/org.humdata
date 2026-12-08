@@ -1,21 +1,21 @@
 {
   "id": "hdx-ceee47a3-cd1d-4eae-ab93-87d6f2ca00b9",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:15Z",
+  "gbl_mdModified_dt": "2026-12-08T01:03:07Z",
   "dct_title_s": "Djibouti - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Djibouti administrative level 0-2 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Djibouti [COD-PS](https://data.humdata.org/dataset/cod-ps-dji). No edge-matched (COD-EM) version of this COD-AB has yet been prepared. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 6 feature(s). The normal administrative level 1 feature type is \"\"currently not known\"\". Administrative level 2 contains 20 feature(s). The normal administrative level 2 feature type is \"\"currently not known\"\". Recommended cartographic projection: Africa Albers Equal Area Conic This metadata was last updated on January 9, 2025."
+    "Djibouti administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 6 - Admin 2: 23 - Admin 3: 93 , partial coverage Dates associated with this dataset: - 23 January 2023: valid for use by the humanitarian community - 23 January 2023: last edit to the dataset before publishing Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "www.gadm.org"
+    "DISED"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,11 +33,11 @@
   "locn_geometry": "ENVELOPE(41.66, 43.32, 12.7, 10.93)",
   "dcat_bbox": "ENVELOPE(41.66, 43.32, 12.7, 10.93)",
   "dct_temporal_sm": [
-    "2022"
+    "2023"
   ],
   "gbl_indexYear_im": [
-    2022
+    2023
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-dji\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ceee47a3-cd1d-4eae-ab93-87d6f2ca00b9/resource/f7873681-7ab1-4d45-b66d-ecb3d02d7a3b/download/dji_admgz_gadm_2022.xlsx\",\"label\":\"dji_admgz_gadm_2022.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/ceee47a3-cd1d-4eae-ab93-87d6f2ca00b9/resource/fd8a241a-bd65-4dc2-bb64-1e79e2e27673/download/dji_adm_gadm_2022_shp.zip\",\"label\":\"dji_adm_gadm_2022_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ceee47a3-cd1d-4eae-ab93-87d6f2ca00b9/resource/561ef681-39ab-4070-8b7d-1138f90ef240/download/dji_adm_gadm_2022_gdb.zip\",\"label\":\"dji_adm_gadm_2022_GDB.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-dji\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ceee47a3-cd1d-4eae-ab93-87d6f2ca00b9/resource/02fa559f-5dae-4b1f-86bb-6365d9f610e7/download/dji_admin_boundaries.gdb.zip\",\"label\":\"dji_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/ceee47a3-cd1d-4eae-ab93-87d6f2ca00b9/resource/476d6246-4ee5-46ab-967d-0836a8ff1b70/download/dji_admin_boundaries.shp.zip\",\"label\":\"dji_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ceee47a3-cd1d-4eae-ab93-87d6f2ca00b9/resource/f8e93f7f-9fa5-4303-8c3c-94c5d3255649/download/dji_admin_boundaries.geojson.zip\",\"label\":\"dji_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/ceee47a3-cd1d-4eae-ab93-87d6f2ca00b9/resource/6a3461e8-e67b-44e5-bcb0-d0a84b714859/download/dji_admin_boundaries.xlsx\",\"label\":\"dji_admin_boundaries.xlsx (XLSX)\"}]}"
 }

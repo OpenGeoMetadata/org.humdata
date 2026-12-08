@@ -1,14 +1,14 @@
 {
   "id": "hdx-01381a57-754f-46f4-ba1a-763f78796401",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:14Z",
+  "gbl_mdModified_dt": "2026-12-08T01:00:53Z",
   "dct_title_s": "Cayman Islands - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Cayman Islands administrative level 0-1 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Cayman Islands [COD-PS](https://data.humdata.org/dataset/cod-ps-cym). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 6 feature(s). The normal administrative level 1 feature type is 'District'. Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 18, 2025."
+    "Cayman Islands administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 6 Dates associated with this dataset: - 24 March 2020: valid for use by the humanitarian community - 24 March 2020: last edit to the dataset before publishing - 24 March 2020: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,11 +19,13 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Cayman Islands"
@@ -36,6 +38,6 @@
   "gbl_indexYear_im": [
     2020
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-cym\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/01381a57-754f-46f4-ba1a-763f78796401/resource/92017521-cf60-470f-a01e-d74ea79adb19/download/cym_admgz_2020.xlsx\",\"label\":\"cym_admgz_2020.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/01381a57-754f-46f4-ba1a-763f78796401/resource/f0fb4f6a-d74a-4f82-84e9-f5624276efd4/download/cym_adm_2020_shp.zip\",\"label\":\"cym_adm_2020_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/01381a57-754f-46f4-ba1a-763f78796401/resource/1cd4fc78-383e-43e9-9b74-e1b84e4ccb87/download/cym_adm_2020_emf.zip\",\"label\":\"cym_adm_2020_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/01381a57-754f-46f4-ba1a-763f78796401/resource/081ce63a-9622-4a01-b2b1-db11ee504479/download/cym_adm_2020.gdb.zip\",\"label\":\"cym_adm_2020.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-cym\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/01381a57-754f-46f4-ba1a-763f78796401/resource/f058ef8f-e00f-4490-ba78-6f16fab188ac/download/cym_admin_boundaries.gdb.zip\",\"label\":\"cym_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/01381a57-754f-46f4-ba1a-763f78796401/resource/f2f9bb6a-b261-4fff-a9b5-3f2c37e7b6e8/download/cym_admin_boundaries.shp.zip\",\"label\":\"cym_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/01381a57-754f-46f4-ba1a-763f78796401/resource/1d582c09-b227-4925-b558-156c034ed260/download/cym_admin_boundaries.geojson.zip\",\"label\":\"cym_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/01381a57-754f-46f4-ba1a-763f78796401/resource/66912c8c-0a3d-47e0-95ea-981091859b5f/download/cym_admin_boundaries.xlsx\",\"label\":\"cym_admin_boundaries.xlsx (XLSX)\"}]}"
 }

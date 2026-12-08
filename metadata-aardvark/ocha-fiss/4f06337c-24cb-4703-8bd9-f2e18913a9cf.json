@@ -1,33 +1,31 @@
 {
   "id": "hdx-4f06337c-24cb-4703-8bd9-f2e18913a9cf",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:36:46Z",
+  "gbl_mdModified_dt": "2026-12-08T00:26:13Z",
   "dct_title_s": "Bermuda - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Bermuda administrative level 0-2 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. NOTE: See COD-AB caveats about ADM2, and 'Hamilton' features. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Bermuda [COD-PS](https://data.humdata.org/dataset/cod-ps-bmu). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 9 feature(s). The normal administrative level 1 feature type is 'Parish'. Administrative level 2 contains 9 feature(s). The normal administrative level 2 feature type is 'Municipality'. Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 17, 2025."
+    "Bermuda administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 11 Dates associated with this dataset: - 15 April 2023: valid for use by the humanitarian community - 15 April 2023: last edit to the dataset before publishing - 15 April 2023: boundaries created by the source Contributed by [UNHCR - The UN Refugee Agency](https://data.humdata.org/organization/unhcr). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "www.gadm.org"
+    "OpenStreetMap (OSM)"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
     "gazetteer",
-    "geodata",
-    "hxl"
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
     "gazetteer",
-    "geodata",
-    "hxl"
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Bermuda"
@@ -35,11 +33,11 @@
   "locn_geometry": "ENVELOPE(-64.89, -64.64, 32.39, 32.24)",
   "dcat_bbox": "ENVELOPE(-64.89, -64.64, 32.39, 32.24)",
   "dct_temporal_sm": [
-    "2017"
+    "2023"
   ],
   "gbl_indexYear_im": [
-    2017
+    2023
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-bmu\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/4f06337c-24cb-4703-8bd9-f2e18913a9cf/resource/e51eef69-e075-442c-87e6-96d139d615a1/download/bmu_gazetteer.xlsx\",\"label\":\"bmu_gazetteer.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/4f06337c-24cb-4703-8bd9-f2e18913a9cf/resource/6874da9f-b142-4504-b52d-9b0cc5ed0285/download/bmu_adm_2019_shp.zip\",\"label\":\"bmu_adm_2019_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/4f06337c-24cb-4703-8bd9-f2e18913a9cf/resource/f1fda545-8c35-4b7a-84b9-5957a8024a18/download/bmu_adm_2019_emf.zip\",\"label\":\"bmu_adm_2019_EMF.zip (EMF)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-bmu\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/4f06337c-24cb-4703-8bd9-f2e18913a9cf/resource/d57f1608-3159-482e-a2ce-488332b760e4/download/bmu_admin_boundaries.gdb.zip\",\"label\":\"bmu_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/4f06337c-24cb-4703-8bd9-f2e18913a9cf/resource/06a7ea40-2f62-450a-989e-70b3e92ff49c/download/bmu_admin_boundaries.shp.zip\",\"label\":\"bmu_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/4f06337c-24cb-4703-8bd9-f2e18913a9cf/resource/668b971d-b887-4891-bbb2-5b1fd350cf47/download/bmu_admin_boundaries.geojson.zip\",\"label\":\"bmu_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/4f06337c-24cb-4703-8bd9-f2e18913a9cf/resource/77d21382-270e-41da-baed-5131715c26eb/download/bmu_admin_boundaries.xlsx\",\"label\":\"bmu_admin_boundaries.xlsx (XLSX)\"}]}"
 }

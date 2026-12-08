@@ -1,21 +1,21 @@
 {
   "id": "hdx-3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:15Z",
+  "gbl_mdModified_dt": "2026-12-08T01:53:30Z",
   "dct_title_s": "Republic of Moldova - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Republic of Moldova administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 37 Dates associated with this dataset: - 18 December 2024: dataset reviewed for accuracy and completeness - 10 May 2022: valid for use by the humanitarian community - 13 May 2022: last edit to the dataset before publishing - 13 May 2022: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Republic of Moldova administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 37 - Admin 2: 982 Dates associated with this dataset: - 01 January 2016: valid for use by the humanitarian community - 01 January 2016: last edit to the dataset before publishing - 01 January 2016: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "UNHCR"
+    "Institute of Geodesy, Engineering Research and Cadastre"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,13 +33,11 @@
   "locn_geometry": "ENVELOPE(26.62, 30.02, 48.47, 45.49)",
   "dcat_bbox": "ENVELOPE(26.62, 30.02, 48.47, 45.49)",
   "dct_temporal_sm": [
-    "2022-2024"
+    "2016"
   ],
   "gbl_indexYear_im": [
-    2022,
-    2023,
-    2024
+    2016
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-mda\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc/resource/2867d578-40e5-4577-a0e5-90970965093b/download/mda_admin_boundaries.gdb.zip\",\"label\":\"mda_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc/resource/602e52f8-e6d7-43ab-9ff5-41c3d01e64ac/download/mda_admin_boundaries.shp.zip\",\"label\":\"mda_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc/resource/04240ad4-6600-4d0d-b686-42cd6c8f624c/download/mda_admin_boundaries.geojson.zip\",\"label\":\"mda_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc/resource/4861dcb6-bafe-4917-9a9c-bdf609876966/download/mda_admin_boundaries.xlsx\",\"label\":\"mda_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-mda\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc/resource/2867d578-40e5-4577-a0e5-90970965093b/download/mda_admin_boundaries.gdb.zip\",\"label\":\"mda_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc/resource/07afe8b8-10e7-45b6-bc2b-ab1c8624b0b0/download/mda_admin_boundaries.shp.zip\",\"label\":\"mda_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc/resource/e149b7f4-5874-4852-84e3-50a95de9e3a0/download/mda_admin_boundaries.geojson.zip\",\"label\":\"mda_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/3cd53554-3ad7-4aae-b862-9bbbc6fa3bfc/resource/34885d6f-0953-4316-945c-1afcd0eef065/download/mda_admin_boundaries.xlsx\",\"label\":\"mda_admin_boundaries.xlsx (XLSX)\"}]}"
 }

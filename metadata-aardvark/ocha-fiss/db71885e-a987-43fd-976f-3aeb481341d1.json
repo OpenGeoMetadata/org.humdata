@@ -1,27 +1,31 @@
 {
   "id": "hdx-db71885e-a987-43fd-976f-3aeb481341d1",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:39:40Z",
+  "gbl_mdModified_dt": "2026-12-08T03:26:45Z",
   "dct_title_s": "British Virgin Islands - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "British Virgin Islands administrative level 0-1 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the British Virgin Islands [COD-PS](https://data.humdata.org/dataset/cod-ps-vgb). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 6 feature(s). The normal administrative level 1 feature type is \"\"District\"\". Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 9, 2025."
+    "British Virgin Islands administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 5 Dates associated with this dataset: - 15 April 2023: valid for use by the humanitarian community - 15 April 2023: last edit to the dataset before publishing - 15 April 2023: boundaries created by the source Contributed by [UNHCR - The UN Refugee Agency](https://data.humdata.org/organization/unhcr). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "www.gadm.org"
+    "GADM"
   ],
   "dcat_keyword_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "British Virgin Islands"
@@ -29,11 +33,11 @@
   "locn_geometry": "ENVELOPE(-64.78, -64.27, 18.75, 18.33)",
   "dcat_bbox": "ENVELOPE(-64.78, -64.27, 18.75, 18.33)",
   "dct_temporal_sm": [
-    "2017"
+    "2023"
   ],
   "gbl_indexYear_im": [
-    2017
+    2023
   ],
-  "dct_format_s": "SHP",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-vgb\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/db71885e-a987-43fd-976f-3aeb481341d1/resource/84452caa-224d-4d9b-8cb4-35eb182f9e9d/download/vgb_adm_2020_shp.zip\",\"label\":\"vgb_adm_2020_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/db71885e-a987-43fd-976f-3aeb481341d1/resource/ffaf3b7f-9109-4439-8b55-71e97b40a667/download/vgb_adm_2020_emf.zip\",\"label\":\"vgb_adm_2020_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/db71885e-a987-43fd-976f-3aeb481341d1/resource/d446e9d9-4a89-4ac0-9219-33bc80511549/download/vgb_adm_2020.gdb.zip\",\"label\":\"vgb_adm_2020.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/db71885e-a987-43fd-976f-3aeb481341d1/resource/ceeb94af-f856-4d2f-aca7-430c6045b0f6/download/vgb_admgz_2020.xlsx\",\"label\":\"vgb_admgz_2020.xlsx (XLSX)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-vgb\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/db71885e-a987-43fd-976f-3aeb481341d1/resource/ab76427e-b3c3-43ff-8579-b0e98cfc1d79/download/vgb_admin_boundaries.gdb.zip\",\"label\":\"vgb_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/db71885e-a987-43fd-976f-3aeb481341d1/resource/36dcd955-1f2a-4560-917a-3aa5493a0fb7/download/vgb_admin_boundaries.shp.zip\",\"label\":\"vgb_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/db71885e-a987-43fd-976f-3aeb481341d1/resource/b6bb2d58-0185-424d-a64b-cbd6680729d4/download/vgb_admin_boundaries.geojson.zip\",\"label\":\"vgb_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/db71885e-a987-43fd-976f-3aeb481341d1/resource/3d188df4-2497-4ee1-8eeb-3d52e8590a9e/download/vgb_admin_boundaries.xlsx\",\"label\":\"vgb_admin_boundaries.xlsx (XLSX)\"}]}"
 }

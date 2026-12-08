@@ -1,0 +1,50 @@
+{
+  "id": "hdx-ab3c7592-3b0c-41cd-999a-2919a6b243f2",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T01:07:12Z",
+  "dct_title_s": "Ecuador - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Ecuador administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 25 - Admin 2: 224 - Admin 3: 1040 Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 24 July 2019: valid for use by the humanitarian community - 30 May 2017: last edit to the dataset before publishing - 30 May 2017: boundaries created by the source Contributed by [OCHA Latin America and the Caribbean (ROLAC)](https://data.humdata.org/organization/ocha-rolac). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "INEC - Instituto Nacional de Estadística y Censos"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Ecuador"
+  ],
+  "locn_geometry": "ENVELOPE(-80.97, -75.23, 1.38, -4.96)",
+  "dcat_bbox": "ENVELOPE(-80.97, -75.23, 1.38, -4.96)",
+  "dct_temporal_sm": [
+    "2019-2026"
+  ],
+  "gbl_indexYear_im": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-ecu\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ab3c7592-3b0c-41cd-999a-2919a6b243f2/resource/bd84be8b-f019-4a6d-b5d9-55c89425e6eb/download/ecu_admin_boundaries.gdb.zip\",\"label\":\"ecu_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/ab3c7592-3b0c-41cd-999a-2919a6b243f2/resource/19b024a3-f8cf-4db6-8ecf-df20fc766251/download/ecu_admin_boundaries.shp.zip\",\"label\":\"ecu_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ab3c7592-3b0c-41cd-999a-2919a6b243f2/resource/cebeb2be-8933-4339-9364-e1c0ecb98dc8/download/ecu_admin_boundaries.geojson.zip\",\"label\":\"ecu_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/ab3c7592-3b0c-41cd-999a-2919a6b243f2/resource/a0164822-b525-4a91-9656-412f7abe3a45/download/ecu_admin_boundaries.xlsx\",\"label\":\"ecu_admin_boundaries.xlsx (XLSX)\"}]}"
+}

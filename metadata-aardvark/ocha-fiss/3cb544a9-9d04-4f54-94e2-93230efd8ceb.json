@@ -1,21 +1,21 @@
 {
   "id": "hdx-3cb544a9-9d04-4f54-94e2-93230efd8ceb",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-30T20:32:25Z",
+  "gbl_mdModified_dt": "2026-12-08T03:29:28Z",
   "dct_title_s": "Viet Nam - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Viet Nam administrative level 0-1 boundaries (COD-AB) dataset version 02. This dataset is structured into 1 level: - Admin 1: 34 Province Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 25 September 2025: valid for use by the humanitarian community - 25 September 2025: last edit to the dataset before publishing - 01 July 2025: boundaries created by the source Contributed by [OCHA Regional Office for Asia and the Pacific (ROAP)](https://data.humdata.org/organization/ocha-roap). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Viet Nam administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 34 - Admin 2: 3317 Dates associated with this dataset: - 18 February 2026: valid for use by the humanitarian community - 18 February 2026: last edit to the dataset before publishing - 18 February 2026: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "General Statistics Office of Vietnam (GSO)"
+    "Vietnam Department of Surveying, Mapping and Geographic Information - Ministry of Agriculture and Environment"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,12 +33,11 @@
   "locn_geometry": "ENVELOPE(102.17, 109.34, 23.35, 8.6)",
   "dcat_bbox": "ENVELOPE(102.17, 109.34, 23.35, 8.6)",
   "dct_temporal_sm": [
-    "2025-2026"
+    "2026"
   ],
   "gbl_indexYear_im": [
-    2025,
     2026
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-vnm\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/566f48d7-96fa-4af8-9a0f-cc1e84743e5f/download/vnm_admin_boundaries.gdb.zip\",\"label\":\"vnm_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/cb274bdf-f332-48bd-bfcc-d6fe3a5e4334/download/vnm_admin_boundaries.shp.zip\",\"label\":\"vnm_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/048a6012-a8c2-4fa9-be87-cb6c01e9afbf/download/vnm_admin_boundaries.geojson.zip\",\"label\":\"vnm_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/9bcbe922-d5ae-43c4-9067-29054b8e82ac/download/vnm_admin_boundaries.xlsx\",\"label\":\"vnm_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-vnm\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/566f48d7-96fa-4af8-9a0f-cc1e84743e5f/download/vnm_admin_boundaries.gdb.zip\",\"label\":\"vnm_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/a1c73cd3-f441-4e3e-88d3-013d8c9b8d21/download/vnm_admin_boundaries.shp.zip\",\"label\":\"vnm_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/cbba8fa0-277c-483e-a0eb-41f01519318d/download/vnm_admin_boundaries.geojson.zip\",\"label\":\"vnm_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/3cb544a9-9d04-4f54-94e2-93230efd8ceb/resource/c9c18b13-0bfb-4385-b620-3565e86f4d7b/download/vnm_admin_boundaries.xlsx\",\"label\":\"vnm_admin_boundaries.xlsx (XLSX)\"}]}"
 }

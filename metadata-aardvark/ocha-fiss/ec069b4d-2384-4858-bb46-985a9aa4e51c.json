@@ -1,0 +1,43 @@
+{
+  "id": "hdx-ec069b4d-2384-4858-bb46-985a9aa4e51c",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T01:12:03Z",
+  "dct_title_s": "Estonia - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Estonia administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 15 - Admin 2: 79 Dates associated with this dataset: - 01 January 2018: valid for use by the humanitarian community - 01 January 2018: last edit to the dataset before publishing - 01 January 2018: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Land and Spatial Developement Board"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Estonia"
+  ],
+  "locn_geometry": "ENVELOPE(23.34, 28.13, 59.61, 57.47)",
+  "dcat_bbox": "ENVELOPE(23.34, 28.13, 59.61, 57.47)",
+  "dct_temporal_sm": [
+    "2018"
+  ],
+  "gbl_indexYear_im": [
+    2018
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-est\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ec069b4d-2384-4858-bb46-985a9aa4e51c/resource/b2d217d1-e3ee-4ba2-8c52-392ee36cd51a/download/est_admin_boundaries.gdb.zip\",\"label\":\"est_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/ec069b4d-2384-4858-bb46-985a9aa4e51c/resource/6b40c718-fd7f-4356-80d8-8935386f5522/download/est_admin_boundaries.shp.zip\",\"label\":\"est_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ec069b4d-2384-4858-bb46-985a9aa4e51c/resource/fa8b6f49-7299-4ff5-879e-da1c537e7f9b/download/est_admin_boundaries.geojson.zip\",\"label\":\"est_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/ec069b4d-2384-4858-bb46-985a9aa4e51c/resource/f7d69931-eb2b-4dec-b5bf-5f7f6f921891/download/est_admin_boundaries.xlsx\",\"label\":\"est_admin_boundaries.xlsx (XLSX)\"}]}"
+}

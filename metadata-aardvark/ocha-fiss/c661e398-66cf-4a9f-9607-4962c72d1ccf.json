@@ -1,0 +1,43 @@
+{
+  "id": "hdx-c661e398-66cf-4a9f-9607-4962c72d1ccf",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T00:12:05Z",
+  "dct_title_s": "Argentina - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Argentina administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 24 - Admin 2: 526 Dates associated with this dataset: - 04 May 2020: valid for use by the humanitarian community - 19 April 2024: last edit to the dataset before publishing - 04 May 2020: boundaries created by the source Contributed by [OCHA Latin America and the Caribbean (ROLAC)](https://data.humdata.org/organization/ocha-rolac). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Instituto Geografico Nacional and UNHCR"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Argentina"
+  ],
+  "locn_geometry": "ENVELOPE(-73.42, -53.63, -21.83, -55.25)",
+  "dcat_bbox": "ENVELOPE(-73.42, -53.63, -21.83, -55.25)",
+  "dct_temporal_sm": [
+    "2020"
+  ],
+  "gbl_indexYear_im": [
+    2020
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-arg\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/c661e398-66cf-4a9f-9607-4962c72d1ccf/resource/04469a7d-c99b-4421-bc18-002ff2d5fc42/download/arg_admin_boundaries.gdb.zip\",\"label\":\"arg_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/c661e398-66cf-4a9f-9607-4962c72d1ccf/resource/7f20ce27-01a9-4b5e-9063-336bcca4d236/download/arg_admin_boundaries.shp.zip\",\"label\":\"arg_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/c661e398-66cf-4a9f-9607-4962c72d1ccf/resource/96c38038-c46b-4ed7-8b42-f1745db9368a/download/arg_admin_boundaries.geojson.zip\",\"label\":\"arg_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/c661e398-66cf-4a9f-9607-4962c72d1ccf/resource/8ccc1867-7271-4ef9-8172-d8f0640759b4/download/arg_admin_boundaries.xlsx\",\"label\":\"arg_admin_boundaries.xlsx (XLSX)\"}]}"
+}

@@ -1,0 +1,43 @@
+{
+  "id": "hdx-b013dd8d-a59d-4d96-835f-a893893d057a",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T01:13:00Z",
+  "dct_title_s": "Finland - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Finland administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 18 - Admin 2: 293 Dates associated with this dataset: - 01 January 2021: valid for use by the humanitarian community - 01 January 2021: last edit to the dataset before publishing - 01 January 2021: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "National Land Survey of Finland"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Finland"
+  ],
+  "locn_geometry": "ENVELOPE(20.65, 31.52, 70.16, 59.85)",
+  "dcat_bbox": "ENVELOPE(20.65, 31.52, 70.16, 59.85)",
+  "dct_temporal_sm": [
+    "2021"
+  ],
+  "gbl_indexYear_im": [
+    2021
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-fin\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/b013dd8d-a59d-4d96-835f-a893893d057a/resource/cc3f9d90-debb-4465-9626-1afd76d9378a/download/fin_admin_boundaries.gdb.zip\",\"label\":\"fin_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/b013dd8d-a59d-4d96-835f-a893893d057a/resource/8d8e06d4-8111-4b7d-a110-c751b960726d/download/fin_admin_boundaries.shp.zip\",\"label\":\"fin_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/b013dd8d-a59d-4d96-835f-a893893d057a/resource/f3702ee1-c857-4a80-8b69-033cd85f26dd/download/fin_admin_boundaries.geojson.zip\",\"label\":\"fin_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/b013dd8d-a59d-4d96-835f-a893893d057a/resource/726771aa-1cee-4bad-9aad-4a3ea863755f/download/fin_admin_boundaries.xlsx\",\"label\":\"fin_admin_boundaries.xlsx (XLSX)\"}]}"
+}

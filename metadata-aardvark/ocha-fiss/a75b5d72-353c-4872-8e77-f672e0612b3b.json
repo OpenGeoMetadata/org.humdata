@@ -1,0 +1,43 @@
+{
+  "id": "hdx-a75b5d72-353c-4872-8e77-f672e0612b3b",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T01:03:08Z",
+  "dct_title_s": "Germany - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Germany administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 16 - Admin 2: 400 - Admin 3: 10956 Dates associated with this dataset: - 12 October 2024: valid for use by the humanitarian community - 12 October 2024: last edit to the dataset before publishing - 12 October 2024: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Federal Agency for Cartography and Geodesy"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Germany"
+  ],
+  "locn_geometry": "ENVELOPE(5.99, 15.02, 54.98, 47.3)",
+  "dcat_bbox": "ENVELOPE(5.99, 15.02, 54.98, 47.3)",
+  "dct_temporal_sm": [
+    "2024"
+  ],
+  "gbl_indexYear_im": [
+    2024
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-deu\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/a75b5d72-353c-4872-8e77-f672e0612b3b/resource/6a6c24e1-acdd-45ed-b3ad-c989e2600fc2/download/deu_admin_boundaries.gdb.zip\",\"label\":\"deu_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/a75b5d72-353c-4872-8e77-f672e0612b3b/resource/9a35dcdf-44c3-43ba-a28d-f1b10deee7a0/download/deu_admin_boundaries.shp.zip\",\"label\":\"deu_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/a75b5d72-353c-4872-8e77-f672e0612b3b/resource/64afe08e-d0fe-4613-9d4f-4eb820a073f2/download/deu_admin_boundaries.geojson.zip\",\"label\":\"deu_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/a75b5d72-353c-4872-8e77-f672e0612b3b/resource/eeeaac1e-5b39-4a24-9c19-1330ddf06135/download/deu_admin_boundaries.xlsx\",\"label\":\"deu_admin_boundaries.xlsx (XLSX)\"}]}"
+}

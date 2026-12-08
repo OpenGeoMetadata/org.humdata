@@ -1,0 +1,43 @@
+{
+  "id": "hdx-776dd627-a97a-4f86-9b0d-52ce64525120",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T02:28:19Z",
+  "dct_title_s": "Solomon Islands - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Solomon Islands administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 10 - Admin 2: 50 - Admin 3: 183 Dates associated with this dataset: - 12 January 2018: valid for use by the humanitarian community - 29 September 2021: last edit to the dataset before publishing - 12 January 2018: boundaries created by the source Contributed by [OCHA Regional Office for Asia and the Pacific (ROAP)](https://data.humdata.org/organization/ocha-roap). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Solomon Islands National Statistics Office (SINSO), 2009 Census of Population and Housing\t"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Solomon Islands"
+  ],
+  "locn_geometry": "ENVELOPE(156.49, 162.4, -6.6, -10.83)",
+  "dcat_bbox": "ENVELOPE(156.49, 162.4, -6.6, -10.83)",
+  "dct_temporal_sm": [
+    "2018"
+  ],
+  "gbl_indexYear_im": [
+    2018
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-slb\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/776dd627-a97a-4f86-9b0d-52ce64525120/resource/c6f3f7b6-e820-4320-9530-ea8add9cfc6c/download/slb_admin_boundaries.gdb.zip\",\"label\":\"slb_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/776dd627-a97a-4f86-9b0d-52ce64525120/resource/6abb2465-3b4a-4fb6-af06-6982be9ea39c/download/slb_admin_boundaries.shp.zip\",\"label\":\"slb_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/776dd627-a97a-4f86-9b0d-52ce64525120/resource/c9c6793a-23ef-4df3-a1c1-f71a96e10fd1/download/slb_admin_boundaries.geojson.zip\",\"label\":\"slb_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/776dd627-a97a-4f86-9b0d-52ce64525120/resource/a6301c3c-ff03-4e5e-8feb-f18f5ac566ea/download/slb_admin_boundaries.xlsx\",\"label\":\"slb_admin_boundaries.xlsx (XLSX)\"}]}"
+}

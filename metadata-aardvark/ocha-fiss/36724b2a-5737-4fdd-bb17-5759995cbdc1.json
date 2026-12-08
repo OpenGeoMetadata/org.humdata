@@ -1,0 +1,43 @@
+{
+  "id": "hdx-36724b2a-5737-4fdd-bb17-5759995cbdc1",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T03:25:20Z",
+  "dct_title_s": "United States of America - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "United States of America administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 51 - Admin 2: 3144 Dates associated with this dataset: - 06 June 2024: valid for use by the humanitarian community - 06 June 2024: last edit to the dataset before publishing - 06 June 2024: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "U.S. Geological Survey, National Geospatial Technical Operations Center"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "United States"
+  ],
+  "locn_geometry": "ENVELOPE(-125.0, -66.96, 49.5, 25.0)",
+  "dcat_bbox": "ENVELOPE(-125.0, -66.96, 49.5, 25.0)",
+  "dct_temporal_sm": [
+    "2024"
+  ],
+  "gbl_indexYear_im": [
+    2024
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-usa\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/36724b2a-5737-4fdd-bb17-5759995cbdc1/resource/1618755e-96ca-4470-abc3-c9ab96d73cbe/download/usa_admin_boundaries.gdb.zip\",\"label\":\"usa_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/36724b2a-5737-4fdd-bb17-5759995cbdc1/resource/3b626737-90d2-4e73-8470-a9e2aea27514/download/usa_admin_boundaries.shp.zip\",\"label\":\"usa_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/36724b2a-5737-4fdd-bb17-5759995cbdc1/resource/0dc5e0a3-ed98-471b-a7e5-ce5a2f4e2ca7/download/usa_admin_boundaries.geojson.zip\",\"label\":\"usa_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/36724b2a-5737-4fdd-bb17-5759995cbdc1/resource/caeb9c84-b76c-4f17-a91d-a2df790aea07/download/usa_admin_boundaries.xlsx\",\"label\":\"usa_admin_boundaries.xlsx (XLSX)\"}]}"
+}

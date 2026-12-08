@@ -1,14 +1,14 @@
 {
   "id": "hdx-353b8210-3808-449b-a696-6a57c586055e",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:56Z",
+  "gbl_mdModified_dt": "2026-12-08T02:25:12Z",
   "dct_title_s": "Russian Federation - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Russian Federation administrative level 0-2 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB was most recently reviewed for accuracy and necessary changes in December 2024. The COD-AB does not require any update. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. There is no suitable population statistics dataset (COD-PS) for linkage to this COD-AB.. No edge-matched (COD-EM) version of this COD-AB has yet been prepared. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 8 feature(s). The normal administrative level 1 feature type is \"\"currently not known\"\". Administrative level 2 contains 83 feature(s). The normal administrative level 2 feature type is \"\"currently not known\"\". Recommended cartographic projection: Europe Albers Equal Area Conic This metadata was last updated on January 13, 2025."
+    "Russian Federation administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 8 - Admin 2: 83 Dates associated with this dataset: - 09 March 2022: valid for use by the humanitarian community - 23 October 2023: last edit to the dataset before publishing - 09 March 2022: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -18,10 +18,14 @@
     "www.gadm.org"
   ],
   "dcat_keyword_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Russian Federation"
@@ -34,6 +38,6 @@
   "gbl_indexYear_im": [
     2022
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-rus\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/353b8210-3808-449b-a696-6a57c586055e/resource/a6b59abe-cdcf-492d-8eab-5fa6f2c99a2f/download/rus_admgz_2022_v03.xlsx\",\"label\":\"rus_admgz_2022_v03.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/353b8210-3808-449b-a696-6a57c586055e/resource/1bf5ec2f-c8a0-4f24-b59a-ceefff72aab2/download/rus_adm_gadm_2022_v03.zip\",\"label\":\"rus_adm_gadm_2022_v03.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/353b8210-3808-449b-a696-6a57c586055e/resource/bc5da077-1e7e-41c1-99a9-4b4ba7451d5b/download/rus_adm_gadm_2022_v03.gdb.zip\",\"label\":\"rus_adm_gadm_2022_v03.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-rus\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/353b8210-3808-449b-a696-6a57c586055e/resource/45645874-836b-46ea-9633-9e2e3f3cc11e/download/rus_admin_boundaries.gdb.zip\",\"label\":\"rus_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/353b8210-3808-449b-a696-6a57c586055e/resource/471f5f32-b0dd-4dcc-95f2-1656e8322e96/download/rus_admin_boundaries.shp.zip\",\"label\":\"rus_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/353b8210-3808-449b-a696-6a57c586055e/resource/5e3ca003-d6d9-4d9d-97ba-b2be3d331741/download/rus_admin_boundaries.geojson.zip\",\"label\":\"rus_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/353b8210-3808-449b-a696-6a57c586055e/resource/ee6747bf-0a6d-49d4-ab1e-5d1ee16e7b7f/download/rus_admin_boundaries.xlsx\",\"label\":\"rus_admin_boundaries.xlsx (XLSX)\"}]}"
 }

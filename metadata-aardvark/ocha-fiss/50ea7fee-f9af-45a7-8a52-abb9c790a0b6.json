@@ -1,14 +1,14 @@
 {
   "id": "hdx-50ea7fee-f9af-45a7-8a52-abb9c790a0b6",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:04Z",
+  "gbl_mdModified_dt": "2026-12-08T00:56:25Z",
   "dct_title_s": "Colombia - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Colombia administrative level 0-3 boundaries (COD-AB) dataset version 02. This dataset is structured into 3 levels: - Admin 1: 33 Departement - Admin 2: 1122 Municipality (municipio or distrito) - Admin 3: 31880 corregimiento or comuna, partial coverage Dates associated with this dataset: - 20 November 2024: dataset reviewed for accuracy and completeness - 16 April 2020: valid for use by the humanitarian community - 01 December 2019: last edit to the dataset before publishing - 01 December 2019: boundaries created by the source Contributed by [OCHA Latin America and the Caribbean (ROLAC)](https://data.humdata.org/organization/ocha-rolac). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Colombia administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 33 Departement - Admin 2: 1122 Municipality (municipio or distrito) Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 16 April 2020: valid for use by the humanitarian community - 01 December 2019: last edit to the dataset before publishing - 01 December 2019: boundaries created by the source Contributed by [OCHA Latin America and the Caribbean (ROLAC)](https://data.humdata.org/organization/ocha-rolac). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -33,15 +33,17 @@
   "locn_geometry": "ENVELOPE(-78.99, -66.88, 12.44, -4.3)",
   "dcat_bbox": "ENVELOPE(-78.99, -66.88, 12.44, -4.3)",
   "dct_temporal_sm": [
-    "2020-2024"
+    "2020-2026"
   ],
   "gbl_indexYear_im": [
     2020,
     2021,
     2022,
     2023,
-    2024
+    2024,
+    2025,
+    2026
   ],
-  "dct_format_s": "SHP",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-col\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/86ec6413-73a7-402b-97ae-023f5d3bc861/download/mgn2024_urb_seccion.zip\",\"label\":\"MGN2024_URB_SECCION.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/a1e393e9-098a-48a7-8fee-9b6ee8e8447c/download/shp_crveredas_2024.zip\",\"label\":\"Admin 3 level-vereda.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/2a98acd7-6a3f-4deb-9f1b-e00d8d4c709d/download/col_adminboundaries_tabulardata.xlsx\",\"label\":\"COL_AdminBoundaries_TabularData.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/32fba556-0109-4d1c-84cb-c8abddf7775b/download/col-administrative-divisions-shapefiles.zip\",\"label\":\"COL Administrative Divisions Shapefiles.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/2afc04d1-ae50-4ecb-a880-e203601c87d8/download/col-administrative-divisions-emf.zip\",\"label\":\"COL Administrative Divisions EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/da4a3090-43d7-4f0b-8b51-2de9718f69c4/download/col-administrative-divisions-geodatabase.zip\",\"label\":\"COL Administrative Divisions Geodatabase.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/f987b136-0ac1-464d-9607-9eb8129fedc0/download/mgn2024_rur_seccion.zip\",\"label\":\"MGN2024_RUR_SECCION.zip (SHP)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-col\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/49ba0875-7634-4dab-8b81-431781bff008/download/col_admin_boundaries.gdb.zip\",\"label\":\"col_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/ac03d4d3-469c-4984-a9ff-db14908ba2d1/download/col_admin_boundaries.shp.zip\",\"label\":\"col_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/66611c62-c979-4018-ae1f-0ed6b438ce6c/download/col_admin_boundaries.geojson.zip\",\"label\":\"col_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/50ea7fee-f9af-45a7-8a52-abb9c790a0b6/resource/aec00572-e9b6-47d9-8e39-05492b882044/download/col_admin_boundaries.xlsx\",\"label\":\"col_admin_boundaries.xlsx (XLSX)\"}]}"
 }

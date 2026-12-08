@@ -1,0 +1,43 @@
+{
+  "id": "hdx-07cad8b1-3cbd-4eb2-9422-227be8406cd6",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T01:17:03Z",
+  "dct_title_s": "France - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "France administrative level 0-4 boundaries (COD-AB) dataset version 01. This dataset is structured into 4 levels: - Admin 1: 13 - Admin 2: 96 - Admin 3: 321 - Admin 4: 34806 Dates associated with this dataset: - 01 January 2024: valid for use by the humanitarian community - 01 January 2024: last edit to the dataset before publishing - 01 January 2024: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "National Institute of Geographic and Forest Information"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "France"
+  ],
+  "locn_geometry": "ENVELOPE(-5.0, 9.56, 51.15, 42.5)",
+  "dcat_bbox": "ENVELOPE(-5.0, 9.56, 51.15, 42.5)",
+  "dct_temporal_sm": [
+    "2024"
+  ],
+  "gbl_indexYear_im": [
+    2024
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-fra\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/07cad8b1-3cbd-4eb2-9422-227be8406cd6/resource/1e24422d-0466-472a-aae0-1b7262318c88/download/fra_admin_boundaries.gdb.zip\",\"label\":\"fra_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/07cad8b1-3cbd-4eb2-9422-227be8406cd6/resource/33f7a390-2e42-4850-8e78-3b8dbcdf7589/download/fra_admin_boundaries.shp.zip\",\"label\":\"fra_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/07cad8b1-3cbd-4eb2-9422-227be8406cd6/resource/2f9b5eab-874e-4657-a346-580d998a1353/download/fra_admin_boundaries.geojson.zip\",\"label\":\"fra_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/07cad8b1-3cbd-4eb2-9422-227be8406cd6/resource/b17ed0c2-5bee-4bfc-ba12-0f81961a5e89/download/fra_admin_boundaries.xlsx\",\"label\":\"fra_admin_boundaries.xlsx (XLSX)\"}]}"
+}

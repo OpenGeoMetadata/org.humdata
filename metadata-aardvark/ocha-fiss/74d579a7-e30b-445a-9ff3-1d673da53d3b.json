@@ -1,14 +1,14 @@
 {
   "id": "hdx-74d579a7-e30b-445a-9ff3-1d673da53d3b",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:36:53Z",
+  "gbl_mdModified_dt": "2026-12-08T00:29:08Z",
   "dct_title_s": "Botswana - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Botswana administrative level 0-3 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from UNFPA Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Botswana [COD-PS](https://data.humdata.org/dataset/cod-ps-bwa). No edge-matched (COD-EM) version of this COD-AB has yet been prepared. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 17 feature(s). The normal administrative level 1 feature type is 'currently not known'. Administrative level 2 contains 28 feature(s). The normal administrative level 2 feature type is 'currently not known'. Administrative level 3 contains 519 feature(s). The normal administrative level 3 feature type is 'currently not known'. Recommended cartographic projection: Africa Albers Equal Area Conic This metadata was last updated on January 17, 2025."
+    "Botswana administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 17 - Admin 2: 28 - Admin 3: 519 Dates associated with this dataset: - 18 May 2021: valid for use by the humanitarian community - 18 May 2021: last edit to the dataset before publishing - 18 May 2021: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -18,10 +18,14 @@
     "UNFPA"
   ],
   "dcat_keyword_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Botswana"
@@ -34,6 +38,6 @@
   "gbl_indexYear_im": [
     2021
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-bwa\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/74d579a7-e30b-445a-9ff3-1d673da53d3b/resource/582d9f18-80e0-4c4b-a0af-a2a50381715e/download/bwa_admgz_2011.xlsx\",\"label\":\"bwa_admgz_2011.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/74d579a7-e30b-445a-9ff3-1d673da53d3b/resource/61ec818b-57eb-4043-8a13-f5d59c7a192b/download/bwa_adm_2011_shp.zip\",\"label\":\"bwa_adm_2011_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/74d579a7-e30b-445a-9ff3-1d673da53d3b/resource/c5738526-6c24-4f74-98ef-4b793ca6b90a/download/bwa_adm_2011_emf.zip\",\"label\":\"bwa_adm_2011_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/74d579a7-e30b-445a-9ff3-1d673da53d3b/resource/be38c4aa-a2ab-495c-be07-5fd7bb545dc1/download/bwa_adm_2011.gdb.zip\",\"label\":\"bwa_adm_2011.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-bwa\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/74d579a7-e30b-445a-9ff3-1d673da53d3b/resource/4c3afedd-bb4e-471f-8dfb-d1c20a5e1ceb/download/bwa_admin_boundaries.gdb.zip\",\"label\":\"bwa_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/74d579a7-e30b-445a-9ff3-1d673da53d3b/resource/1dd68faa-9cea-47f8-b4b8-9f393ae0d7db/download/bwa_admin_boundaries.shp.zip\",\"label\":\"bwa_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/74d579a7-e30b-445a-9ff3-1d673da53d3b/resource/5ffde5ca-3d37-480c-a32b-7dc4768b7540/download/bwa_admin_boundaries.geojson.zip\",\"label\":\"bwa_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/74d579a7-e30b-445a-9ff3-1d673da53d3b/resource/ffa7c1e8-413b-4dea-a159-5b673a639e08/download/bwa_admin_boundaries.xlsx\",\"label\":\"bwa_admin_boundaries.xlsx (XLSX)\"}]}"
 }

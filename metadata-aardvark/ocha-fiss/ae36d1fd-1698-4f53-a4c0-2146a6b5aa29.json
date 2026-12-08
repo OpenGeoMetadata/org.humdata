@@ -1,14 +1,14 @@
 {
   "id": "hdx-ae36d1fd-1698-4f53-a4c0-2146a6b5aa29",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:26Z",
+  "gbl_mdModified_dt": "2026-12-08T01:13:43Z",
   "dct_title_s": "Fiji - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Fiji administrative level 0-3 boundaries (COD-AB) dataset. These administrative boundaries were established in: 2017 This COD-AB was most recently reviewed for accuracy and necessary changes in October 2024. The COD-AB does not require any update. Sourced from POPGIS, Fiji Islands Bureau of Statistics, Pacific Catastrophe Risk Assessment and Financing Initiative (PCRAFI) Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Fiji [COD-PS](https://data.humdata.org/dataset/cod-ps-fji). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 4 feature(s). The normal administrative level 1 feature type is \"\"Province\"\". Administrative level 2 contains 15 feature(s). The normal administrative level 2 feature type is \"\"District\"\". Administrative level 3 contains 86 feature(s). The normal administrative level 3 feature type is \"\"Tikinia\"\". Recommended cartographic projection: Oceania This metadata was last updated on January 9, 2025."
+    "Fiji administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 4 - Admin 2: 15 - Admin 3: 86 Dates associated with this dataset: - 01 January 2017: valid for use by the humanitarian community - 24 September 2021: last edit to the dataset before publishing - 01 January 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,11 +19,13 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Fiji"
@@ -31,18 +33,11 @@
   "locn_geometry": "ENVELOPE(-180.0, 180.0, -16.02, -18.29)",
   "dcat_bbox": "ENVELOPE(-180.0, 180.0, -16.02, -18.29)",
   "dct_temporal_sm": [
-    "2017-2024"
+    "2017"
   ],
   "gbl_indexYear_im": [
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024
+    2017
   ],
-  "dct_format_s": "Geodatabase",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-fji\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/c3dc129d-6434-48c8-bb2b-d14b1c05e9b5/download/fji_polbnda_adm.gdb.zip\",\"label\":\"fji_polbnda_adm.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/90d68ce7-aa45-470a-b0b0-a7bd1c4a5d24/download/fji_polbnda_adm0_country.zip\",\"label\":\"fji_polbnda_adm0_country.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/d949f7a8-7ac3-41eb-8aec-0e29af5042f6/download/fji_polbnda_adm3_tikina.zip\",\"label\":\"fji_polbnda_adm3_tikina.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/8ec2ca4b-973b-409c-8c2f-53e26b816852/download/fji_polbnda_adm2_province.zip\",\"label\":\"fji_polbnda_adm2_province.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/fe4e5724-3133-4d2f-9a49-4d67beebf63e/download/fji_polbnda_adm1_district.zip\",\"label\":\"fji_polbnda_adm1_district.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/bd1f7572-ff09-4e8f-a0b8-a91e6d2d32cd/download/fji_polbnda_emf.zip\",\"label\":\"fji_polbnda_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/898dd96d-9eae-4532-bd17-d4f795a371b2/download/fji_adm_gz.xlsx\",\"label\":\"fji_adm_gz.xlsx (XLSX)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-fji\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/68941473-48c4-48f1-bfce-9f4d7e90e178/download/fji_admin_boundaries.gdb.zip\",\"label\":\"fji_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/208fd801-dcb6-4910-87c4-f3cf208c3efb/download/fji_admin_boundaries.shp.zip\",\"label\":\"fji_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/018cd0fa-16d5-4933-ab1b-5801811ebb53/download/fji_admin_boundaries.geojson.zip\",\"label\":\"fji_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/ae36d1fd-1698-4f53-a4c0-2146a6b5aa29/resource/73e22f14-dacb-472a-9943-899d97c3cbdb/download/fji_admin_boundaries.xlsx\",\"label\":\"fji_admin_boundaries.xlsx (XLSX)\"}]}"
 }

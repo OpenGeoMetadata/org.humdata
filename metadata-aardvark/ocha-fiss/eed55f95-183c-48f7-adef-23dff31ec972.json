@@ -1,14 +1,14 @@
 {
   "id": "hdx-eed55f95-183c-48f7-adef-23dff31ec972",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:39:28Z",
+  "gbl_mdModified_dt": "2026-12-08T03:04:35Z",
   "dct_title_s": "Trinidad and Tobago - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Trinidad and Tobago administrative level 0-1 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. NOTE: See COD-PS caveats about Tobago parish treatment. This COD-AB was most recently reviewed for accuracy and necessary changes in November 2024. The COD-AB does not require any update. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Trinidad and Tobago [COD-PS](https://data.humdata.org/dataset/cod-ps-tto). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 15 feature(s). The normal administrative level 1 feature type is \"\"Parish\"\". Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 13, 2025."
+    "Trinidad and Tobago administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 15 Dates associated with this dataset: - 08 September 2017: valid for use by the humanitarian community - 29 September 2021: last edit to the dataset before publishing - 08 September 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -38,6 +38,6 @@
   "gbl_indexYear_im": [
     2017
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-tto\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/58d37e34-2a84-4519-a2b6-7c9cc47fe129/download/tto_adm_gazetteer_v2.xls\",\"label\":\"tto_adm_gazetteer_v2.xls (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/be7f33eb-f4ac-4f37-8559-fb3053c4b6a6/download/tto_adm0.zip\",\"label\":\"TTO_adm0.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/218b72d0-35fb-4026-b8a6-152d87acea0d/download/tto_adm1_v2.zip\",\"label\":\"tto_adm1_v2.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/dde757bd-1615-4108-bce9-15814a88b986/download/tto_adm_lines_v2.zip\",\"label\":\"tto_adm_lines_v2.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/7e43e04b-b5e8-4a84-838d-59907cd08428/download/tto_adm_emf.zip\",\"label\":\"tto_adm_EMF.zip (EMF)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-tto\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/430fabdd-ee06-49ad-a61f-e86f15374bc6/download/tto_admin_boundaries.gdb.zip\",\"label\":\"tto_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/e50747cb-0bf8-4d83-99b4-11ce0449ae8e/download/tto_admin_boundaries.shp.zip\",\"label\":\"tto_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/09ae9004-971c-4561-ba76-b0d173715e36/download/tto_admin_boundaries.geojson.zip\",\"label\":\"tto_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/eed55f95-183c-48f7-adef-23dff31ec972/resource/4def597f-d9ec-481a-8989-030581be6a37/download/tto_admin_boundaries.xlsx\",\"label\":\"tto_admin_boundaries.xlsx (XLSX)\"}]}"
 }

@@ -1,14 +1,14 @@
 {
   "id": "hdx-70f1cb54-a30c-43b2-a751-44e77d8f5ade",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-01T06:54:25Z",
+  "gbl_mdModified_dt": "2026-12-08T00:27:08Z",
   "dct_title_s": "Global - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Administrative level 1-4 boundaries for 115 countries / territories, using the latest version for each. This dataset combines the [country COD-AB datasets](https://data.humdata.org/dataset/?cod_level=cod-ab) and contains: - **Edge-Matched**: Subnational boundaries are aligned to fit international boundaries. This process results in simplification at the international border, but gaps and overlaps are eliminated. The internal resolution of each subnational boundary layer is not modified by this process. Recommended to use for most use cases. - **Original**: Subnational boundaries are unmodified from their original source. There will be gaps and overlaps at the international border. Recommended if maintaining the integrity of the initial source is important. - **Metadata**: A table of the sources used. **Related datasets** - [Country COD-AB datasets](https://data.humdata.org/dataset/?cod_level=cod-ab): for boundaries of a single country or territory. - [Global P-code List](https://data.humdata.org/dataset/global-pcodes): P-codes and names as CSV, for data collection tools such as ODK / Kobo. - [Global - Subnational Administrative Boundaries (Historic)](https://data.humdata.org/dataset/cod-ab-global-historic): past versions of boundaries for each country or territory."
+    "Administrative level 1-4 boundaries for 225 countries / territories, edge-matched so neighbouring boundaries meet without gaps or overlaps. Each admin level from 1 to 4 is a zipped File Geodatabase with that level's polygons, boundary lines and label points. The metadata table lists the source of each location. **Related datasets** - [Country COD-AB datasets](https://data.humdata.org/dataset/?cod_level=cod-ab): for boundaries of a single country or territory. - [Global P-code List](https://data.humdata.org/dataset/global-pcodes): P-codes and names as CSV, for data collection tools such as ODK / Kobo."
   ],
   "dct_language_sm": [
     "eng"
@@ -33,9 +33,29 @@
   "locn_geometry": "ENVELOPE(-180.0, 180.0, 90.0, -90.0)",
   "dcat_bbox": "ENVELOPE(-180.0, 180.0, 90.0, -90.0)",
   "dct_temporal_sm": [
-    "2016-2026"
+    "1996-2026"
   ],
   "gbl_indexYear_im": [
+    1996,
+    1997,
+    1998,
+    1999,
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
     2016,
     2017,
     2018,
@@ -49,5 +69,5 @@
     2026
   ],
   "dct_format_s": "CSV",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-global\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/70f1cb54-a30c-43b2-a751-44e77d8f5ade/resource/733a9d4c-4e70-4f67-a5af-4138922cf43f/download/global_admin_boundaries_matched_latest.gdb.zip\",\"label\":\"global_admin_boundaries_matched_latest.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/70f1cb54-a30c-43b2-a751-44e77d8f5ade/resource/6f24d308-a096-4280-8b51-e3b9f4526445/download/global_admin_boundaries_original_latest.gdb.zip\",\"label\":\"global_admin_boundaries_original_latest.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/70f1cb54-a30c-43b2-a751-44e77d8f5ade/resource/6f58b11a-89f3-4ebe-b352-5e08b728d34f/download/global_admin_boundaries_metadata_latest.csv\",\"label\":\"global_admin_boundaries_metadata_latest.csv (CSV)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-global\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/70f1cb54-a30c-43b2-a751-44e77d8f5ade/resource/1a5d3790-bcc6-4464-89e4-6da742ff4cc7/download/global_admin1.gdb.zip\",\"label\":\"global_admin1.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/70f1cb54-a30c-43b2-a751-44e77d8f5ade/resource/ccb21eb7-0a2e-4518-beee-e131317a3b47/download/global_admin2.gdb.zip\",\"label\":\"global_admin2.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/70f1cb54-a30c-43b2-a751-44e77d8f5ade/resource/bf8929cf-e1ba-4452-a7ad-86987742d1c1/download/global_admin3.gdb.zip\",\"label\":\"global_admin3.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/70f1cb54-a30c-43b2-a751-44e77d8f5ade/resource/964c2b29-03db-4bc7-a125-cad405f96569/download/global_admin4.gdb.zip\",\"label\":\"global_admin4.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/70f1cb54-a30c-43b2-a751-44e77d8f5ade/resource/6f58b11a-89f3-4ebe-b352-5e08b728d34f/download/global_admin_boundaries_metadata_latest.csv\",\"label\":\"global_admin_boundaries_metadata_latest.csv (CSV)\"}]}"
 }

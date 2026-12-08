@@ -1,0 +1,43 @@
+{
+  "id": "hdx-26a45ed7-f3ff-4639-b93f-2c6785d2f102",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T00:30:38Z",
+  "dct_title_s": "Canada - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Canada administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 13 - Admin 2: 293 Dates associated with this dataset: - 15 April 2023: valid for use by the humanitarian community - 15 April 2023: last edit to the dataset before publishing - 15 April 2023: boundaries created by the source Contributed by [UNHCR - The UN Refugee Agency](https://data.humdata.org/organization/unhcr). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Statistic Canada"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Canada"
+  ],
+  "locn_geometry": "ENVELOPE(-141.0, -52.65, 73.23, 41.68)",
+  "dcat_bbox": "ENVELOPE(-141.0, -52.65, 73.23, 41.68)",
+  "dct_temporal_sm": [
+    "2023"
+  ],
+  "gbl_indexYear_im": [
+    2023
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-can\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/26a45ed7-f3ff-4639-b93f-2c6785d2f102/resource/55de1ac5-6cb4-4c7e-b938-8a4ccd16ad3a/download/can_admin_boundaries.gdb.zip\",\"label\":\"can_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/26a45ed7-f3ff-4639-b93f-2c6785d2f102/resource/b006d9ef-41b3-4a32-ac0f-93fe9766ce5d/download/can_admin_boundaries.shp.zip\",\"label\":\"can_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/26a45ed7-f3ff-4639-b93f-2c6785d2f102/resource/ad6c65f2-726b-4201-91bf-77a313bd26b9/download/can_admin_boundaries.geojson.zip\",\"label\":\"can_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/26a45ed7-f3ff-4639-b93f-2c6785d2f102/resource/9d57eccb-7f0f-4a7c-9c03-23e89d9d162c/download/can_admin_boundaries.xlsx\",\"label\":\"can_admin_boundaries.xlsx (XLSX)\"}]}"
+}

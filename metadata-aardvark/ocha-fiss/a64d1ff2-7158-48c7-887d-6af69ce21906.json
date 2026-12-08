@@ -1,21 +1,21 @@
 {
   "id": "hdx-a64d1ff2-7158-48c7-887d-6af69ce21906",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:42Z",
+  "gbl_mdModified_dt": "2026-12-08T02:11:22Z",
   "dct_title_s": "Pakistan - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Pakistan administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 7 Province or Territory - Admin 2: 160 District - Admin 3: 577 Tehsil Dates associated with this dataset: - 27 September 2024: dataset reviewed for accuracy and completeness - 09 September 2022: valid for use by the humanitarian community - 02 September 2022: last edit to the dataset before publishing - 02 September 2022: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Pakistan administrative level 0-4 boundaries (COD-AB) dataset version 01. This dataset is structured into 4 levels: - Admin 1: 5 - Admin 2: 32 - Admin 3: 139 - Admin 4: 520 Dates associated with this dataset: - 11 September 2024: valid for use by the humanitarian community - 11 September 2024: last edit to the dataset before publishing Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "World Food Programme SDI"
+    "WFP CO"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,13 +33,11 @@
   "locn_geometry": "ENVELOPE(60.87, 77.84, 37.13, 23.69)",
   "dcat_bbox": "ENVELOPE(60.87, 77.84, 37.13, 23.69)",
   "dct_temporal_sm": [
-    "2022-2024"
+    "2024"
   ],
   "gbl_indexYear_im": [
-    2022,
-    2023,
     2024
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-pak\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/fb374327-a40f-435e-b634-92e9518ab345/download/pak_admin_boundaries.gdb.zip\",\"label\":\"pak_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/d2752403-3c34-4e03-8b4e-3e55500ded10/download/pak_admin_boundaries.shp.zip\",\"label\":\"pak_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/c6521e04-75e1-41be-8e02-0554a424d9f4/download/pak_admin_boundaries.geojson.zip\",\"label\":\"pak_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/cd81f0e7-50c7-4861-9e65-1f3134a7f5a5/download/pak_admin_boundaries.xlsx\",\"label\":\"pak_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-pak\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/fb374327-a40f-435e-b634-92e9518ab345/download/pak_admin_boundaries.gdb.zip\",\"label\":\"pak_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/44a7f391-d6ab-4db9-9249-e6bcd112ce30/download/pak_admin_boundaries.shp.zip\",\"label\":\"pak_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/429e027d-2054-44c5-a23a-951f8d39c3d9/download/pak_admin_boundaries.geojson.zip\",\"label\":\"pak_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906/resource/6040feb1-1b75-440c-a9dc-f33c875d1fd6/download/pak_admin_boundaries.xlsx\",\"label\":\"pak_admin_boundaries.xlsx (XLSX)\"}]}"
 }

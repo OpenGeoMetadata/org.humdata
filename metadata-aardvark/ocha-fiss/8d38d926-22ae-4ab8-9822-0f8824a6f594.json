@@ -1,0 +1,43 @@
+{
+  "id": "hdx-8d38d926-22ae-4ab8-9822-0f8824a6f594",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T01:01:41Z",
+  "dct_title_s": "Czechia - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Czechia administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 14 - Admin 2: 77 - Admin 3: 6258 Dates associated with this dataset: - 01 October 2022: valid for use by the humanitarian community - 01 October 2022: last edit to the dataset before publishing - 01 October 2022: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Land Survey Office"
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Czechia"
+  ],
+  "locn_geometry": "ENVELOPE(12.24, 18.85, 51.12, 48.56)",
+  "dcat_bbox": "ENVELOPE(12.24, 18.85, 51.12, 48.56)",
+  "dct_temporal_sm": [
+    "2022"
+  ],
+  "gbl_indexYear_im": [
+    2022
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-cze\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/8d38d926-22ae-4ab8-9822-0f8824a6f594/resource/4628be6f-a127-4364-bb2d-7b42d4bf3ba1/download/cze_admin_boundaries.gdb.zip\",\"label\":\"cze_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/8d38d926-22ae-4ab8-9822-0f8824a6f594/resource/61392aa9-d088-48fc-ab85-ecd8288c7de6/download/cze_admin_boundaries.shp.zip\",\"label\":\"cze_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/8d38d926-22ae-4ab8-9822-0f8824a6f594/resource/6132884b-bbbe-427b-abd1-598429570b61/download/cze_admin_boundaries.geojson.zip\",\"label\":\"cze_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/8d38d926-22ae-4ab8-9822-0f8824a6f594/resource/18ab79cf-d8b8-400d-952b-fba14802d48d/download/cze_admin_boundaries.xlsx\",\"label\":\"cze_admin_boundaries.xlsx (XLSX)\"}]}"
+}

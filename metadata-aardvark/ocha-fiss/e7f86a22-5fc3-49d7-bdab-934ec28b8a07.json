@@ -1,0 +1,43 @@
+{
+  "id": "hdx-e7f86a22-5fc3-49d7-bdab-934ec28b8a07",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T02:23:53Z",
+  "dct_title_s": "Réunion - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Réunion administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 4 - Admin 2: 24 Dates associated with this dataset: - 31 December 2022: valid for use by the humanitarian community - 31 December 2022: last edit to the dataset before publishing - 31 December 2022: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Dataset is provided by France."
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Réunion"
+  ],
+  "locn_geometry": "ENVELOPE(55.22, 55.86, -20.86, -21.38)",
+  "dcat_bbox": "ENVELOPE(55.22, 55.86, -20.86, -21.38)",
+  "dct_temporal_sm": [
+    "2022"
+  ],
+  "gbl_indexYear_im": [
+    2022
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-reu\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/e7f86a22-5fc3-49d7-bdab-934ec28b8a07/resource/1d5b8f42-f7ee-4c30-9bdd-54bbc462178c/download/reu_admin_boundaries.gdb.zip\",\"label\":\"reu_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/e7f86a22-5fc3-49d7-bdab-934ec28b8a07/resource/0a3f6985-4750-4e9c-a9d2-98d54f5f0781/download/reu_admin_boundaries.shp.zip\",\"label\":\"reu_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/e7f86a22-5fc3-49d7-bdab-934ec28b8a07/resource/95f874b4-beba-42dc-a923-2cb0e632d469/download/reu_admin_boundaries.geojson.zip\",\"label\":\"reu_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/e7f86a22-5fc3-49d7-bdab-934ec28b8a07/resource/55f10a57-d038-4080-a6ca-db1f758ee7ec/download/reu_admin_boundaries.xlsx\",\"label\":\"reu_admin_boundaries.xlsx (XLSX)\"}]}"
+}

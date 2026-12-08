@@ -1,14 +1,14 @@
 {
   "id": "hdx-e6b16151-3fcf-4159-88fd-257b37775fe2",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:08Z",
+  "gbl_mdModified_dt": "2026-12-08T01:48:14Z",
   "dct_title_s": "Saint Lucia - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Saint Lucia administrative level 0-2 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB was most recently reviewed for accuracy and necessary changes in November 2024. The COD-AB does not require any update. Sourced from Department of Physical Planning Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Saint Lucia [COD-PS](https://data.humdata.org/dataset/cod-ps-lca). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 10 feature(s). The normal administrative level 1 feature type is \"\"currently not known\"\". Administrative level 2 contains 547 feature(s). The normal administrative level 2 feature type is \"\"currently not known\"\". Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 13, 2025."
+    "Saint Lucia administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 10 - Admin 2: 547 Dates associated with this dataset: - 01 May 2019: valid for use by the humanitarian community - 08 May 2019: last edit to the dataset before publishing - 01 May 2019: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -38,6 +38,6 @@
   "gbl_indexYear_im": [
     2019
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-lca\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/e6b16151-3fcf-4159-88fd-257b37775fe2/resource/aa5be3ce-c33c-4ab0-b837-0da999cd806f/download/lca_adm_gazetteer.xlsx\",\"label\":\"lca_adm_gazetteer.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/e6b16151-3fcf-4159-88fd-257b37775fe2/resource/73039d66-2055-4488-a60c-3932936e2bcb/download/lca_admbnda_gov_2019_shp.zip\",\"label\":\"lca_admbnda_gov_2019_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/e6b16151-3fcf-4159-88fd-257b37775fe2/resource/d17e6d9e-85b4-4e06-a0ec-9beda9824048/download/lca_adm_gov_2019_emf.zip\",\"label\":\"lca_adm_gov_2019_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/e6b16151-3fcf-4159-88fd-257b37775fe2/resource/af3700a6-fa3c-4f79-815a-68dc81017e3c/download/lca_adm_gov_2019.gdb.zip\",\"label\":\"lca_adm_gov_2019.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-lca\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/e6b16151-3fcf-4159-88fd-257b37775fe2/resource/fed24b9a-7b54-4b2b-86fa-66783d5970aa/download/lca_admin_boundaries.gdb.zip\",\"label\":\"lca_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/e6b16151-3fcf-4159-88fd-257b37775fe2/resource/e8d6df53-eecc-4f35-b99e-27bb3ef4567e/download/lca_admin_boundaries.shp.zip\",\"label\":\"lca_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/e6b16151-3fcf-4159-88fd-257b37775fe2/resource/9f0a617f-6497-4f27-829d-566e51981efd/download/lca_admin_boundaries.geojson.zip\",\"label\":\"lca_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/e6b16151-3fcf-4159-88fd-257b37775fe2/resource/85f637ff-337b-4772-a8ee-8430a02b5632/download/lca_admin_boundaries.xlsx\",\"label\":\"lca_admin_boundaries.xlsx (XLSX)\"}]}"
 }

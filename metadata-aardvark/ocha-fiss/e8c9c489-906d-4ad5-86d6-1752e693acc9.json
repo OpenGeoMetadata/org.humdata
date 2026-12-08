@@ -1,29 +1,31 @@
 {
   "id": "hdx-e8c9c489-906d-4ad5-86d6-1752e693acc9",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:30Z",
+  "gbl_mdModified_dt": "2026-12-08T02:02:39Z",
   "dct_title_s": "Martinique - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Martinique administrative level 0-2 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from Institut national de l’information géographique et forestière (IGN) Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Martinique [COD-PS](https://data.humdata.org/dataset/cod-ps-mtq). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 4 feature(s). The normal administrative level 1 feature type is \"\"Parish\"\". Administrative level 2 contains 34 feature(s). The normal administrative level 2 feature type is \"\"Commune\"\". Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 9, 2025."
+    "Martinique administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 4 - Admin 2: 34 Dates associated with this dataset: - 31 December 2022: valid for use by the humanitarian community - 31 December 2022: last edit to the dataset before publishing - 31 December 2022: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "Institut national de l’information géographique et forestière (IGN)"
+    "Dataset is provided by France"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Martinique"
@@ -31,11 +33,11 @@
   "locn_geometry": "ENVELOPE(-61.23, -60.81, 14.88, 14.4)",
   "dcat_bbox": "ENVELOPE(-61.23, -60.81, 14.88, 14.4)",
   "dct_temporal_sm": [
-    "2017"
+    "2022"
   ],
   "gbl_indexYear_im": [
-    2017
+    2022
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-mtq\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/e8c9c489-906d-4ad5-86d6-1752e693acc9/resource/d4fbd135-a464-448d-8c7f-403953732c4d/download/mtq_adm_gz_2016_ignf.xlsx\",\"label\":\"mtq_adm_gz_2016_ignf.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/e8c9c489-906d-4ad5-86d6-1752e693acc9/resource/efb06c79-5dee-4eb2-91f8-fff6ce3747a5/download/mtq_adm_2016_ignf_shp.zip\",\"label\":\"mtq_adm_2016_ignf_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/e8c9c489-906d-4ad5-86d6-1752e693acc9/resource/2c4924b6-ff87-4864-84a5-591e7be76896/download/mtq_adm_2016_ignf_emf.zip\",\"label\":\"mtq_adm_2016_ignf_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/e8c9c489-906d-4ad5-86d6-1752e693acc9/resource/ea99e434-0170-4016-b392-264509a0c20c/download/mtq_adm_2016_ignf_gdb.gdb.zip\",\"label\":\"mtq_adm_2016_ignf_GDB.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-mtq\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/e8c9c489-906d-4ad5-86d6-1752e693acc9/resource/98824aa5-4570-4524-b7be-cfb55c22be30/download/mtq_admin_boundaries.gdb.zip\",\"label\":\"mtq_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/e8c9c489-906d-4ad5-86d6-1752e693acc9/resource/3b92ac18-3550-48f2-8953-e413496b8120/download/mtq_admin_boundaries.shp.zip\",\"label\":\"mtq_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/e8c9c489-906d-4ad5-86d6-1752e693acc9/resource/0b8cb972-9190-4828-bd0a-98b7daae0767/download/mtq_admin_boundaries.geojson.zip\",\"label\":\"mtq_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/e8c9c489-906d-4ad5-86d6-1752e693acc9/resource/d54022d9-8eed-48db-8513-e00051ea7d1a/download/mtq_admin_boundaries.xlsx\",\"label\":\"mtq_admin_boundaries.xlsx (XLSX)\"}]}"
 }

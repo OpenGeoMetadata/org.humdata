@@ -1,21 +1,21 @@
 {
   "id": "hdx-e145e4c6-0a78-42c7-833c-5850ac3a1731",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:39:13Z",
+  "gbl_mdModified_dt": "2026-12-08T02:33:46Z",
   "dct_title_s": "Eswatini - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Eswatini administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 4 - Admin 2: 55 Dates associated with this dataset: - 30 October 2025: dataset reviewed for accuracy and completeness - 27 January 2021: valid for use by the humanitarian community - 13 May 2020: last edit to the dataset before publishing - 13 May 2020: boundaries created by the source Contributed by [OCHA Regional Office for Southern and Eastern Africa (ROSEA)](https://data.humdata.org/organization/ocha-rosea). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Eswatini administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 4 - Admin 2: 59 Dates associated with this dataset: - 01 January 2018: valid for use by the humanitarian community - 17 January 2023: last edit to the dataset before publishing - 01 January 2018: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "Central Statistics Office"
+    "WFP CO"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,15 +33,11 @@
   "locn_geometry": "ENVELOPE(30.68, 32.07, -25.66, -27.29)",
   "dcat_bbox": "ENVELOPE(30.68, 32.07, -25.66, -27.29)",
   "dct_temporal_sm": [
-    "2021-2025"
+    "2018"
   ],
   "gbl_indexYear_im": [
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
+    2018
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-swz\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/e145e4c6-0a78-42c7-833c-5850ac3a1731/resource/c371c7f3-6703-443d-8844-209c97a99f0a/download/swz_admin_boundaries.gdb.zip\",\"label\":\"swz_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/e145e4c6-0a78-42c7-833c-5850ac3a1731/resource/9828a61f-42cd-4d93-81dd-e14b854ac9ef/download/swz_admin_boundaries.shp.zip\",\"label\":\"swz_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/e145e4c6-0a78-42c7-833c-5850ac3a1731/resource/8d79a417-4f3f-45c5-89d6-4fa77fd896b4/download/swz_admin_boundaries.geojson.zip\",\"label\":\"swz_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/e145e4c6-0a78-42c7-833c-5850ac3a1731/resource/0fb310f2-6c6f-45ab-9915-1934cc3c4deb/download/swz_admin_boundaries.xlsx\",\"label\":\"swz_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-swz\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/e145e4c6-0a78-42c7-833c-5850ac3a1731/resource/c371c7f3-6703-443d-8844-209c97a99f0a/download/swz_admin_boundaries.gdb.zip\",\"label\":\"swz_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/e145e4c6-0a78-42c7-833c-5850ac3a1731/resource/20515210-fe7f-4208-9725-3fa879328999/download/swz_admin_boundaries.shp.zip\",\"label\":\"swz_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/e145e4c6-0a78-42c7-833c-5850ac3a1731/resource/975620b3-46a9-48a5-8657-6220a20ed0d8/download/swz_admin_boundaries.geojson.zip\",\"label\":\"swz_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/e145e4c6-0a78-42c7-833c-5850ac3a1731/resource/0ae25463-2463-47a2-afb0-4c0abec51dc4/download/swz_admin_boundaries.xlsx\",\"label\":\"swz_admin_boundaries.xlsx (XLSX)\"}]}"
 }

@@ -1,27 +1,31 @@
 {
   "id": "hdx-3833e807-7be1-48de-a961-07de2d750086",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:38Z",
+  "gbl_mdModified_dt": "2026-12-08T01:21:08Z",
   "dct_title_s": "Greece - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Greece administrative level 0-2 boundaries (COD-AB) dataset. These administrative boundaries were established in: 2010 NOTE: This dataset was derived in January 2025 from a version now named 'Greece- Subnational Administrative Boundaries - RIMWGE' developed but since neglected by the Regional IM Working Group - Europe. This dataset was modified for compatibility by OCHA FIS. LIVE GEOSERVICES WILL BE UPDATED SHORTLY. This COD-AB was most recently reviewed for accuracy and necessary changes in January 2025. The COD-AB does not require any update. Sourced from EuroGeoGraphics Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. There is no suitable population statistics dataset (COD-PS) for linkage to this COD-AB.. No edge-matched (COD-EM) version of this COD-AB has yet been prepared. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 8 feature(s). The normal administrative level 1 feature type is 'Decentralized Administration or Monastic Community'. Administrative level 2 contains 14 feature(s). The normal administrative level 2 feature type is 'Region'. Recommended cartographic projection: Europe Albers Equal Area Conic This metadata was last updated on January 17, 2025."
+    "Greece administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 8 - Admin 2: 14 - Admin 3: 333 Dates associated with this dataset: - 01 January 2022: valid for use by the humanitarian community - 01 January 2022: last edit to the dataset before publishing - 01 January 2022: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "EuroGeoGraphics"
+    "Hellenic Military Geographical Service"
   ],
   "dcat_keyword_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Greece"
@@ -29,11 +33,11 @@
   "locn_geometry": "ENVELOPE(20.15, 26.6, 41.83, 34.92)",
   "dcat_bbox": "ENVELOPE(20.15, 26.6, 41.83, 34.92)",
   "dct_temporal_sm": [
-    "2010"
+    "2022"
   ],
   "gbl_indexYear_im": [
-    2010
+    2022
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-grc\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/3833e807-7be1-48de-a961-07de2d750086/resource/bfc522aa-46a4-4b0a-a3a4-37b02550f399/download/grc_admgz_2025.xlsx\",\"label\":\"grc_admgz_2025.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/3833e807-7be1-48de-a961-07de2d750086/resource/3d63077f-8b40-4e0f-8040-338541895a98/download/grc_adm_2025_ab_shp.zip\",\"label\":\"grc_adm_2025_AB_SHP.zip (SHP)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-grc\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/3833e807-7be1-48de-a961-07de2d750086/resource/4ceeca14-be70-4b4b-943c-10db2343a020/download/grc_admin_boundaries.gdb.zip\",\"label\":\"grc_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/3833e807-7be1-48de-a961-07de2d750086/resource/50512822-5bc0-40e5-b74f-3211aafc654d/download/grc_admin_boundaries.shp.zip\",\"label\":\"grc_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/3833e807-7be1-48de-a961-07de2d750086/resource/ff09162c-314f-498d-97f1-7c3bd76c4816/download/grc_admin_boundaries.geojson.zip\",\"label\":\"grc_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/3833e807-7be1-48de-a961-07de2d750086/resource/ea3809c7-08ae-465c-90b5-0c91d4d25287/download/grc_admin_boundaries.xlsx\",\"label\":\"grc_admin_boundaries.xlsx (XLSX)\"}]}"
 }

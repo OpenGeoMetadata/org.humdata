@@ -1,14 +1,14 @@
 {
   "id": "hdx-451bdd28-d06d-46ea-91c0-2e081f884395",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:39:32Z",
+  "gbl_mdModified_dt": "2026-12-08T03:10:59Z",
   "dct_title_s": "United Republic of Tanzania - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Tanzania administrative level 0 (country), 1 (region), 2 (district), and 3 (ward) boundary and line shapefiles, geodatabase These boundary files are suitable for database or GIS linkage to the [Tanzania administrative level 0-3 population statistics tables](https://data.humdata.org/dataset/cod-ps-tza). These boundaries reflect the creation of Songwe region (TZ26) in January 2016 from the western half of Mbeya Region."
+    "United Republic of Tanzania administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 31 - Admin 2: 170 - Admin 3: 3643 Dates associated with this dataset: - 19 October 2018: valid for use by the humanitarian community - 12 July 2023: last edit to the dataset before publishing - 19 October 2018: boundaries created by the source Contributed by [OCHA ROSA (inactive)](https://data.humdata.org/organization/ocha-rosa). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,12 +19,12 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "census",
+    "gazetteer",
     "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "census",
+    "gazetteer",
     "geodata"
   ],
   "dct_spatial_sm": [
@@ -38,6 +38,6 @@
   "gbl_indexYear_im": [
     2018
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-tza\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/076ad43a-0651-4077-87ed-40eb0f52112f/download/tza_admgz_20181019.xlsx\",\"label\":\"tza_admgz_20181019.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/b3d5fbd6-d5d9-47f6-9d23-f1b0bf25448a/download/tza_admbnda_adm0_20181019.zip\",\"label\":\"tza_admbnda_adm0_20181019.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/d1e3bcee-734f-48ba-ab73-e8950adcb7dd/download/tza_admbnda_adm0_20181019.emf\",\"label\":\"tza_admbnda_adm0_20181019.emf (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/55e9e1d3-6585-4e38-ae35-726875c1e8ed/download/tza_admbnda_adm1_20181019.zip\",\"label\":\"tza_admbnda_adm1_20181019.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/1faa5a07-cfb5-491a-943d-05d8ca954c92/download/tza_admbnda_adm1_20181019.emf\",\"label\":\"tza_admbnda_adm1_20181019.emf (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/50fec0b7-ba83-43fb-bb1c-941e2dbc7a95/download/tza_admbnda_adm2_20181019.zip\",\"label\":\"tza_admbnda_adm2_20181019.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/372db6f6-8275-4bcd-8d64-9deaa5fbb32b/download/tza_admbnda_adm2_20181019.emf\",\"label\":\"tza_admbnda_adm2_20181019.emf (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/930fb85d-f508-4e56-a7d6-0da021364861/download/tza_admbnda_adm3_20181019.zip\",\"label\":\"tza_admbnda_adm3_20181019.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/55fdd0ba-fceb-4588-a018-7dbfdc2a612d/download/tza_admbnda_adm3_20181019.emf\",\"label\":\"tza_admbnda_adm3_20181019.emf (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/891e9f9c-a967-4026-91da-24a5e45421b2/download/tza_admbndl_all_20181019.zip\",\"label\":\"tza_admbndl_ALL_20181019.zip (SHP)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-tza\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/5d4c9a7f-f679-4fbb-b255-18509e6552b3/download/tza_admin_boundaries.gdb.zip\",\"label\":\"tza_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/a271f8bc-2d78-480a-a01c-03e584d2e08f/download/tza_admin_boundaries.shp.zip\",\"label\":\"tza_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/a117aada-5ba7-4b2d-a74e-1288c0674acc/download/tza_admin_boundaries.geojson.zip\",\"label\":\"tza_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/451bdd28-d06d-46ea-91c0-2e081f884395/resource/493ab856-a0ac-4744-84cf-8ae4ddcfadca/download/tza_admin_boundaries.xlsx\",\"label\":\"tza_admin_boundaries.xlsx (XLSX)\"}]}"
 }

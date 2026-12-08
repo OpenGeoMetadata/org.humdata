@@ -1,0 +1,43 @@
+{
+  "id": "hdx-2768bdfd-6486-4963-8e3d-e63149478eb4",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-08T02:25:20Z",
+  "dct_title_s": "Rwanda - Subnational Administrative Boundaries",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "Rwanda administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 5 - Admin 2: 30 - Admin 3: 416 Dates associated with this dataset: - 27 September 2018: valid for use by the humanitarian community - 09 June 2022: last edit to the dataset before publishing - 27 September 2018: boundaries created by the source Contributed by [OCHA Regional Office for Southern and Eastern Africa (ROSEA)](https://data.humdata.org/organization/ocha-rosea). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "National Institute of Statistics of Rwanda (NISR)."
+  ],
+  "dcat_keyword_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Rwanda"
+  ],
+  "locn_geometry": "ENVELOPE(29.02, 30.82, -1.13, -2.92)",
+  "dcat_bbox": "ENVELOPE(29.02, 30.82, -1.13, -2.92)",
+  "dct_temporal_sm": [
+    "2018"
+  ],
+  "gbl_indexYear_im": [
+    2018
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-rwa\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/2768bdfd-6486-4963-8e3d-e63149478eb4/resource/884ac4e6-c072-487b-b31c-daab8115827a/download/rwa_admin_boundaries.gdb.zip\",\"label\":\"rwa_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/2768bdfd-6486-4963-8e3d-e63149478eb4/resource/efb5d388-b81f-4344-921e-222768d0adbe/download/rwa_admin_boundaries.shp.zip\",\"label\":\"rwa_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/2768bdfd-6486-4963-8e3d-e63149478eb4/resource/ea93d0d5-6054-459d-bd81-48ae05766ca4/download/rwa_admin_boundaries.geojson.zip\",\"label\":\"rwa_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/2768bdfd-6486-4963-8e3d-e63149478eb4/resource/34aaab68-7955-45f0-97b9-d46f3c900e79/download/rwa_admin_boundaries.xlsx\",\"label\":\"rwa_admin_boundaries.xlsx (XLSX)\"}]}"
+}

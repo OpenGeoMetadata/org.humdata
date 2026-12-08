@@ -1,14 +1,14 @@
 {
   "id": "hdx-569beba7-bad7-4951-a19d-468a035461cd",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-30T20:31:08Z",
+  "gbl_mdModified_dt": "2026-12-08T01:46:53Z",
   "dct_title_s": "Lebanon - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Lebanon administrative level 0-3 boundaries (COD-AB) dataset version 02. This dataset is structured into 3 levels: - Admin 1: 8 Governorate (Mouhafaza) - Admin 2: 26 District (Kaza) - Admin 3: 1627 Cadaster (Manatek Ikaria) Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 13 November 2024: valid for use by the humanitarian community - 02 May 2014: last edit to the dataset before publishing - 02 May 2014: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Lebanon administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 8 Governorate (Mouhafaza) - Admin 2: 26 District (Kaza) - Admin 3: 1609 Cadaster (Manatek Ikaria) Dates associated with this dataset: - 30 September 2026: dataset reviewed for accuracy and completeness - 13 November 2024: valid for use by the humanitarian community - 02 May 2014: last edit to the dataset before publishing - 02 May 2014: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -43,5 +43,5 @@
     2026
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-lbn\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/e3857d04-7e82-4740-8573-0e40e9ee25f7/download/lbn_admin_boundaries.gdb.zip\",\"label\":\"lbn_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/1d8198d3-8f50-405a-9534-6c131fe3d6d2/download/lbn_admin_boundaries.shp.zip\",\"label\":\"lbn_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/81ca0135-b5c9-46e0-a546-f0bdd6d7fd42/download/lbn_admin_boundaries.geojson.zip\",\"label\":\"lbn_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/83dae3aa-1047-4019-9ca2-a5709810ad21/download/lbn_admin_boundaries.xlsx\",\"label\":\"lbn_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-lbn\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/e3857d04-7e82-4740-8573-0e40e9ee25f7/download/lbn_admin_boundaries.gdb.zip\",\"label\":\"lbn_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/fba8fcf2-e824-4ac0-8fad-2a8f7d95b53c/download/lbn_admin_boundaries.shp.zip\",\"label\":\"lbn_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/c22e2e2a-01b3-4f2a-a16f-8603c6e27341/download/lbn_admin_boundaries.geojson.zip\",\"label\":\"lbn_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/569beba7-bad7-4951-a19d-468a035461cd/resource/8d09056d-4956-49ab-a1b6-98c8bc582c09/download/lbn_admin_boundaries.xlsx\",\"label\":\"lbn_admin_boundaries.xlsx (XLSX)\"}]}"
 }

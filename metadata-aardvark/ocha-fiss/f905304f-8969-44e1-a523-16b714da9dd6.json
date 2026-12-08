@@ -1,14 +1,14 @@
 {
   "id": "hdx-f905304f-8969-44e1-a523-16b714da9dd6",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:16Z",
+  "gbl_mdModified_dt": "2026-12-08T01:03:20Z",
   "dct_title_s": "Dominica - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Dominica administrative level 0-1 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from (Source to be clarified.) Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Dominica [COD-PS](https://data.humdata.org/dataset/cod-ps-dma). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 10 feature(s). The normal administrative level 1 feature type is \"\"currently not known\"\". Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 9, 2025."
+    "Dominica administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 10 Dates associated with this dataset: - 07 September 2017: valid for use by the humanitarian community - 02 December 2021: last edit to the dataset before publishing - 07 September 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,10 +19,12 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
+    "gazetteer",
     "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
+    "gazetteer",
     "geodata"
   ],
   "dct_spatial_sm": [
@@ -36,6 +38,6 @@
   "gbl_indexYear_im": [
     2017
   ],
-  "dct_format_s": "XLS",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-dma\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/0300cfcc-67e3-4c68-947a-1eb0924d03ba/download/dma_admgz_2019.xls\",\"label\":\"dma_admgz_2019.xls (XLS)\"},{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/ffbacf17-8814-4189-afa7-aa0bec418076/download/dma_admn_adm0_py_s1_dominode_v2.zip\",\"label\":\"dma_admn_adm0_py_s1_dominode_v2.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/e7a22bdf-4f56-4153-bea6-77244bb237c7/download/dma_admn_adm1_py_s1_dominode.zip\",\"label\":\"dma_admn_adm1_py_s1_dominode.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/04a641a8-6179-4bab-9892-c26c2c8430b4/download/dma_admbndl_all_py_s1_dominode.zip\",\"label\":\"dma_admbndl_ALL_py_s1_dominode.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/73b0180b-068f-441c-8cfd-0f5cdbcec2b4/download/dma_admn_py_s1_dominode_v2_emf.zip\",\"label\":\"dma_admn_py_s1_dominode_v2_EMF.zip (EMF)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-dma\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/e1e292e4-6aa4-4410-88cf-3a92c8db09da/download/dma_admin_boundaries.gdb.zip\",\"label\":\"dma_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/d3791302-9728-4f34-a195-1935f1c26f89/download/dma_admin_boundaries.shp.zip\",\"label\":\"dma_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/67a6a037-3148-4589-9bbb-9428fef061fb/download/dma_admin_boundaries.geojson.zip\",\"label\":\"dma_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/f905304f-8969-44e1-a523-16b714da9dd6/resource/bbf05d27-926e-49f4-b089-e1d991fb7468/download/dma_admin_boundaries.xlsx\",\"label\":\"dma_admin_boundaries.xlsx (XLSX)\"}]}"
 }

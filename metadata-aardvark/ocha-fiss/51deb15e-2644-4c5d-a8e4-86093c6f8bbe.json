@@ -1,14 +1,14 @@
 {
   "id": "hdx-51deb15e-2644-4c5d-a8e4-86093c6f8bbe",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:36:28Z",
+  "gbl_mdModified_dt": "2026-12-08T00:12:46Z",
   "dct_title_s": "Antigua and Barbuda - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Antigua and Barbuda administrative level 0 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. NOTE: Population source data limitations prevent reliable sub-national disaggregation. This COD-AB was most recently reviewed for accuracy and necessary changes in December 2024. The COD-AB does not require any update. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Antigua and Barbuda [COD-PS](https://data.humdata.org/dataset/cod-ps-atg). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 17, 2025."
+    "Antigua and Barbuda administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 8 Dates associated with this dataset: - 07 September 2017: valid for use by the humanitarian community - 09 July 2024: last edit to the dataset before publishing - 07 September 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,11 +19,13 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Antigua and Barbuda"
@@ -36,6 +38,6 @@
   "gbl_indexYear_im": [
     2017
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-atg\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/51deb15e-2644-4c5d-a8e4-86093c6f8bbe/resource/3438678e-5dce-4d87-9cea-3b3bac48b4d2/download/atg_admpop_2023.xlsx\",\"label\":\"atg_admpop_2023.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/51deb15e-2644-4c5d-a8e4-86093c6f8bbe/resource/6b9965da-79ee-4182-b5c5-9afc4dae0241/download/atg_adm_2019_shp.zip\",\"label\":\"atg_adm_2019_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/51deb15e-2644-4c5d-a8e4-86093c6f8bbe/resource/394d9b27-9ae1-48c1-9312-093741840654/download/atg_adm_2019_emf.zip\",\"label\":\"atg_adm_2019_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/51deb15e-2644-4c5d-a8e4-86093c6f8bbe/resource/0b68780a-d80d-4adb-a855-da46e3fc706f/download/atg_adm_2019.gdb.zip\",\"label\":\"atg_adm_2019.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-atg\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/51deb15e-2644-4c5d-a8e4-86093c6f8bbe/resource/6ebf5a7f-87cd-404f-b6cb-e4d66d3f23e1/download/atg_admin_boundaries.gdb.zip\",\"label\":\"atg_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/51deb15e-2644-4c5d-a8e4-86093c6f8bbe/resource/18671e77-7489-49fd-b110-a585b81821e5/download/atg_admin_boundaries.shp.zip\",\"label\":\"atg_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/51deb15e-2644-4c5d-a8e4-86093c6f8bbe/resource/13f031d2-14a5-47ac-8119-47f96652b07f/download/atg_admin_boundaries.geojson.zip\",\"label\":\"atg_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/51deb15e-2644-4c5d-a8e4-86093c6f8bbe/resource/3025c913-785f-4275-8efa-a6dcb8e6914b/download/atg_admin_boundaries.xlsx\",\"label\":\"atg_admin_boundaries.xlsx (XLSX)\"}]}"
 }

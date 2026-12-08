@@ -1,21 +1,21 @@
 {
   "id": "hdx-b90d81ba-7c7a-4283-9899-827480d80a79",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-30T20:30:33Z",
+  "gbl_mdModified_dt": "2026-12-08T01:09:32Z",
   "dct_title_s": "Egypt - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Egypt administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 27 Governorate - Admin 2: 365 Region - Admin 3: 5716 , partial coverage Dates associated with this dataset: - 19 December 2024: dataset reviewed for accuracy and completeness - 21 April 2017: valid for use by the humanitarian community - 14 August 2017: last edit to the dataset before publishing - 14 August 2017: boundaries created by the source Contributed by [OCHA Middle East and North Africa (ROMENA)](https://data.humdata.org/organization/ocha-romena). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Egypt administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 27 - Admin 2: 402 - Admin 3: 5866 Dates associated with this dataset: - 17 April 2025: valid for use by the humanitarian community - 17 April 2025: last edit to the dataset before publishing Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "Central Agency for Public Mobilization and Statistics (CAPMAS)"
+    "CAPMAS; SALB"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,18 +33,11 @@
   "locn_geometry": "ENVELOPE(24.7, 36.87, 31.59, 22.0)",
   "dcat_bbox": "ENVELOPE(24.7, 36.87, 31.59, 22.0)",
   "dct_temporal_sm": [
-    "2017-2024"
+    "2025"
   ],
   "gbl_indexYear_im": [
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024
+    2025
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-egy\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/b90d81ba-7c7a-4283-9899-827480d80a79/resource/7b57e5ac-3fc9-4139-a8c3-1315bd04cbe9/download/egy_admin_boundaries.gdb.zip\",\"label\":\"egy_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/b90d81ba-7c7a-4283-9899-827480d80a79/resource/6115d7e5-4ba4-451d-988e-f791f4716e7a/download/egy_admin_boundaries.shp.zip\",\"label\":\"egy_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/b90d81ba-7c7a-4283-9899-827480d80a79/resource/2080e95f-51c7-45b6-b5ab-613ff1cfc041/download/egy_admin_boundaries.geojson.zip\",\"label\":\"egy_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/b90d81ba-7c7a-4283-9899-827480d80a79/resource/81126a96-2991-48e1-93cb-24c164a4de88/download/egy_admin_boundaries.xlsx\",\"label\":\"egy_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-egy\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/b90d81ba-7c7a-4283-9899-827480d80a79/resource/7b57e5ac-3fc9-4139-a8c3-1315bd04cbe9/download/egy_admin_boundaries.gdb.zip\",\"label\":\"egy_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/b90d81ba-7c7a-4283-9899-827480d80a79/resource/d554d8e8-5d1b-4987-9467-15154971c922/download/egy_admin_boundaries.shp.zip\",\"label\":\"egy_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/b90d81ba-7c7a-4283-9899-827480d80a79/resource/03367e47-700f-4a04-a9e7-9d789c036425/download/egy_admin_boundaries.geojson.zip\",\"label\":\"egy_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/b90d81ba-7c7a-4283-9899-827480d80a79/resource/4208b1b5-48a7-47e1-8e6d-3943222a3bec/download/egy_admin_boundaries.xlsx\",\"label\":\"egy_admin_boundaries.xlsx (XLSX)\"}]}"
 }

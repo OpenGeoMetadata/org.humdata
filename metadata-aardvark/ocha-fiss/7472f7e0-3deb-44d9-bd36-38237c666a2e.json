@@ -1,21 +1,21 @@
 {
   "id": "hdx-7472f7e0-3deb-44d9-bd36-38237c666a2e",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-30T20:31:04Z",
+  "gbl_mdModified_dt": "2026-12-08T01:45:11Z",
   "dct_title_s": "Cambodia - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Cambodia administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 25 - Admin 2: 197 - Admin 3: 1633 Dates associated with this dataset: - 31 October 2024: dataset reviewed for accuracy and completeness - 04 October 2018: valid for use by the humanitarian community - 01 January 2018: last edit to the dataset before publishing - 01 January 2018: boundaries created by the source Contributed by [OCHA Regional Office for Asia and the Pacific (ROAP)](https://data.humdata.org/organization/ocha-roap). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Cambodia administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 25 - Admin 2: 203 - Admin 3: 1646 Dates associated with this dataset: - 17 January 2023: valid for use by the humanitarian community - 17 January 2023: last edit to the dataset before publishing Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "Department of Geography of the Ministry of Land Management, Urbanization and Construction in 2008, WFP"
+    "MLMUPC revised by WFP RBB"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,17 +33,11 @@
   "locn_geometry": "ENVELOPE(102.35, 107.61, 14.57, 10.49)",
   "dcat_bbox": "ENVELOPE(102.35, 107.61, 14.57, 10.49)",
   "dct_temporal_sm": [
-    "2018-2024"
+    "2023"
   ],
   "gbl_indexYear_im": [
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
-    2024
+    2023
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-khm\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/7472f7e0-3deb-44d9-bd36-38237c666a2e/resource/4b35fed1-ca8b-4fda-ac8d-c4a240d1379c/download/khm_admin_boundaries.gdb.zip\",\"label\":\"khm_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/7472f7e0-3deb-44d9-bd36-38237c666a2e/resource/2f14a2c7-71c6-4c5c-ba47-1a7d10a0a9fb/download/khm_admin_boundaries.shp.zip\",\"label\":\"khm_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/7472f7e0-3deb-44d9-bd36-38237c666a2e/resource/2926d754-10b7-4742-889c-eb37aedd1d03/download/khm_admin_boundaries.geojson.zip\",\"label\":\"khm_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/7472f7e0-3deb-44d9-bd36-38237c666a2e/resource/a9a225a9-9f83-40ff-84fa-4d0bb8013e8d/download/khm_admin_boundaries.xlsx\",\"label\":\"khm_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-khm\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/7472f7e0-3deb-44d9-bd36-38237c666a2e/resource/4b35fed1-ca8b-4fda-ac8d-c4a240d1379c/download/khm_admin_boundaries.gdb.zip\",\"label\":\"khm_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/7472f7e0-3deb-44d9-bd36-38237c666a2e/resource/654373ec-87dc-45ef-8263-dafb0556b7cf/download/khm_admin_boundaries.shp.zip\",\"label\":\"khm_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/7472f7e0-3deb-44d9-bd36-38237c666a2e/resource/2a9fb36e-2b7d-4a87-a834-6cc07c39bd4f/download/khm_admin_boundaries.geojson.zip\",\"label\":\"khm_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/7472f7e0-3deb-44d9-bd36-38237c666a2e/resource/c5c499a8-513e-4984-a54e-053a08e148b9/download/khm_admin_boundaries.xlsx\",\"label\":\"khm_admin_boundaries.xlsx (XLSX)\"}]}"
 }

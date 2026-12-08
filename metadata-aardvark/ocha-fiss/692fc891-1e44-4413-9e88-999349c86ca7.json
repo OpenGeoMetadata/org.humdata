@@ -1,14 +1,14 @@
 {
   "id": "hdx-692fc891-1e44-4413-9e88-999349c86ca7",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:36:41Z",
+  "gbl_mdModified_dt": "2026-12-08T00:24:55Z",
   "dct_title_s": "Bahamas - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Bahamas administrative level 0-1 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB was most recently reviewed for accuracy and necessary changes in April 2024. The COD-AB does not require any update. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Bahamas [COD-PS](https://data.humdata.org/dataset/cod-ps-bhs). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 32 feature(s). The normal administrative level 1 feature type is 'currently not known'. Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 17, 2025."
+    "Bahamas administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 32 Dates associated with this dataset: - 06 March 1996: valid for use by the humanitarian community - 13 November 2020: last edit to the dataset before publishing - 06 March 1996: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -33,34 +33,11 @@
   "locn_geometry": "ENVELOPE(-78.98, -77.0, 27.04, 23.71)",
   "dcat_bbox": "ENVELOPE(-78.98, -77.0, 27.04, 23.71)",
   "dct_temporal_sm": [
-    "1996-2019"
+    "1996"
   ],
   "gbl_indexYear_im": [
-    1996,
-    1997,
-    1998,
-    1999,
-    2000,
-    2001,
-    2002,
-    2003,
-    2004,
-    2005,
-    2006,
-    2007,
-    2008,
-    2009,
-    2010,
-    2011,
-    2012,
-    2013,
-    2014,
-    2015,
-    2016,
-    2017,
-    2018,
-    2019
+    1996
   ],
-  "dct_format_s": "SHP",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-bhs\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/692fc891-1e44-4413-9e88-999349c86ca7/resource/b2eac0ef-2d9f-4fa8-9978-e6b762c3143e/download/bhs_adm0_gdams_2009.zip\",\"label\":\"BHS_adm0_gdams_2009.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/692fc891-1e44-4413-9e88-999349c86ca7/resource/d521054d-7272-4368-abf2-8a5d9f2b2ae7/download/bhs_adm1_gdams_2009.zip\",\"label\":\"BHS_adm1_GDAMS_2009.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/692fc891-1e44-4413-9e88-999349c86ca7/resource/1b00952a-6198-453f-8fca-9b12cc66758e/download/bhs_gazetteer.xls\",\"label\":\"bhs_gazetteer.xls (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/692fc891-1e44-4413-9e88-999349c86ca7/resource/3317a63f-b769-404e-8d13-54476ce7beb0/download/bhs_adm_emf.zip\",\"label\":\"bhs_adm_EMF.zip (EMF)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-bhs\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/692fc891-1e44-4413-9e88-999349c86ca7/resource/79d9b458-60d6-4516-9eba-07cd65d0245d/download/bhs_admin_boundaries.gdb.zip\",\"label\":\"bhs_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/692fc891-1e44-4413-9e88-999349c86ca7/resource/d7f53eda-101e-4a24-b20d-0e9f042535c8/download/bhs_admin_boundaries.shp.zip\",\"label\":\"bhs_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/692fc891-1e44-4413-9e88-999349c86ca7/resource/f4982234-7bec-4666-ba70-ece42fcfa38a/download/bhs_admin_boundaries.geojson.zip\",\"label\":\"bhs_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/692fc891-1e44-4413-9e88-999349c86ca7/resource/9975d8c7-31e6-4b16-abe1-60f54a18423d/download/bhs_admin_boundaries.xlsx\",\"label\":\"bhs_admin_boundaries.xlsx (XLSX)\"}]}"
 }

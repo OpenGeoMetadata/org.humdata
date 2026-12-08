@@ -1,14 +1,14 @@
 {
   "id": "hdx-5def1205-2b8c-450a-a5bd-e77e2c5b79db",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:29Z",
+  "gbl_mdModified_dt": "2026-12-08T02:02:26Z",
   "dct_title_s": "Montserrat - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Montserrat administrative level 0-1 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. NOTE: See COD-PS caveat about displacement due to volcanic activity. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Montserrat [COD-PS](https://data.humdata.org/dataset/cod-ps-msr). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 3 feature(s). The normal administrative level 1 feature type is \"\"Parish\"\". Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 9, 2025."
+    "Montserrat administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 3 Dates associated with this dataset: - 09 September 2017: valid for use by the humanitarian community - 25 February 2020: last edit to the dataset before publishing - 09 September 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,10 +19,12 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
+    "gazetteer",
     "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
+    "gazetteer",
     "geodata"
   ],
   "dct_spatial_sm": [
@@ -36,6 +38,6 @@
   "gbl_indexYear_im": [
     2017
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-msr\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/5def1205-2b8c-450a-a5bd-e77e2c5b79db/resource/4387ab3d-f8e0-4956-bad9-bcbe8b15ac0a/download/msr_adm_gz.xlsx\",\"label\":\"msr_adm_gz.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/5def1205-2b8c-450a-a5bd-e77e2c5b79db/resource/14da085e-7524-4622-8cbe-b47a6c4ad881/download/msr_adm_gadm_shp.zip\",\"label\":\"msr_adm_gadm_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/5def1205-2b8c-450a-a5bd-e77e2c5b79db/resource/9003570e-fdb4-4790-8d70-85601e37ce1b/download/msr_adm_gadm_emf.zip\",\"label\":\"msr_adm_gadm_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/5def1205-2b8c-450a-a5bd-e77e2c5b79db/resource/883ba134-067d-42a6-878a-2a7346b32afb/download/msr_adm_gadm.gdb.zip\",\"label\":\"msr_adm_gadm.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-msr\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/5def1205-2b8c-450a-a5bd-e77e2c5b79db/resource/203911fc-80b6-411f-a897-3e635c49bd95/download/msr_admin_boundaries.gdb.zip\",\"label\":\"msr_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/5def1205-2b8c-450a-a5bd-e77e2c5b79db/resource/0580bc0e-3e24-41f7-b82c-0b8eaafd4887/download/msr_admin_boundaries.shp.zip\",\"label\":\"msr_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/5def1205-2b8c-450a-a5bd-e77e2c5b79db/resource/fa935aa3-96d8-4fa1-bfb6-fbd5127ebacf/download/msr_admin_boundaries.geojson.zip\",\"label\":\"msr_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/5def1205-2b8c-450a-a5bd-e77e2c5b79db/resource/79fbb225-5c77-42ec-b3f9-9830860ac355/download/msr_admin_boundaries.xlsx\",\"label\":\"msr_admin_boundaries.xlsx (XLSX)\"}]}"
 }

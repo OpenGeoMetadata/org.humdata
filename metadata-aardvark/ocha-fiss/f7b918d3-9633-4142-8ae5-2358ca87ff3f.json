@@ -1,27 +1,31 @@
 {
   "id": "hdx-f7b918d3-9633-4142-8ae5-2358ca87ff3f",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:21Z",
+  "gbl_mdModified_dt": "2026-12-08T01:57:56Z",
   "dct_title_s": "North Macedonia - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "North Macedonia administrative level 0-4 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. NOTE: COD-AB omits MH0609 feature contained in COD-PS. This COD-AB was most recently reviewed for accuracy and necessary changes in December 2024. The COD-AB does not require any update. Sourced from EuroGeographics and NTES (Nomenclature of Territorial Units for Statistics - Republic of Macedonia State Statistical Office) Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. There is no suitable population statistics dataset (COD-PS) for linkage to this COD-AB.. No edge-matched (COD-EM) version of this COD-AB has yet been prepared. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 1 feature(s). The normal administrative level 1 feature type is 'currently not known'. Administrative level 3 contains 8 feature(s). The normal administrative level 3 feature type is 'currently not known'. Administrative level 4 contains 84 feature(s). The normal administrative level 4 feature type is 'currently not known'. Recommended cartographic projection: Europe Albers Equal Area Conic This metadata was last updated on January 17, 2025."
+    "North Macedonia administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 80 - Admin 2: 1785 Dates associated with this dataset: - 30 June 2024: valid for use by the humanitarian community - 30 June 2024: last edit to the dataset before publishing - 30 June 2024: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "\tEuroGeographics and NTES (Nomenclature of Territorial Units for Statistics - Republic of Macedonia State Statistical Office)"
+    "Agency for Real Estate Cadastre"
   ],
   "dcat_keyword_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
-    "administrative boundaries-divisions"
+    "administrative boundaries-divisions",
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "North Macedonia"
@@ -29,20 +33,11 @@
   "locn_geometry": "ENVELOPE(20.46, 22.95, 42.32, 40.84)",
   "dcat_bbox": "ENVELOPE(20.46, 22.95, 42.32, 40.84)",
   "dct_temporal_sm": [
-    "2015-2024"
+    "2024"
   ],
   "gbl_indexYear_im": [
-    2015,
-    2016,
-    2017,
-    2018,
-    2019,
-    2020,
-    2021,
-    2022,
-    2023,
     2024
   ],
-  "dct_format_s": "SHP",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-mkd\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/f7b918d3-9633-4142-8ae5-2358ca87ff3f/resource/9ac00088-e0d1-47b0-a4cd-06500776e93b/download/mkd_adm_2025_ab_shp.zip\",\"label\":\"mkd_adm_2025_AB_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f7b918d3-9633-4142-8ae5-2358ca87ff3f/resource/65692590-546b-4790-8c86-2fa33fc62022/download/mkd_admgz_2025.xlsx\",\"label\":\"mkd_admgz_2025.xlsx (XLSX)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-mkd\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/f7b918d3-9633-4142-8ae5-2358ca87ff3f/resource/b5627b2b-1f13-48ec-a0ea-b91f476d6c5f/download/mkd_admin_boundaries.gdb.zip\",\"label\":\"mkd_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/f7b918d3-9633-4142-8ae5-2358ca87ff3f/resource/003c93f2-41f9-465c-a83c-c03808fa4a65/download/mkd_admin_boundaries.shp.zip\",\"label\":\"mkd_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f7b918d3-9633-4142-8ae5-2358ca87ff3f/resource/5eadca31-a1a4-40af-8913-98196d1925bf/download/mkd_admin_boundaries.geojson.zip\",\"label\":\"mkd_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/f7b918d3-9633-4142-8ae5-2358ca87ff3f/resource/f9b49d29-0676-4631-be1a-538dc3dc506e/download/mkd_admin_boundaries.xlsx\",\"label\":\"mkd_admin_boundaries.xlsx (XLSX)\"}]}"
 }

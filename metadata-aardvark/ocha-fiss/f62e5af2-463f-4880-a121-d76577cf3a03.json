@@ -1,14 +1,14 @@
 {
   "id": "hdx-f62e5af2-463f-4880-a121-d76577cf3a03",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:37:59Z",
+  "gbl_mdModified_dt": "2026-12-08T01:45:03Z",
   "dct_title_s": "Saint Kitts and Nevis - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "\"Saint Kitts and Nevis administrative level 0-1 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. This COD-AB has NOT been reviewed for accuracy and necessary changes in the last 12 months. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Saint Kitts and Nevis [COD-PS](https://data.humdata.org/dataset/cod-ps-kna). As this is an island country, no edge-matched (COD-EM) version of this COD-AB is required. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 14 feature(s). The normal administrative level 1 feature type is \"\"currently not known\"\". Recommended cartographic projection: North America Albers Equal Area Conic This metadata was last updated on January 9, 2025.\""
+    "Saint Kitts and Nevis administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 14 Dates associated with this dataset: - 08 September 2017: valid for use by the humanitarian community - 19 March 2020: last edit to the dataset before publishing - 08 September 2017: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,10 +19,12 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
+    "gazetteer",
     "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
+    "gazetteer",
     "geodata"
   ],
   "dct_spatial_sm": [
@@ -36,6 +38,6 @@
   "gbl_indexYear_im": [
     2017
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-kna\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/f62e5af2-463f-4880-a121-d76577cf3a03/resource/05c12b08-b627-493d-a77f-704c16425438/download/kna_admgz_2020.xlsx\",\"label\":\"kna_admgz_2020.xlsx (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/f62e5af2-463f-4880-a121-d76577cf3a03/resource/15f5a20f-620f-4e74-9aed-9b267d48423d/download/kna_adm_2020_shp.zip\",\"label\":\"kna_adm_2020_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f62e5af2-463f-4880-a121-d76577cf3a03/resource/04b3cd6d-99b6-4442-a360-0acd05259e74/download/kna_adm_2020_emf.zip\",\"label\":\"kna_adm_2020_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/f62e5af2-463f-4880-a121-d76577cf3a03/resource/43adce12-5af8-40a3-a1e9-59c0d2bded4a/download/kna_adm_2020.gdb.zip\",\"label\":\"kna_adm_2020.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-kna\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/f62e5af2-463f-4880-a121-d76577cf3a03/resource/e9840a73-8f4c-4682-9a0d-1252e7de93f8/download/kna_admin_boundaries.gdb.zip\",\"label\":\"kna_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/f62e5af2-463f-4880-a121-d76577cf3a03/resource/26774721-15ce-4a8b-bc67-a710fd704306/download/kna_admin_boundaries.shp.zip\",\"label\":\"kna_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/f62e5af2-463f-4880-a121-d76577cf3a03/resource/c14197dd-104b-464b-adac-dca9fb4c4e1d/download/kna_admin_boundaries.geojson.zip\",\"label\":\"kna_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/f62e5af2-463f-4880-a121-d76577cf3a03/resource/1e894576-373a-43f8-923a-f00cee4bdc7b/download/kna_admin_boundaries.xlsx\",\"label\":\"kna_admin_boundaries.xlsx (XLSX)\"}]}"
 }

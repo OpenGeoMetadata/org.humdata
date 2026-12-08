@@ -1,6 +1,6 @@
 {
   "archived": false,
-  "batch": "e3871863-b09a-4c33-9118-657cab1d7b0e",
+  "batch": "ef973f67-ee1e-4f24-ac30-6d3c59a3e420",
   "caveats": "Each ZIP download contains the original scanned TIFF files for a single calendar\nyear, including monthly and dekadal scans. The files are provided in a ZIP archive\nto preserve the original sources and may be extracted and converted as needed.\n\n\nThe accuracy of SPI is entirely dependent on the quality and length of the historical\nrainfall record used for the baseline. In regions with sparse gauge networks, interpolation\nerrors in the input precipitation data can propagate into the SPI calculation. SPI\ndoes not account for temperature or evapotranspiration, only rainfall.",
   "creator_user_id": "1a008a13-52b1-4326-a9ea-aa541372577c",
   "data_update_frequency": "14",
@@ -19,7 +19,7 @@
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "196196be-6037-4488-8b71-d786adf4c081",
   "metadata_created": "2026-03-05T20:10:14.692893",
-  "metadata_modified": "2026-12-06T20:17:19.617207",
+  "metadata_modified": "2026-12-07T13:35:33.887189",
   "methodology": "Other",
   "methodology_other": "SPI is calculated by fitting a probability distribution (usually Gamma) to long-term\nprecipitation records and then transforming that distribution into a normal distribution.\nNegative values indicate dry conditions (drought), while positive values indicate\nwet conditions. The magnitude of the negative value corresponds to the severity\nof the drought (e.g., -1.5 is severe drought, -2.0 is extreme).",
   "name": "acmad-standardized-precipitation-index",
@@ -49,7 +49,7 @@
   "title": "Africa - Standardized Precipitation Index (SPI)",
   "total_res_downloads": 0,
   "type": "dataset",
-  "updated_by_script": "HDX Scraper: ACMAD (2026-12-06T20:17:19.265684)",
+  "updated_by_script": "HDX Scraper: ACMAD (2026-12-07T13:35:33.378456)",
   "url": null,
   "version": null,
   "groups": [

@@ -1,14 +1,14 @@
 {
   "id": "hdx-ab35e673-76f2-43e5-a6a4-a5b81f9e093c",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:39:10Z",
+  "gbl_mdModified_dt": "2026-12-08T02:32:02Z",
   "dct_title_s": "Suriname - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Suriname administrative level 0-2 boundaries (COD-AB) dataset. The date that these administrative boundaries were established is unknown. NOTE: Age cohorts include 'unidentified' category. This COD-AB was most recently reviewed for accuracy and necessary changes in November 2024. The COD-AB does not require any update. Sourced from www.gadm.org Vetting by Information Technology Outreach Services (ITOS) with funding from USAID. This COD-AB is suitable for database or GIS linkage to the Suriname [COD-PS](https://data.humdata.org/dataset/cod-ps-sur). No edge-matched (COD-EM) version of this COD-AB has yet been prepared. Please see the [COD Portal](https://cod.unocha.org/). Administrative level 1 contains 10 feature(s). The normal administrative level 1 feature type is \"\"District\"\". Administrative level 2 contains 62 feature(s). The normal administrative level 2 feature type is \"\"Resort\"\". Recommended cartographic projection: South America Albers Equal Area Conic This metadata was last updated on January 13, 2025."
+    "Suriname administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 10 - Admin 2: 62 Dates associated with this dataset: - 24 October 2019: valid for use by the humanitarian community - 24 October 2019: last edit to the dataset before publishing - 24 October 2019: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -19,11 +19,13 @@
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_subject_sm": [
     "administrative boundaries-divisions",
-    "gazetteer"
+    "gazetteer",
+    "geodata"
   ],
   "dct_spatial_sm": [
     "Suriname"
@@ -36,6 +38,6 @@
   "gbl_indexYear_im": [
     2019
   ],
-  "dct_format_s": "XLSX",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-sur\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ab35e673-76f2-43e5-a6a4-a5b81f9e093c/resource/cb31e6c6-21eb-4de5-9a77-4834f9571cc8/download/sur_gz_adm_2017.xls\",\"label\":\"sur_gz_adm_2017.xls (XLSX)\"},{\"url\":\"https://data.humdata.org/dataset/ab35e673-76f2-43e5-a6a4-a5b81f9e093c/resource/fd31ebfd-bf77-4b7d-902f-3ea3a9c2d7a2/download/sur_adm_2017_shp.zip\",\"label\":\"sur_adm_2017_SHP.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ab35e673-76f2-43e5-a6a4-a5b81f9e093c/resource/f2cae023-fc8a-4633-8b8a-c654bdd8b0b6/download/sur_adm_2017_emf.zip\",\"label\":\"sur_adm_2017_EMF.zip (EMF)\"},{\"url\":\"https://data.humdata.org/dataset/ab35e673-76f2-43e5-a6a4-a5b81f9e093c/resource/21465e9c-ff1b-4219-b4df-11db1f364a85/download/sur_adm_2017.gdb.zip\",\"label\":\"sur_adm_2017.gdb.zip (Geodatabase)\"}]}"
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-sur\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ab35e673-76f2-43e5-a6a4-a5b81f9e093c/resource/fc665f50-cf16-41e2-893c-8ac59fdd3ffb/download/sur_admin_boundaries.gdb.zip\",\"label\":\"sur_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/ab35e673-76f2-43e5-a6a4-a5b81f9e093c/resource/405a68b5-7612-48ca-a926-6b9f8842b1a7/download/sur_admin_boundaries.shp.zip\",\"label\":\"sur_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ab35e673-76f2-43e5-a6a4-a5b81f9e093c/resource/b0ef38e2-e5b8-47f8-9120-623c2d0a6d2e/download/sur_admin_boundaries.geojson.zip\",\"label\":\"sur_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/ab35e673-76f2-43e5-a6a4-a5b81f9e093c/resource/bff9be34-dee5-403b-ba9e-e25f7623ea78/download/sur_admin_boundaries.xlsx\",\"label\":\"sur_admin_boundaries.xlsx (XLSX)\"}]}"
 }

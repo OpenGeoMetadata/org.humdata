@@ -1,21 +1,21 @@
 {
   "id": "hdx-50fda5c8-bc93-48e7-b542-f123b2038350",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:34Z",
+  "gbl_mdModified_dt": "2026-12-08T02:05:02Z",
   "dct_title_s": "Namibia - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Namibia administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 14 Region - Admin 2: 107 Constituency Dates associated with this dataset: - 28 January 2025: dataset reviewed for accuracy and completeness - 09 January 2020: valid for use by the humanitarian community - 01 January 2011: last edit to the dataset before publishing - 01 January 2011: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Namibia administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 14 - Admin 2: 121 Dates associated with this dataset: - 17 January 2023: valid for use by the humanitarian community - 17 January 2023: last edit to the dataset before publishing Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "Namibia Statistics Agency (NSA)"
+    "NSA"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,16 +33,11 @@
   "locn_geometry": "ENVELOPE(11.73, 25.08, -16.94, -29.05)",
   "dcat_bbox": "ENVELOPE(11.73, 25.08, -16.94, -29.05)",
   "dct_temporal_sm": [
-    "2020-2025"
+    "2023"
   ],
   "gbl_indexYear_im": [
-    2020,
-    2021,
-    2022,
-    2023,
-    2024,
-    2025
+    2023
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-nam\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/50fda5c8-bc93-48e7-b542-f123b2038350/resource/f944335e-5d6a-4f31-82a0-924a396b831d/download/nam_admin_boundaries.gdb.zip\",\"label\":\"nam_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/50fda5c8-bc93-48e7-b542-f123b2038350/resource/f3f8c77c-27fe-4d65-a7cd-e31ae380db47/download/nam_admin_boundaries.shp.zip\",\"label\":\"nam_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/50fda5c8-bc93-48e7-b542-f123b2038350/resource/12801c74-a3da-4887-ac82-c56f1b351f38/download/nam_admin_boundaries.geojson.zip\",\"label\":\"nam_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/50fda5c8-bc93-48e7-b542-f123b2038350/resource/44b72790-f1bb-4507-b16b-be54661f4981/download/nam_admin_boundaries.xlsx\",\"label\":\"nam_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-nam\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/50fda5c8-bc93-48e7-b542-f123b2038350/resource/f944335e-5d6a-4f31-82a0-924a396b831d/download/nam_admin_boundaries.gdb.zip\",\"label\":\"nam_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/50fda5c8-bc93-48e7-b542-f123b2038350/resource/81ea578c-a8fc-4f6c-a85e-0c6222740eb4/download/nam_admin_boundaries.shp.zip\",\"label\":\"nam_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/50fda5c8-bc93-48e7-b542-f123b2038350/resource/c67f1176-0adb-4d1a-b9dc-3c376404bde7/download/nam_admin_boundaries.geojson.zip\",\"label\":\"nam_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/50fda5c8-bc93-48e7-b542-f123b2038350/resource/a6965e6e-c71a-4ee2-8615-2affb2ebbe4a/download/nam_admin_boundaries.xlsx\",\"label\":\"nam_admin_boundaries.xlsx (XLSX)\"}]}"
 }

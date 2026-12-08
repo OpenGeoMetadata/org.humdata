@@ -1,21 +1,21 @@
 {
   "id": "hdx-a28f399f-482c-4e62-8dbf-d2c12381674a",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-11-23T09:38:01Z",
+  "gbl_mdModified_dt": "2026-12-08T01:45:48Z",
   "dct_title_s": "Kuwait - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Kuwait administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 6 Dates associated with this dataset: - 19 December 2024: dataset reviewed for accuracy and completeness - 01 February 2022: valid for use by the humanitarian community - 30 November 2015: last edit to the dataset before publishing - 30 November 2015: boundaries created by the source Contributed by [OCHA Middle East and North Africa (ROMENA)](https://data.humdata.org/organization/ocha-romena). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Kuwait administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 6 - Admin 2: 177 Dates associated with this dataset: - 27 October 2026: valid for use by the humanitarian community - 27 October 2026: last edit to the dataset before publishing - 27 October 2026: boundaries created by the source Contributed by [UNHCR - The UN Refugee Agency](https://data.humdata.org/organization/unhcr). Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "GADM database (www.gadm.org), version 2.8, November 2015"
+    "Public Authority for Civil Information (PACI)"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,13 +33,11 @@
   "locn_geometry": "ENVELOPE(46.57, 48.42, 30.06, 28.53)",
   "dcat_bbox": "ENVELOPE(46.57, 48.42, 30.06, 28.53)",
   "dct_temporal_sm": [
-    "2022-2024"
+    "2026"
   ],
   "gbl_indexYear_im": [
-    2022,
-    2023,
-    2024
+    2026
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-kwt\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/a28f399f-482c-4e62-8dbf-d2c12381674a/resource/efd0fa18-3f57-4306-b837-846dcb4d5b23/download/kwt_admin_boundaries.gdb.zip\",\"label\":\"kwt_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/a28f399f-482c-4e62-8dbf-d2c12381674a/resource/9c9ccd7e-7ffb-4005-a301-db7d39127b61/download/kwt_admin_boundaries.shp.zip\",\"label\":\"kwt_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/a28f399f-482c-4e62-8dbf-d2c12381674a/resource/89b9c8ee-6ba4-4078-9f46-5796fe566759/download/kwt_admin_boundaries.geojson.zip\",\"label\":\"kwt_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/a28f399f-482c-4e62-8dbf-d2c12381674a/resource/30b6053a-8fde-4e3c-b319-d2a3dd402c97/download/kwt_admin_boundaries.xlsx\",\"label\":\"kwt_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-kwt\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/a28f399f-482c-4e62-8dbf-d2c12381674a/resource/efd0fa18-3f57-4306-b837-846dcb4d5b23/download/kwt_admin_boundaries.gdb.zip\",\"label\":\"kwt_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/a28f399f-482c-4e62-8dbf-d2c12381674a/resource/f2f34f90-8af9-4947-8cd1-9a8a72625a03/download/kwt_admin_boundaries.shp.zip\",\"label\":\"kwt_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/a28f399f-482c-4e62-8dbf-d2c12381674a/resource/5f90b4fa-c6c1-4a56-a84d-90c61aa653ac/download/kwt_admin_boundaries.geojson.zip\",\"label\":\"kwt_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/a28f399f-482c-4e62-8dbf-d2c12381674a/resource/fed0dc2f-ab5d-4eb1-bcdf-9261c102267c/download/kwt_admin_boundaries.xlsx\",\"label\":\"kwt_admin_boundaries.xlsx (XLSX)\"}]}"
 }

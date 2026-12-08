@@ -1,21 +1,21 @@
 {
   "id": "hdx-ecb2cb09-1270-4a7f-9187-f093efebdef7",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-07T09:05:43Z",
+  "gbl_mdModified_dt": "2026-12-08T00:16:40Z",
   "dct_title_s": "Azerbaijan - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Azerbaijan administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 74 Dates associated with this dataset: - 31 January 2024: dataset reviewed for accuracy and completeness - 17 October 2023: valid for use by the humanitarian community - 24 November 2020: last edit to the dataset before publishing - 24 November 2020: boundaries created by the source Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Azerbaijan administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 14 - Admin 2: 74 Dates associated with this dataset: - 01 January 2015: valid for use by the humanitarian community Quality assured, configured, and published by [OCHA Field Information Services (FIS)](https://data.humdata.org/organization/ocha-fiss) and [HDX](https://data.humdata.org/organization/hdx). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "www.gadm.org and Open Street Map"
+    "FAO GAUL 2015"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,12 +33,11 @@
   "locn_geometry": "ENVELOPE(44.79, 50.39, 41.86, 38.27)",
   "dcat_bbox": "ENVELOPE(44.79, 50.39, 41.86, 38.27)",
   "dct_temporal_sm": [
-    "2023-2024"
+    "2015"
   ],
   "gbl_indexYear_im": [
-    2023,
-    2024
+    2015
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-aze\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ecb2cb09-1270-4a7f-9187-f093efebdef7/resource/05010bc3-7bf3-403b-9d7c-09660e86dd45/download/aze_admin_boundaries.gdb.zip\",\"label\":\"aze_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/ecb2cb09-1270-4a7f-9187-f093efebdef7/resource/46dc2bf6-bfc3-4d48-a6f0-08531c7c5191/download/aze_admin_boundaries.shp.zip\",\"label\":\"aze_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ecb2cb09-1270-4a7f-9187-f093efebdef7/resource/3dfea72d-8a81-45e6-8274-9eb7abefe40f/download/aze_admin_boundaries.geojson.zip\",\"label\":\"aze_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/ecb2cb09-1270-4a7f-9187-f093efebdef7/resource/c226b703-3ebd-41a4-b924-1e111719b601/download/aze_admin_boundaries.xlsx\",\"label\":\"aze_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-aze\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ecb2cb09-1270-4a7f-9187-f093efebdef7/resource/05010bc3-7bf3-403b-9d7c-09660e86dd45/download/aze_admin_boundaries.gdb.zip\",\"label\":\"aze_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/ecb2cb09-1270-4a7f-9187-f093efebdef7/resource/48c9a017-de51-4085-b073-8899ccd43bb5/download/aze_admin_boundaries.shp.zip\",\"label\":\"aze_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/ecb2cb09-1270-4a7f-9187-f093efebdef7/resource/ed88d006-bba1-48cf-90c2-5ea9a46b0bfd/download/aze_admin_boundaries.geojson.zip\",\"label\":\"aze_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/ecb2cb09-1270-4a7f-9187-f093efebdef7/resource/9d68eac0-2d32-4f04-8f9d-dbc8d0f0cc94/download/aze_admin_boundaries.xlsx\",\"label\":\"aze_admin_boundaries.xlsx (XLSX)\"}]}"
 }

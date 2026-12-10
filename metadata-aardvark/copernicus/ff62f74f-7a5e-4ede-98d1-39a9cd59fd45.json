@@ -1,0 +1,45 @@
+{
+  "id": "hdx-ff62f74f-7a5e-4ede-98d1-39a9cd59fd45",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-10T11:25:14Z",
+  "dct_title_s": "Ecuador - Flood in Manabi, Ecuador (EMSR939)",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "This dataset contains Copernicus EMS Rapid Mapping products for activation EMSR939. On the 4 December 2026 at 22:00 UTC, a heavy rainfall is reported to have affected San Vicente in Manabi province, Ecuador, triggering flooding and landslides. The force of the water and mud flooded much of the urban area, swept away vehicles, affected homes, damaged road infrastructure, and caused sinkholes to form in several areas. Damage to roads and access routes cut off several communities. Copernicus EMS Rapid Mapping is requested to provide initial rough estimation flood and landslide extent and damage assessment emergency mapping. GDACS ID: FL1104167. **Citation:** Copernicus Emergency Management Service (© 2026 European Union), EMSR939 **Product types present in this dataset's resources:** **DEL (Delineation)**: maps the extent of the event itself (eg. flood, fire, landslide boundary). Where a GeoPackage download is available for an Area of Interest/round, it already contains every layer with its official Copernicus styling and colours - prefer it in GIS software over the zipped shapefile download."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Copernicus"
+  ],
+  "dcat_keyword_sm": [
+    "flooding",
+    "geodata",
+    "hazards and risk",
+    "natural disasters"
+  ],
+  "dct_subject_sm": [
+    "flooding",
+    "geodata",
+    "hazards and risk",
+    "natural disasters"
+  ],
+  "dct_spatial_sm": [
+    "Ecuador"
+  ],
+  "locn_geometry": "ENVELOPE(-80.97, -75.23, 1.38, -4.96)",
+  "dcat_bbox": "ENVELOPE(-80.97, -75.23, 1.38, -4.96)",
+  "dct_temporal_sm": [
+    "2026"
+  ],
+  "gbl_indexYear_im": [
+    2026
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/ecu-flood-emsr939\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR939/AOI01/DEL_PRODUCT/EMSR939_AOI01_DEL_PRODUCT_v1.zip?type=gpkg\",\"label\":\"ecu_copernicus_ems_aoi01_delineation_initial.gpkg (Geopackage)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR939/AOI01/DEL_PRODUCT/EMSR939_AOI01_DEL_PRODUCT_v1.zip?type=xlsx\",\"label\":\"ecu_copernicus_ems_aoi01_delineation_initial.xlsx (XLSX)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR939/AOI01/DEL_PRODUCT/EMSR939_AOI01_DEL_PRODUCT_v1.zip?type=vectors\",\"label\":\"ecu_copernicus_ems_aoi01_delineation_initial_vectors.zip (SHP)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR939/AOI01/DEL_PRODUCT/EMSR939_AOI01_DEL_PRODUCT_v1.zip?type=pdf\",\"label\":\"ecu_copernicus_ems_aoi01_delineation_initial.pdf (PDF)\"}]}"
+}

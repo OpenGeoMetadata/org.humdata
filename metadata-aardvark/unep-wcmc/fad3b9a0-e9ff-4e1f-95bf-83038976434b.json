@@ -1,7 +1,7 @@
 {
   "id": "hdx-fad3b9a0-e9ff-4e1f-95bf-83038976434b",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-05T11:05:48Z",
+  "gbl_mdModified_dt": "2026-12-10T10:05:43Z",
   "dct_title_s": "Protected and Conserved Areas (WDPCA) in Åland Islands",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -31,7 +31,7 @@
   "locn_geometry": "ENVELOPE(19.51, 21.1, 60.49, 59.9)",
   "dcat_bbox": "ENVELOPE(19.51, 21.1, 60.49, 59.9)",
   "dct_temporal_sm": [
-    "1800-2018"
+    "1800-2022"
   ],
   "gbl_indexYear_im": [
     1800,
@@ -252,7 +252,11 @@
     2015,
     2016,
     2017,
-    2018
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/unep_wdpca_ala\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://hub.arcgis.com/api/download/v1/items/8664a0d82205448e942c1189775846be/geojson?layers=1&where=ISO3+%3D+%27ALA%27&redirect=true&spatialRefId=4326\",\"label\":\"protected_conserved_areas_WDPCA_polygons.geojson (GeoJSON)\"},{\"url\":\"https://hub.arcgis.com/api/download/v1/items/8664a0d82205448e942c1189775846be/csv?layers=1&where=ISO3+%3D+%27ALA%27&redirect=true\",\"label\":\"protected_conserved_areas_WDPCA_polygons.csv (CSV)\"},{\"url\":\"https://services5.arcgis.com/Mj0hjvkNtV7NRhA7/arcgis/rest/services/WDPCA_v5/FeatureServer/1\",\"label\":\"polygons GeoService (Geoservice)\"},{\"url\":\"https://hub.arcgis.com/api/download/v1/items/8664a0d82205448e942c1189775846be/geopackage?layers=1&where=ISO3+%3D+%27ALA%27&redirect=true&spatialRefId=4326\",\"label\":\"protected_conserved_areas_WDPCA_polygons.gpkg (Geopackage)\"}]}"

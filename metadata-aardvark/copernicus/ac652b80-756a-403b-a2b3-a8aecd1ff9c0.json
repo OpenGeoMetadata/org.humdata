@@ -1,0 +1,45 @@
+{
+  "id": "hdx-ac652b80-756a-403b-a2b3-a8aecd1ff9c0",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-13T10:21:35Z",
+  "dct_title_s": "Maldives - Flood (EMSR940)",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "This dataset contains Copernicus EMS Rapid Mapping products for activation EMSR940. On the 10 December 2026, a flood is reported to have affected Maldives, due to the Cyclone KAANI. The event is on-going and spreading with damage expected and potential impacts on inhabited islands and critical infrastructures. Copernicus EMS Rapid Mapping is requested to provide flood extent and damage assessment emergency mapping. **Citation:** Copernicus Emergency Management Service (© 2026 European Union), EMSR940 **Product types present in this dataset's resources:** **DEL (Delineation)**: maps the extent of the event itself (eg. flood, fire, landslide boundary). Where a GeoPackage download is available for an Area of Interest/round, it already contains every layer with its official Copernicus styling and colours - prefer it in GIS software over the zipped shapefile download."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Copernicus"
+  ],
+  "dcat_keyword_sm": [
+    "flooding",
+    "geodata",
+    "hazards and risk",
+    "natural disasters"
+  ],
+  "dct_subject_sm": [
+    "flooding",
+    "geodata",
+    "hazards and risk",
+    "natural disasters"
+  ],
+  "dct_spatial_sm": [
+    "Maldives"
+  ],
+  "locn_geometry": "ENVELOPE(72.68, 73.76, 7.11, -0.69)",
+  "dcat_bbox": "ENVELOPE(72.68, 73.76, 7.11, -0.69)",
+  "dct_temporal_sm": [
+    "2026"
+  ],
+  "gbl_indexYear_im": [
+    2026
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/mdv-flood-emsr940\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR940/AOI02/DEL_PRODUCT/EMSR940_AOI02_DEL_PRODUCT_v1.zip?type=gpkg\",\"label\":\"mdv_copernicus_ems_aoi02_delineation_initial.gpkg (Geopackage)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR940/AOI02/DEL_PRODUCT/EMSR940_AOI02_DEL_PRODUCT_v1.zip?type=xlsx\",\"label\":\"mdv_copernicus_ems_aoi02_delineation_initial.xlsx (XLSX)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR940/AOI02/DEL_PRODUCT/EMSR940_AOI02_DEL_PRODUCT_v1.zip?type=vectors\",\"label\":\"mdv_copernicus_ems_aoi02_delineation_initial_vectors.zip (SHP)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR940/AOI02/DEL_PRODUCT/EMSR940_AOI02_DEL_PRODUCT_v1.zip?type=pdf\",\"label\":\"mdv_copernicus_ems_aoi02_delineation_initial.pdf (PDF)\"}]}"
+}

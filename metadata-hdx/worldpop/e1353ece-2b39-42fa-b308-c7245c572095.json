@@ -19,7 +19,7 @@
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "37023db4-a571-4f28-8d1f-15f0353586af",
   "metadata_created": "2025-01-31T04:24:39.705105",
-  "metadata_modified": "2026-11-20T01:12:49.300590",
+  "metadata_modified": "2026-12-15T11:06:09.228472",
   "methodology": "Other",
   "methodology_other": "Methodology information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf)",
   "name": "worldpop-population-counts-2015-2030-cmr",
@@ -40,14 +40,14 @@
   },
   "owner_org": "3f077dff-1d05-484d-a7c2-4cb620f22689",
   "package_creator": "mcarans",
-  "pageviews_last_14_days": 101,
+  "pageviews_last_14_days": 117,
   "private": false,
   "qa_completed": false,
   "solr_additions": "{\"countries\": [\"Cameroon\"]}",
   "state": "active",
   "subnational": "1",
   "title": "Cameroon - Spatial Distribution of Population (2015-2030)",
-  "total_res_downloads": 201,
+  "total_res_downloads": 210,
   "type": "dataset",
   "updated_by_script": "HDX Scraper: WorldPop (2026-11-20T01:12:49.115058)",
   "url": null,
@@ -64,6 +64,7 @@
   ],
   "resources": [
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713399",
@@ -75,7 +76,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2015/CMR/v1/100m/constrained/cmr_pop_2015_CN_100m_R2025A_v1.tif",
       "id": "7ee99feb-6b0e-41b3-ae27-6c67d0a7aae7",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.591895",
+      "metadata_modified": "2026-12-15T11:06:09.280747",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -89,6 +90,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576912",
@@ -100,7 +102,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2015/CMR/v1/1km_ua/constrained/cmr_pop_2015_CN_1km_R2025A_UA_v1.tif",
       "id": "1073e37d-a641-4607-ac70-bd708cdce9bc",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.591988",
+      "metadata_modified": "2026-12-15T11:06:09.280938",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -114,6 +116,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713403",
@@ -125,7 +128,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2016/CMR/v1/100m/constrained/cmr_pop_2016_CN_100m_R2025A_v1.tif",
       "id": "e094f4ca-0b58-4cb7-9c8d-44b899f2d570",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592055",
+      "metadata_modified": "2026-12-15T11:06:09.281069",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -139,6 +142,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576917",
@@ -150,7 +154,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2016/CMR/v1/1km_ua/constrained/cmr_pop_2016_CN_1km_R2025A_UA_v1.tif",
       "id": "a08c88d4-26df-4dfd-b887-ea3bf9c572ab",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592118",
+      "metadata_modified": "2026-12-15T11:06:09.281203",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -164,6 +168,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713405",
@@ -175,7 +180,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2017/CMR/v1/100m/constrained/cmr_pop_2017_CN_100m_R2025A_v1.tif",
       "id": "bafb6172-e6fa-445d-bd89-bb144ef89dea",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592179",
+      "metadata_modified": "2026-12-15T11:06:09.281315",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -189,6 +194,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576918",
@@ -200,7 +206,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2017/CMR/v1/1km_ua/constrained/cmr_pop_2017_CN_1km_R2025A_UA_v1.tif",
       "id": "834be109-1a95-41a3-b8f1-8c9d3232ccf1",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592239",
+      "metadata_modified": "2026-12-15T11:06:09.281421",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -214,6 +220,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713408",
@@ -225,7 +232,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2018/CMR/v1/100m/constrained/cmr_pop_2018_CN_100m_R2025A_v1.tif",
       "id": "3ac95db3-596c-4f98-b4c4-76aa07aaecfc",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592298",
+      "metadata_modified": "2026-12-15T11:06:09.281531",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -239,6 +246,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576920",
@@ -250,7 +258,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2018/CMR/v1/1km_ua/constrained/cmr_pop_2018_CN_1km_R2025A_UA_v1.tif",
       "id": "c5ed18a5-7010-4718-909c-cc9f53ed689b",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592359",
+      "metadata_modified": "2026-12-15T11:06:09.281639",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -264,6 +272,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713410",
@@ -275,7 +284,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2019/CMR/v1/100m/constrained/cmr_pop_2019_CN_100m_R2025A_v1.tif",
       "id": "87e6615f-c72f-4abf-ac2e-c8f85e901efe",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592472",
+      "metadata_modified": "2026-12-15T11:06:09.281748",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -289,6 +298,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576921",
@@ -300,7 +310,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2019/CMR/v1/1km_ua/constrained/cmr_pop_2019_CN_1km_R2025A_UA_v1.tif",
       "id": "9e143f39-5518-4909-ad6d-974bc8f61ed7",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592580",
+      "metadata_modified": "2026-12-15T11:06:09.281858",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -314,6 +324,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713416",
@@ -325,7 +336,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/CMR/v1/100m/constrained/cmr_pop_2020_CN_100m_R2025A_v1.tif",
       "id": "012b94d5-eb36-46b3-bc04-08630550697a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592685",
+      "metadata_modified": "2026-12-15T11:06:09.282041",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -339,6 +350,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576922",
@@ -350,7 +362,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/CMR/v1/1km_ua/constrained/cmr_pop_2020_CN_1km_R2025A_UA_v1.tif",
       "id": "cd24ab2e-1f65-4954-b3ff-4c64e87450a9",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592793",
+      "metadata_modified": "2026-12-15T11:06:09.282182",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -364,6 +376,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713418",
@@ -375,7 +388,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/CMR/v1/100m/constrained/cmr_pop_2021_CN_100m_R2025A_v1.tif",
       "id": "bd196ec4-ce11-4144-a2e6-556498058b82",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.592899",
+      "metadata_modified": "2026-12-15T11:06:09.282294",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -389,6 +402,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576923",
@@ -400,7 +414,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/CMR/v1/1km_ua/constrained/cmr_pop_2021_CN_1km_R2025A_UA_v1.tif",
       "id": "8953cb83-9d93-4bb4-a15b-837fc00225fd",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593009",
+      "metadata_modified": "2026-12-15T11:06:09.282401",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -414,6 +428,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713420",
@@ -425,7 +440,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2022/CMR/v1/100m/constrained/cmr_pop_2022_CN_100m_R2025A_v1.tif",
       "id": "e1411ec1-8850-4eb2-9a09-e9c010fb9f50",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593138",
+      "metadata_modified": "2026-12-15T11:06:09.282506",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -439,6 +454,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576924",
@@ -450,7 +466,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2022/CMR/v1/1km_ua/constrained/cmr_pop_2022_CN_1km_R2025A_UA_v1.tif",
       "id": "09e0c7ad-c6fc-4b46-be9f-a53f65d6843f",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593253",
+      "metadata_modified": "2026-12-15T11:06:09.282615",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -464,6 +480,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713421",
@@ -475,7 +492,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2023/CMR/v1/100m/constrained/cmr_pop_2023_CN_100m_R2025A_v1.tif",
       "id": "39b235d7-33f4-4667-95a6-88c52082aec5",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593365",
+      "metadata_modified": "2026-12-15T11:06:09.282726",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -489,6 +506,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576925",
@@ -500,7 +518,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2023/CMR/v1/1km_ua/constrained/cmr_pop_2023_CN_1km_R2025A_UA_v1.tif",
       "id": "b138ebc2-c683-4790-b2c5-f2fad77d55c8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593481",
+      "metadata_modified": "2026-12-15T11:06:09.282830",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -514,6 +532,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713422",
@@ -525,7 +544,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/CMR/v1/100m/constrained/cmr_pop_2024_CN_100m_R2025A_v1.tif",
       "id": "f8e27730-4a85-49ab-af57-db8e61dbd6aa",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593556",
+      "metadata_modified": "2026-12-15T11:06:09.282928",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -539,6 +558,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576926",
@@ -550,7 +570,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/CMR/v1/1km_ua/constrained/cmr_pop_2024_CN_1km_R2025A_UA_v1.tif",
       "id": "49ccb19c-fe47-4f44-967b-ba729bd61c7d",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593619",
+      "metadata_modified": "2026-12-15T11:06:09.283026",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -564,6 +584,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713424",
@@ -575,7 +596,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/CMR/v1/100m/constrained/cmr_pop_2025_CN_100m_R2025A_v1.tif",
       "id": "9d3046ed-7485-40a6-a860-56540dae4636",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593679",
+      "metadata_modified": "2026-12-15T11:06:09.283121",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -589,6 +610,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576927",
@@ -600,7 +622,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/CMR/v1/1km_ua/constrained/cmr_pop_2025_CN_1km_R2025A_UA_v1.tif",
       "id": "537881ed-b0c7-4f02-ae30-f1ad7155c98c",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593739",
+      "metadata_modified": "2026-12-15T11:06:09.283214",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -614,6 +636,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713425",
@@ -625,7 +648,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/CMR/v1/100m/constrained/cmr_pop_2026_CN_100m_R2025A_v1.tif",
       "id": "d9add746-41df-4d84-933d-fab2fd5daec5",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593798",
+      "metadata_modified": "2026-12-15T11:06:09.283311",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -639,6 +662,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576928",
@@ -650,7 +674,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/CMR/v1/1km_ua/constrained/cmr_pop_2026_CN_1km_R2025A_UA_v1.tif",
       "id": "ed9c6a4b-1f6a-4ef0-aa89-e9324d20da60",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593858",
+      "metadata_modified": "2026-12-15T11:06:09.283405",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -664,6 +688,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713426",
@@ -675,7 +700,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2027/CMR/v1/100m/constrained/cmr_pop_2027_CN_100m_R2025A_v1.tif",
       "id": "31edfce9-5b2a-4387-810e-e8a3a1895abe",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593917",
+      "metadata_modified": "2026-12-15T11:06:09.283506",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -689,6 +714,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576929",
@@ -700,7 +726,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2027/CMR/v1/1km_ua/constrained/cmr_pop_2027_CN_1km_R2025A_UA_v1.tif",
       "id": "b9546a96-596e-4ee6-82df-1bbc05ef5d73",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.593982",
+      "metadata_modified": "2026-12-15T11:06:09.283609",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -714,6 +740,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713427",
@@ -725,7 +752,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2028/CMR/v1/100m/constrained/cmr_pop_2028_CN_100m_R2025A_v1.tif",
       "id": "901f5d2b-60fe-45da-9184-d49b2be61715",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.594041",
+      "metadata_modified": "2026-12-15T11:06:09.283703",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -739,6 +766,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576930",
@@ -750,7 +778,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2028/CMR/v1/1km_ua/constrained/cmr_pop_2028_CN_1km_R2025A_UA_v1.tif",
       "id": "42aff44e-4540-451a-9d64-e4ae3bc0cd3f",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.594126",
+      "metadata_modified": "2026-12-15T11:06:09.283797",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -764,6 +792,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713429",
@@ -775,7 +804,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2029/CMR/v1/100m/constrained/cmr_pop_2029_CN_100m_R2025A_v1.tif",
       "id": "9c1ad244-6e77-42a3-97d2-441315458ed9",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.594230",
+      "metadata_modified": "2026-12-15T11:06:09.283890",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -789,6 +818,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576931",
@@ -800,7 +830,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2029/CMR/v1/1km_ua/constrained/cmr_pop_2029_CN_1km_R2025A_UA_v1.tif",
       "id": "8561b6ba-b280-40ce-98f3-582dca657b2a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.594334",
+      "metadata_modified": "2026-12-15T11:06:09.283993",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -814,6 +844,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:24:39.713430",
@@ -825,7 +856,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2030/CMR/v1/100m/constrained/cmr_pop_2030_CN_100m_R2025A_v1.tif",
       "id": "8dc70a3c-32bb-4ff6-8bfb-fa3f4e42e6ec",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.594439",
+      "metadata_modified": "2026-12-15T11:06:09.284086",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -839,6 +870,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:38:15.576932",
@@ -850,7 +882,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2030/CMR/v1/1km_ua/constrained/cmr_pop_2030_CN_1km_R2025A_UA_v1.tif",
       "id": "170fbbef-8587-42bf-a856-b1ae2a57f188",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:10:45.594547",
+      "metadata_modified": "2026-12-15T11:06:09.284184",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,

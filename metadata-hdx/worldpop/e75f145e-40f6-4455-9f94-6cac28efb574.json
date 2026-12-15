@@ -19,7 +19,7 @@
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "37023db4-a571-4f28-8d1f-15f0353586af",
   "metadata_created": "2025-03-14T04:49:14.633995",
-  "metadata_modified": "2026-11-20T01:15:47.460137",
+  "metadata_modified": "2026-12-15T11:06:41.286816",
   "methodology": "Other",
   "methodology_other": "Methodology information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf)",
   "name": "worldpop-age-and-gender-structures-2015-2030-ita",
@@ -40,14 +40,14 @@
   },
   "owner_org": "3f077dff-1d05-484d-a7c2-4cb620f22689",
   "package_creator": "mcarans",
-  "pageviews_last_14_days": 39,
+  "pageviews_last_14_days": 172,
   "private": false,
   "qa_completed": false,
   "solr_additions": "{\"countries\": [\"Italy\"]}",
   "state": "active",
   "subnational": "1",
   "title": "Italy - Age and Gender Structures (2015-2030)",
-  "total_res_downloads": 27,
+  "total_res_downloads": 28,
   "type": "dataset",
   "updated_by_script": "HDX Scraper: WorldPop (2026-11-20T01:15:47.272290)",
   "url": null,
@@ -64,6 +64,7 @@
   ],
   "resources": [
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641466",
@@ -75,7 +76,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2015/ITA/v1/100m/ita_agesex_structures_2015_CN_100m_R2025A_v1.zip",
       "id": "b288e748-6cec-492e-bda0-620e3b077f57",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.120927",
+      "metadata_modified": "2026-12-15T11:06:41.341291",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -89,6 +90,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.888995",
@@ -100,7 +102,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2015/ITA/v1/1km_ua/ita_agesex_structures_2015_CN_1km_R2025A_UA_v1.zip",
       "id": "6103497f-a4cd-4b29-9b29-b2068cd078bc",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121020",
+      "metadata_modified": "2026-12-15T11:06:41.341481",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -114,6 +116,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641469",
@@ -125,7 +128,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2016/ITA/v1/100m/ita_agesex_structures_2016_CN_100m_R2025A_v1.zip",
       "id": "12b4d495-960e-4439-97e0-8475e624b574",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121088",
+      "metadata_modified": "2026-12-15T11:06:41.341613",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -139,6 +142,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.888999",
@@ -150,7 +154,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2016/ITA/v1/1km_ua/ita_agesex_structures_2016_CN_1km_R2025A_UA_v1.zip",
       "id": "18a5964b-7119-49db-9b25-55c1961fb50b",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121163",
+      "metadata_modified": "2026-12-15T11:06:41.341763",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -164,6 +168,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641471",
@@ -175,7 +180,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2017/ITA/v1/100m/ita_agesex_structures_2017_CN_100m_R2025A_v1.zip",
       "id": "a8eea549-e298-4247-83b2-c749b882df9f",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121230",
+      "metadata_modified": "2026-12-15T11:06:41.341890",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -189,6 +194,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889000",
@@ -200,7 +206,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2017/ITA/v1/1km_ua/ita_agesex_structures_2017_CN_1km_R2025A_UA_v1.zip",
       "id": "ddbf456d-0f1d-44ad-a679-3a3c3fe64501",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121295",
+      "metadata_modified": "2026-12-15T11:06:41.342007",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -214,6 +220,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641472",
@@ -225,7 +232,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2018/ITA/v1/100m/ita_agesex_structures_2018_CN_100m_R2025A_v1.zip",
       "id": "bd0023dc-7cdb-4db4-955d-2571a3bc68a8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121356",
+      "metadata_modified": "2026-12-15T11:06:41.342123",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -239,6 +246,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889002",
@@ -250,7 +258,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2018/ITA/v1/1km_ua/ita_agesex_structures_2018_CN_1km_R2025A_UA_v1.zip",
       "id": "ba967269-d87d-4486-8367-2016b35bcf45",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121416",
+      "metadata_modified": "2026-12-15T11:06:41.342263",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -264,6 +272,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641473",
@@ -275,7 +284,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2019/ITA/v1/100m/ita_agesex_structures_2019_CN_100m_R2025A_v1.zip",
       "id": "0698981e-6878-4798-9ada-f6f964cde179",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121476",
+      "metadata_modified": "2026-12-15T11:06:41.342383",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -289,6 +298,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889003",
@@ -300,7 +310,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2019/ITA/v1/1km_ua/ita_agesex_structures_2019_CN_1km_R2025A_UA_v1.zip",
       "id": "43cc3e88-9945-49ed-8cbb-48b16d4fc364",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121543",
+      "metadata_modified": "2026-12-15T11:06:41.342502",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -314,6 +324,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641475",
@@ -325,7 +336,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2020/ITA/v1/100m/ita_agesex_structures_2020_CN_100m_R2025A_v1.zip",
       "id": "6aea751b-b791-4cfd-97e7-d45ca2859ac8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121644",
+      "metadata_modified": "2026-12-15T11:06:41.342617",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -339,6 +350,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889004",
@@ -350,7 +362,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2020/ITA/v1/1km_ua/ita_agesex_structures_2020_CN_1km_R2025A_UA_v1.zip",
       "id": "90568c37-048a-44b8-9447-ba8dcf4f5548",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121751",
+      "metadata_modified": "2026-12-15T11:06:41.342735",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -364,6 +376,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641476",
@@ -375,7 +388,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2021/ITA/v1/100m/ita_agesex_structures_2021_CN_100m_R2025A_v1.zip",
       "id": "5c3c1690-b06b-4bf5-9de9-69e9be269e51",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121858",
+      "metadata_modified": "2026-12-15T11:06:41.342851",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -389,6 +402,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889005",
@@ -400,7 +414,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2021/ITA/v1/1km_ua/ita_agesex_structures_2021_CN_1km_R2025A_UA_v1.zip",
       "id": "1425f1d7-020c-449c-9af6-170c3c74afb8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.121968",
+      "metadata_modified": "2026-12-15T11:06:41.342961",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -414,6 +428,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641477",
@@ -425,7 +440,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2022/ITA/v1/100m/ita_agesex_structures_2022_CN_100m_R2025A_v1.zip",
       "id": "39df97f5-9151-4c96-9533-ca743924691e",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122079",
+      "metadata_modified": "2026-12-15T11:06:41.343078",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -439,6 +454,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889006",
@@ -450,7 +466,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2022/ITA/v1/1km_ua/ita_agesex_structures_2022_CN_1km_R2025A_UA_v1.zip",
       "id": "bb689145-662d-4a84-b629-22ba03038ae0",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122189",
+      "metadata_modified": "2026-12-15T11:06:41.343195",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -490,6 +506,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889007",
@@ -501,7 +518,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2023/ITA/v1/1km_ua/ita_agesex_structures_2023_CN_1km_R2025A_UA_v1.zip",
       "id": "e778c527-2bca-4725-b7c4-f66c38232460",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122350",
+      "metadata_modified": "2026-12-15T11:06:41.343423",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -515,6 +532,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641479",
@@ -526,7 +544,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2024/ITA/v1/100m/ita_agesex_structures_2024_CN_100m_R2025A_v1.zip",
       "id": "61f2f084-b35e-4bc5-8c6d-4374330a3bf4",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122412",
+      "metadata_modified": "2026-12-15T11:06:41.343543",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -540,6 +558,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889008",
@@ -551,7 +570,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2024/ITA/v1/1km_ua/ita_agesex_structures_2024_CN_1km_R2025A_UA_v1.zip",
       "id": "88216e9b-e3c2-41bd-8f42-386c4ad5e721",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122471",
+      "metadata_modified": "2026-12-15T11:06:41.343660",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -565,6 +584,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641480",
@@ -576,7 +596,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/ITA/v1/100m/ita_agesex_structures_2025_CN_100m_R2025A_v1.zip",
       "id": "09a37e90-2ead-469c-af90-c5ee6d104904",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122530",
+      "metadata_modified": "2026-12-15T11:06:41.344076",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -590,6 +610,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889009",
@@ -601,7 +622,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/ITA/v1/1km_ua/ita_agesex_structures_2025_CN_1km_R2025A_UA_v1.zip",
       "id": "ac4ef8f2-6c4a-447e-95c3-965abebecf64",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122589",
+      "metadata_modified": "2026-12-15T11:06:41.344228",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -615,6 +636,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641481",
@@ -626,7 +648,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2026/ITA/v1/100m/ita_agesex_structures_2026_CN_100m_R2025A_v1.zip",
       "id": "33c80bae-2e65-4f30-bff0-ee1690065a3e",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122648",
+      "metadata_modified": "2026-12-15T11:06:41.344353",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -718,6 +740,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641483",
@@ -729,7 +752,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2028/ITA/v1/100m/ita_agesex_structures_2028_CN_100m_R2025A_v1.zip",
       "id": "63c0bb26-8535-4057-a166-1cb251fe899a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.122957",
+      "metadata_modified": "2026-12-15T11:06:41.344815",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -743,6 +766,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889013",
@@ -754,7 +778,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2028/ITA/v1/1km_ua/ita_agesex_structures_2028_CN_1km_R2025A_UA_v1.zip",
       "id": "16990b52-5568-4023-8c94-8ca26c5dc9b7",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.123111",
+      "metadata_modified": "2026-12-15T11:06:41.344971",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -768,6 +792,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641484",
@@ -779,7 +804,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2029/ITA/v1/100m/ita_agesex_structures_2029_CN_100m_R2025A_v1.zip",
       "id": "a0df5dd6-b4a7-4d59-b938-0e38e07efa7a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.123225",
+      "metadata_modified": "2026-12-15T11:06:41.345120",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -793,6 +818,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889014",
@@ -804,7 +830,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2029/ITA/v1/1km_ua/ita_agesex_structures_2029_CN_1km_R2025A_UA_v1.zip",
       "id": "845ec21b-5469-4edc-b406-dbd993c5a5e8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.123335",
+      "metadata_modified": "2026-12-15T11:06:41.345237",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -818,6 +844,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:14.641486",
@@ -829,7 +856,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2030/ITA/v1/100m/ita_agesex_structures_2030_CN_100m_R2025A_v1.zip",
       "id": "c7dc6aee-dc09-45de-9bc6-874c757ea15e",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.123445",
+      "metadata_modified": "2026-12-15T11:06:41.345341",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -843,6 +870,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:11.889015",
@@ -854,7 +882,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2030/ITA/v1/1km_ua/ita_agesex_structures_2030_CN_1km_R2025A_UA_v1.zip",
       "id": "a1378931-d9cf-4187-a7ef-d8cd2639ab80",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:27:56.123552",
+      "metadata_modified": "2026-12-15T11:06:41.345486",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,

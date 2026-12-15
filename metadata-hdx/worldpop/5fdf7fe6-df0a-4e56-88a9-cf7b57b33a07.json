@@ -19,7 +19,7 @@
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "37023db4-a571-4f28-8d1f-15f0353586af",
   "metadata_created": "2025-03-14T04:45:05.186002",
-  "metadata_modified": "2026-11-20T01:13:47.472766",
+  "metadata_modified": "2026-12-15T09:33:24.754383",
   "methodology": "Other",
   "methodology_other": "Methodology information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf)",
   "name": "worldpop-population-counts-2015-2030-egy",
@@ -40,14 +40,14 @@
   },
   "owner_org": "3f077dff-1d05-484d-a7c2-4cb620f22689",
   "package_creator": "mcarans",
-  "pageviews_last_14_days": 53,
+  "pageviews_last_14_days": 74,
   "private": false,
   "qa_completed": false,
   "solr_additions": "{\"countries\": [\"Egypt\"]}",
   "state": "active",
   "subnational": "1",
   "title": "Egypt - Spatial Distribution of Population (2015-2030)",
-  "total_res_downloads": 155,
+  "total_res_downloads": 161,
   "type": "dataset",
   "updated_by_script": "HDX Scraper: WorldPop (2026-11-20T01:13:47.261780)",
   "url": null,
@@ -64,6 +64,7 @@
   ],
   "resources": [
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189876",
@@ -75,7 +76,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2015/EGY/v1/100m/constrained/egy_pop_2015_CN_100m_R2025A_v1.tif",
       "id": "5ce9a3c6-5fbe-464c-bc2c-fa6d930caff1",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867268",
+      "metadata_modified": "2026-12-15T09:33:24.818107",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -89,6 +90,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505777",
@@ -100,7 +102,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2015/EGY/v1/1km_ua/constrained/egy_pop_2015_CN_1km_R2025A_UA_v1.tif",
       "id": "d1e18315-2332-4677-b402-87c58f630904",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867380",
+      "metadata_modified": "2026-12-15T09:33:24.818281",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -114,6 +116,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189879",
@@ -125,7 +128,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2016/EGY/v1/100m/constrained/egy_pop_2016_CN_100m_R2025A_v1.tif",
       "id": "c6b1f0fd-9184-4531-bf57-b061afdf3108",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867460",
+      "metadata_modified": "2026-12-15T09:33:24.818416",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -139,6 +142,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505782",
@@ -150,7 +154,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2016/EGY/v1/1km_ua/constrained/egy_pop_2016_CN_1km_R2025A_UA_v1.tif",
       "id": "d25894cc-1345-43a2-9c11-d21662f0f6dd",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867528",
+      "metadata_modified": "2026-12-15T09:33:24.818546",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -164,6 +168,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189881",
@@ -175,7 +180,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2017/EGY/v1/100m/constrained/egy_pop_2017_CN_100m_R2025A_v1.tif",
       "id": "0701ad9c-5114-4ea2-a705-43aecb9e5dd0",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867595",
+      "metadata_modified": "2026-12-15T09:33:24.818662",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -189,6 +194,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505783",
@@ -200,7 +206,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2017/EGY/v1/1km_ua/constrained/egy_pop_2017_CN_1km_R2025A_UA_v1.tif",
       "id": "3d46dbc1-8a19-4d55-a4c7-3e18dc83ab4d",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867657",
+      "metadata_modified": "2026-12-15T09:33:24.818780",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -214,6 +220,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189882",
@@ -225,7 +232,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2018/EGY/v1/100m/constrained/egy_pop_2018_CN_100m_R2025A_v1.tif",
       "id": "b18ebbc9-e7e2-4c70-8ddd-562806c9b6e7",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867748",
+      "metadata_modified": "2026-12-15T09:33:24.818900",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -239,6 +246,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505785",
@@ -250,7 +258,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2018/EGY/v1/1km_ua/constrained/egy_pop_2018_CN_1km_R2025A_UA_v1.tif",
       "id": "83044982-1725-4cbd-bb67-d389d1f5afbc",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867852",
+      "metadata_modified": "2026-12-15T09:33:24.819014",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -264,6 +272,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189883",
@@ -275,7 +284,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2019/EGY/v1/100m/constrained/egy_pop_2019_CN_100m_R2025A_v1.tif",
       "id": "d521a38f-2002-43a5-97c7-4a355c6fb8db",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.867950",
+      "metadata_modified": "2026-12-15T09:33:24.819121",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -289,6 +298,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505786",
@@ -300,7 +310,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2019/EGY/v1/1km_ua/constrained/egy_pop_2019_CN_1km_R2025A_UA_v1.tif",
       "id": "9789206e-192c-4f0a-9a21-792d094277c1",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868050",
+      "metadata_modified": "2026-12-15T09:33:24.819240",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -314,6 +324,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189884",
@@ -325,7 +336,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/EGY/v1/100m/constrained/egy_pop_2020_CN_100m_R2025A_v1.tif",
       "id": "695579e1-512d-49f5-8ad3-0035d7ae73d1",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868156",
+      "metadata_modified": "2026-12-15T09:33:24.819367",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -339,6 +350,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505787",
@@ -350,7 +362,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/EGY/v1/1km_ua/constrained/egy_pop_2020_CN_1km_R2025A_UA_v1.tif",
       "id": "c93ec6f0-342c-414d-b543-9a2f1341d5ae",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868255",
+      "metadata_modified": "2026-12-15T09:33:24.819481",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -364,6 +376,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189885",
@@ -375,7 +388,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/EGY/v1/100m/constrained/egy_pop_2021_CN_100m_R2025A_v1.tif",
       "id": "baf7f3e1-a152-40d2-a0fe-5c986698f37a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868359",
+      "metadata_modified": "2026-12-15T09:33:24.819596",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -389,6 +402,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505788",
@@ -400,7 +414,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/EGY/v1/1km_ua/constrained/egy_pop_2021_CN_1km_R2025A_UA_v1.tif",
       "id": "750e39f9-07de-4eb9-937c-369335b08bd2",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868462",
+      "metadata_modified": "2026-12-15T09:33:24.819711",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -414,6 +428,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189886",
@@ -425,7 +440,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2022/EGY/v1/100m/constrained/egy_pop_2022_CN_100m_R2025A_v1.tif",
       "id": "6013ba7e-a6b6-4550-bd18-554cad5ddfcd",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868568",
+      "metadata_modified": "2026-12-15T09:33:24.819827",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -439,6 +454,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505789",
@@ -450,7 +466,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2022/EGY/v1/1km_ua/constrained/egy_pop_2022_CN_1km_R2025A_UA_v1.tif",
       "id": "0cb1c03d-563e-47fe-a521-ec0e453ff87e",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868674",
+      "metadata_modified": "2026-12-15T09:33:24.819953",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -464,6 +480,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189887",
@@ -475,7 +492,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2023/EGY/v1/100m/constrained/egy_pop_2023_CN_100m_R2025A_v1.tif",
       "id": "6c682ae2-e8ac-4973-8e79-32c2e02b9c40",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868782",
+      "metadata_modified": "2026-12-15T09:33:24.820070",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -489,6 +506,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505791",
@@ -500,7 +518,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2023/EGY/v1/1km_ua/constrained/egy_pop_2023_CN_1km_R2025A_UA_v1.tif",
       "id": "057d72df-82a4-4eed-84ef-0efbc8e11bc5",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.868889",
+      "metadata_modified": "2026-12-15T09:33:24.820185",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -514,6 +532,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189888",
@@ -525,7 +544,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/EGY/v1/100m/constrained/egy_pop_2024_CN_100m_R2025A_v1.tif",
       "id": "b4150979-3424-4ac2-9491-787e2d749ebc",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869003",
+      "metadata_modified": "2026-12-15T09:33:24.820296",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -539,6 +558,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505792",
@@ -550,7 +570,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/EGY/v1/1km_ua/constrained/egy_pop_2024_CN_1km_R2025A_UA_v1.tif",
       "id": "9da67c08-ab2f-44f1-ae8f-622bcb01cdde",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869110",
+      "metadata_modified": "2026-12-15T09:33:24.820412",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -564,6 +584,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189890",
@@ -575,7 +596,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/EGY/v1/100m/constrained/egy_pop_2025_CN_100m_R2025A_v1.tif",
       "id": "09b4bfa4-6e64-402e-9cb8-7c5806726439",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869254",
+      "metadata_modified": "2026-12-15T09:33:24.820539",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -589,6 +610,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505793",
@@ -600,7 +622,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/EGY/v1/1km_ua/constrained/egy_pop_2025_CN_1km_R2025A_UA_v1.tif",
       "id": "b3271928-e6e3-49ec-b458-5129a06e173b",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869364",
+      "metadata_modified": "2026-12-15T09:33:24.820650",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -614,6 +636,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189891",
@@ -625,7 +648,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/EGY/v1/100m/constrained/egy_pop_2026_CN_100m_R2025A_v1.tif",
       "id": "3b660890-6948-4f35-be39-669356048afb",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869470",
+      "metadata_modified": "2026-12-15T09:33:24.820753",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -639,6 +662,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505794",
@@ -650,7 +674,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/EGY/v1/1km_ua/constrained/egy_pop_2026_CN_1km_R2025A_UA_v1.tif",
       "id": "f7090cb0-b339-4e41-bb2e-073ac04d3867",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869578",
+      "metadata_modified": "2026-12-15T09:33:24.820863",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -664,6 +688,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189892",
@@ -675,7 +700,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2027/EGY/v1/100m/constrained/egy_pop_2027_CN_100m_R2025A_v1.tif",
       "id": "445666f4-fc63-407d-859b-19e802336e0f",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869682",
+      "metadata_modified": "2026-12-15T09:33:24.820977",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -689,6 +714,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505795",
@@ -700,7 +726,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2027/EGY/v1/1km_ua/constrained/egy_pop_2027_CN_1km_R2025A_UA_v1.tif",
       "id": "1f4f7544-4bb6-457a-9321-e5b88b48d08c",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869789",
+      "metadata_modified": "2026-12-15T09:33:24.821090",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -714,6 +740,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189893",
@@ -725,7 +752,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2028/EGY/v1/100m/constrained/egy_pop_2028_CN_100m_R2025A_v1.tif",
       "id": "ac64a07e-2ba6-4a1e-9c9c-c71d8e6ac5ad",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869895",
+      "metadata_modified": "2026-12-15T09:33:24.821265",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -739,6 +766,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505796",
@@ -750,7 +778,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2028/EGY/v1/1km_ua/constrained/egy_pop_2028_CN_1km_R2025A_UA_v1.tif",
       "id": "24e6ec1c-6625-45b1-9fda-1965af45673d",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.869999",
+      "metadata_modified": "2026-12-15T09:33:24.821391",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -764,6 +792,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189894",
@@ -775,7 +804,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2029/EGY/v1/100m/constrained/egy_pop_2029_CN_100m_R2025A_v1.tif",
       "id": "d11dad40-3267-4642-8574-1e67c42d3813",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.870106",
+      "metadata_modified": "2026-12-15T09:33:24.821504",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -789,6 +818,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505797",
@@ -800,7 +830,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2029/EGY/v1/1km_ua/constrained/egy_pop_2029_CN_1km_R2025A_UA_v1.tif",
       "id": "b59f6721-714b-4c40-ac86-73ee4365671a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.870209",
+      "metadata_modified": "2026-12-15T09:33:24.821627",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -814,6 +844,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:05.189895",
@@ -825,7 +856,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2030/EGY/v1/100m/constrained/egy_pop_2030_CN_100m_R2025A_v1.tif",
       "id": "0050de2c-28a6-4299-9f7b-e98b11bd5254",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.870325",
+      "metadata_modified": "2026-12-15T09:33:24.821740",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -839,6 +870,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:40:39.505798",
@@ -850,7 +882,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2030/EGY/v1/1km_ua/constrained/egy_pop_2030_CN_1km_R2025A_UA_v1.tif",
       "id": "12f404e8-5cac-467e-ab7c-54bfba1601fd",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:23.870433",
+      "metadata_modified": "2026-12-15T09:33:24.821848",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,

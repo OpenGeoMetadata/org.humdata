@@ -19,7 +19,7 @@
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "37023db4-a571-4f28-8d1f-15f0353586af",
   "metadata_created": "2025-03-14T04:49:37.862139",
-  "metadata_modified": "2026-11-20T01:15:57.260045",
+  "metadata_modified": "2026-12-15T11:06:19.157418",
   "methodology": "Other",
   "methodology_other": "Methodology information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf)",
   "name": "worldpop-population-counts-2015-2030-jpn",
@@ -40,14 +40,14 @@
   },
   "owner_org": "3f077dff-1d05-484d-a7c2-4cb620f22689",
   "package_creator": "mcarans",
-  "pageviews_last_14_days": 75,
+  "pageviews_last_14_days": 37,
   "private": false,
   "qa_completed": false,
   "solr_additions": "{\"countries\": [\"Japan\"]}",
   "state": "active",
   "subnational": "1",
   "title": "Japan - Spatial Distribution of Population (2015-2030)",
-  "total_res_downloads": 112,
+  "total_res_downloads": 123,
   "type": "dataset",
   "updated_by_script": "HDX Scraper: WorldPop (2026-11-20T01:15:57.092950)",
   "url": null,
@@ -64,6 +64,7 @@
   ],
   "resources": [
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865036",
@@ -75,7 +76,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2015/JPN/v1/100m/constrained/jpn_pop_2015_CN_100m_R2025A_v1.tif",
       "id": "f14f1d41-141e-439e-92ff-6f94bbf3470f",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.541799",
+      "metadata_modified": "2026-12-15T11:06:19.232784",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -89,6 +90,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815446",
@@ -100,7 +102,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2015/JPN/v1/1km_ua/constrained/jpn_pop_2015_CN_1km_R2025A_UA_v1.tif",
       "id": "b9f4682c-5b37-48ae-80d2-e5cfd10fbda8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.541921",
+      "metadata_modified": "2026-12-15T11:06:19.233000",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -114,6 +116,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865040",
@@ -125,7 +128,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2016/JPN/v1/100m/constrained/jpn_pop_2016_CN_100m_R2025A_v1.tif",
       "id": "ab8a7e65-c638-4fcd-acc4-002f8f5bbf88",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.541996",
+      "metadata_modified": "2026-12-15T11:06:19.233145",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -139,6 +142,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815450",
@@ -150,7 +154,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2016/JPN/v1/1km_ua/constrained/jpn_pop_2016_CN_1km_R2025A_UA_v1.tif",
       "id": "f19db02f-ac51-45e9-bf54-df145c196b5b",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542062",
+      "metadata_modified": "2026-12-15T11:06:19.233265",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -164,6 +168,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865042",
@@ -175,7 +180,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2017/JPN/v1/100m/constrained/jpn_pop_2017_CN_100m_R2025A_v1.tif",
       "id": "14d9c95d-f490-42d8-a384-30a013a93a7f",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542128",
+      "metadata_modified": "2026-12-15T11:06:19.233386",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -189,6 +194,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815452",
@@ -200,7 +206,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2017/JPN/v1/1km_ua/constrained/jpn_pop_2017_CN_1km_R2025A_UA_v1.tif",
       "id": "c04db92c-aceb-41f1-9737-aeba78c69731",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542190",
+      "metadata_modified": "2026-12-15T11:06:19.233506",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -214,6 +220,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865044",
@@ -225,7 +232,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2018/JPN/v1/100m/constrained/jpn_pop_2018_CN_100m_R2025A_v1.tif",
       "id": "f292b7b9-e821-4ade-b3c3-87a63633fa09",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542262",
+      "metadata_modified": "2026-12-15T11:06:19.233623",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -239,6 +246,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815454",
@@ -250,7 +258,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2018/JPN/v1/1km_ua/constrained/jpn_pop_2018_CN_1km_R2025A_UA_v1.tif",
       "id": "8dce70ea-2d91-4633-818e-3ba6d34c43c1",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542341",
+      "metadata_modified": "2026-12-15T11:06:19.233739",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -264,6 +272,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865046",
@@ -275,7 +284,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2019/JPN/v1/100m/constrained/jpn_pop_2019_CN_100m_R2025A_v1.tif",
       "id": "4370c6f3-b1c8-4fe6-8347-be938f9da669",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542406",
+      "metadata_modified": "2026-12-15T11:06:19.233852",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -289,6 +298,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815456",
@@ -300,7 +310,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2019/JPN/v1/1km_ua/constrained/jpn_pop_2019_CN_1km_R2025A_UA_v1.tif",
       "id": "975a5514-fdb7-400d-94e6-ca33c347cf30",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542467",
+      "metadata_modified": "2026-12-15T11:06:19.233968",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -314,6 +324,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865048",
@@ -325,7 +336,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/JPN/v1/100m/constrained/jpn_pop_2020_CN_100m_R2025A_v1.tif",
       "id": "e971d4ab-7645-49b1-b0ba-4f4e0525c408",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542526",
+      "metadata_modified": "2026-12-15T11:06:19.234083",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -339,6 +350,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815457",
@@ -350,7 +362,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/JPN/v1/1km_ua/constrained/jpn_pop_2020_CN_1km_R2025A_UA_v1.tif",
       "id": "156c55ea-e4c2-45c8-a4e6-414bae9fe8d2",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542586",
+      "metadata_modified": "2026-12-15T11:06:19.234204",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -364,6 +376,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865051",
@@ -375,7 +388,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/JPN/v1/100m/constrained/jpn_pop_2021_CN_100m_R2025A_v1.tif",
       "id": "02dd3125-f75e-4f15-a752-5b55874345c5",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542644",
+      "metadata_modified": "2026-12-15T11:06:19.234320",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -389,6 +402,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815458",
@@ -400,7 +414,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/JPN/v1/1km_ua/constrained/jpn_pop_2021_CN_1km_R2025A_UA_v1.tif",
       "id": "5d6e77f1-b057-4afc-bd5c-0322e02063b7",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542702",
+      "metadata_modified": "2026-12-15T11:06:19.234436",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -414,6 +428,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865053",
@@ -425,7 +440,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2022/JPN/v1/100m/constrained/jpn_pop_2022_CN_100m_R2025A_v1.tif",
       "id": "5e14f5e0-ed00-4b73-b839-ab74fa6679e8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542760",
+      "metadata_modified": "2026-12-15T11:06:19.234552",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -439,6 +454,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815459",
@@ -450,7 +466,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2022/JPN/v1/1km_ua/constrained/jpn_pop_2022_CN_1km_R2025A_UA_v1.tif",
       "id": "c05fa507-22b7-4148-8360-67824990e521",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542852",
+      "metadata_modified": "2026-12-15T11:06:19.234668",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -464,6 +480,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865055",
@@ -475,7 +492,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2023/JPN/v1/100m/constrained/jpn_pop_2023_CN_100m_R2025A_v1.tif",
       "id": "45028991-0272-495d-873e-f201bbdf3a5c",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.542949",
+      "metadata_modified": "2026-12-15T11:06:19.234778",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -489,6 +506,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815460",
@@ -500,7 +518,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2023/JPN/v1/1km_ua/constrained/jpn_pop_2023_CN_1km_R2025A_UA_v1.tif",
       "id": "72b5f1bc-e3b4-4b4b-b095-21d7e0015b60",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543051",
+      "metadata_modified": "2026-12-15T11:06:19.234890",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -514,6 +532,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865057",
@@ -525,7 +544,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/JPN/v1/100m/constrained/jpn_pop_2024_CN_100m_R2025A_v1.tif",
       "id": "5c39edd5-d83e-46fb-974f-99d58afecd67",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543159",
+      "metadata_modified": "2026-12-15T11:06:19.235002",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -539,6 +558,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815461",
@@ -550,7 +570,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/JPN/v1/1km_ua/constrained/jpn_pop_2024_CN_1km_R2025A_UA_v1.tif",
       "id": "a144031b-59d4-42aa-a577-966309e4226a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543257",
+      "metadata_modified": "2026-12-15T11:06:19.235112",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -564,6 +584,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865059",
@@ -575,7 +596,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/JPN/v1/100m/constrained/jpn_pop_2025_CN_100m_R2025A_v1.tif",
       "id": "a9e4d915-628c-4af6-a56a-bfcdc1c77808",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543361",
+      "metadata_modified": "2026-12-15T11:06:19.235220",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -589,6 +610,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815462",
@@ -600,7 +622,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/JPN/v1/1km_ua/constrained/jpn_pop_2025_CN_1km_R2025A_UA_v1.tif",
       "id": "e822517e-d971-40b5-a444-c72dba6cb686",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543466",
+      "metadata_modified": "2026-12-15T11:06:19.235327",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -614,6 +636,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865061",
@@ -625,7 +648,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/JPN/v1/100m/constrained/jpn_pop_2026_CN_100m_R2025A_v1.tif",
       "id": "b4ef955f-87aa-4f1e-8828-4a877a823d3b",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543571",
+      "metadata_modified": "2026-12-15T11:06:19.235435",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -639,6 +662,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815463",
@@ -650,7 +674,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/JPN/v1/1km_ua/constrained/jpn_pop_2026_CN_1km_R2025A_UA_v1.tif",
       "id": "13941ad9-09b2-4a22-8ce3-68aebd9e4a3e",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543656",
+      "metadata_modified": "2026-12-15T11:06:19.235541",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -664,6 +688,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865063",
@@ -675,7 +700,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2027/JPN/v1/100m/constrained/jpn_pop_2027_CN_100m_R2025A_v1.tif",
       "id": "6189ceb2-f180-47b2-a835-6bda77777f86",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543719",
+      "metadata_modified": "2026-12-15T11:06:19.235650",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -689,6 +714,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815464",
@@ -700,7 +726,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2027/JPN/v1/1km_ua/constrained/jpn_pop_2027_CN_1km_R2025A_UA_v1.tif",
       "id": "1c18adc2-3292-435d-93cf-183bf73a8846",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543794",
+      "metadata_modified": "2026-12-15T11:06:19.235758",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -714,6 +740,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865065",
@@ -725,7 +752,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2028/JPN/v1/100m/constrained/jpn_pop_2028_CN_100m_R2025A_v1.tif",
       "id": "697f94f0-a31b-4ddd-a66e-8cebc72178f3",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543862",
+      "metadata_modified": "2026-12-15T11:06:19.235863",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -739,6 +766,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815466",
@@ -750,7 +778,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2028/JPN/v1/1km_ua/constrained/jpn_pop_2028_CN_1km_R2025A_UA_v1.tif",
       "id": "2520b8f1-cdd2-46fb-b0ed-ee3c1fda73e9",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.543945",
+      "metadata_modified": "2026-12-15T11:06:19.235970",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -764,6 +792,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865066",
@@ -775,7 +804,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2029/JPN/v1/100m/constrained/jpn_pop_2029_CN_100m_R2025A_v1.tif",
       "id": "2da6796e-70a4-43b0-a599-7b17da0197fc",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.544008",
+      "metadata_modified": "2026-12-15T11:06:19.236072",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -789,6 +818,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815467",
@@ -800,7 +830,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2029/JPN/v1/1km_ua/constrained/jpn_pop_2029_CN_1km_R2025A_UA_v1.tif",
       "id": "1aa9aef7-3ade-4b93-a5bb-4793b671de1c",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.544066",
+      "metadata_modified": "2026-12-15T11:06:19.236183",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -814,6 +844,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:49:37.865068",
@@ -825,7 +856,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2030/JPN/v1/100m/constrained/jpn_pop_2030_CN_100m_R2025A_v1.tif",
       "id": "cfaa1691-0563-4aa8-ba1c-5848e14ff731",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.544124",
+      "metadata_modified": "2026-12-15T11:06:19.236290",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -839,6 +870,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:45:34.815468",
@@ -850,7 +882,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2030/JPN/v1/1km_ua/constrained/jpn_pop_2030_CN_1km_R2025A_UA_v1.tif",
       "id": "78a48465-bd40-432f-8da6-88c1b9509133",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:28:50.544181",
+      "metadata_modified": "2026-12-15T11:06:19.236394",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,

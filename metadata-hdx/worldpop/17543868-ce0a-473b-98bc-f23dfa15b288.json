@@ -19,7 +19,7 @@
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "37023db4-a571-4f28-8d1f-15f0353586af",
   "metadata_created": "2025-01-31T04:25:35.033251",
-  "metadata_modified": "2026-11-20T01:21:27.933932",
+  "metadata_modified": "2026-12-16T09:08:51.382548",
   "methodology": "Other",
   "methodology_other": "Methodology information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf)",
   "name": "worldpop-population-counts-2015-2030-ukr",
@@ -40,14 +40,14 @@
   },
   "owner_org": "3f077dff-1d05-484d-a7c2-4cb620f22689",
   "package_creator": "mcarans",
-  "pageviews_last_14_days": 132,
+  "pageviews_last_14_days": 92,
   "private": false,
   "qa_completed": false,
   "solr_additions": "{\"countries\": [\"Ukraine\"]}",
   "state": "active",
   "subnational": "1",
   "title": "Ukraine - Spatial Distribution of Population (2015-2030)",
-  "total_res_downloads": 265,
+  "total_res_downloads": 286,
   "type": "dataset",
   "updated_by_script": "HDX Scraper: WorldPop (2026-11-20T01:21:27.791465)",
   "url": null,
@@ -64,6 +64,7 @@
   ],
   "resources": [
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039755",
@@ -75,7 +76,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2015/UKR/v1/100m/constrained/ukr_pop_2015_CN_100m_R2025A_v1.tif",
       "id": "75cba353-fffa-4414-96e5-01a842dd83ab",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.368821",
+      "metadata_modified": "2026-12-16T09:08:51.424816",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -89,6 +90,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744783",
@@ -100,7 +102,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2015/UKR/v1/1km_ua/constrained/ukr_pop_2015_CN_1km_R2025A_UA_v1.tif",
       "id": "142d7b3e-5571-49e5-9fe1-da5dc8de42ab",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.368907",
+      "metadata_modified": "2026-12-16T09:08:51.424985",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -114,6 +116,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039760",
@@ -125,7 +128,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2016/UKR/v1/100m/constrained/ukr_pop_2016_CN_100m_R2025A_v1.tif",
       "id": "4a25311e-6ab8-4b38-8b07-440adceb17c0",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.368974",
+      "metadata_modified": "2026-12-16T09:08:51.425097",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -139,6 +142,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744788",
@@ -150,7 +154,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2016/UKR/v1/1km_ua/constrained/ukr_pop_2016_CN_1km_R2025A_UA_v1.tif",
       "id": "79508d22-9a81-451d-b671-522ec662840c",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369036",
+      "metadata_modified": "2026-12-16T09:08:51.425211",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -164,6 +168,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039761",
@@ -175,7 +180,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2017/UKR/v1/100m/constrained/ukr_pop_2017_CN_100m_R2025A_v1.tif",
       "id": "eee83192-69d2-459b-a350-0c68c28521dc",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369097",
+      "metadata_modified": "2026-12-16T09:08:51.425319",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -189,6 +194,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744789",
@@ -200,7 +206,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2017/UKR/v1/1km_ua/constrained/ukr_pop_2017_CN_1km_R2025A_UA_v1.tif",
       "id": "c97f0589-4e63-4c80-b363-46cd270c9966",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369179",
+      "metadata_modified": "2026-12-16T09:08:51.425421",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -266,6 +272,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039763",
@@ -277,7 +284,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2019/UKR/v1/100m/constrained/ukr_pop_2019_CN_100m_R2025A_v1.tif",
       "id": "56ffeeb3-bf16-4ec6-a7c7-273c2dfc6b25",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369357",
+      "metadata_modified": "2026-12-16T09:08:51.425753",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -291,6 +298,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744791",
@@ -302,7 +310,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2019/UKR/v1/1km_ua/constrained/ukr_pop_2019_CN_1km_R2025A_UA_v1.tif",
       "id": "98891cec-cf77-461e-a5a5-8486b36da2d8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369416",
+      "metadata_modified": "2026-12-16T09:08:51.425855",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -316,6 +324,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039765",
@@ -327,7 +336,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/UKR/v1/100m/constrained/ukr_pop_2020_CN_100m_R2025A_v1.tif",
       "id": "c0ab2636-a0d8-4c9d-8c36-1eb6f105c83e",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369474",
+      "metadata_modified": "2026-12-16T09:08:51.425959",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -341,6 +350,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744792",
@@ -352,7 +362,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/UKR/v1/1km_ua/constrained/ukr_pop_2020_CN_1km_R2025A_UA_v1.tif",
       "id": "015f6318-4b90-434e-9fb5-1f9904c61f6b",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369532",
+      "metadata_modified": "2026-12-16T09:08:51.426060",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -366,6 +376,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039766",
@@ -377,7 +388,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/UKR/v1/100m/constrained/ukr_pop_2021_CN_100m_R2025A_v1.tif",
       "id": "ed9de40f-f521-46a1-aa55-0c70702d7b0f",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369590",
+      "metadata_modified": "2026-12-16T09:08:51.426165",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -391,6 +402,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744793",
@@ -402,7 +414,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2021/UKR/v1/1km_ua/constrained/ukr_pop_2021_CN_1km_R2025A_UA_v1.tif",
       "id": "c2df8636-9687-4e55-b547-999ef2118582",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369649",
+      "metadata_modified": "2026-12-16T09:08:51.426277",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -416,6 +428,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039767",
@@ -427,7 +440,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2022/UKR/v1/100m/constrained/ukr_pop_2022_CN_100m_R2025A_v1.tif",
       "id": "5fbd9267-dab4-4419-bf1a-7187608d0bac",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369707",
+      "metadata_modified": "2026-12-16T09:08:51.426380",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -441,6 +454,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744794",
@@ -452,7 +466,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2022/UKR/v1/1km_ua/constrained/ukr_pop_2022_CN_1km_R2025A_UA_v1.tif",
       "id": "913fc344-fb98-46b6-92f9-25cc140917c4",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369764",
+      "metadata_modified": "2026-12-16T09:08:51.426481",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -466,6 +480,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039769",
@@ -477,7 +492,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2023/UKR/v1/100m/constrained/ukr_pop_2023_CN_100m_R2025A_v1.tif",
       "id": "07d5e4a3-98c0-4bbc-8c1f-28069ea75515",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369822",
+      "metadata_modified": "2026-12-16T09:08:51.426578",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -491,6 +506,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744795",
@@ -502,7 +518,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2023/UKR/v1/1km_ua/constrained/ukr_pop_2023_CN_1km_R2025A_UA_v1.tif",
       "id": "bf8a57cd-6082-4862-b8eb-88fec5d6bbef",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369879",
+      "metadata_modified": "2026-12-16T09:08:51.426672",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -516,6 +532,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039771",
@@ -527,7 +544,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/UKR/v1/100m/constrained/ukr_pop_2024_CN_100m_R2025A_v1.tif",
       "id": "3927c294-d1da-4735-8906-8df929018e68",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369937",
+      "metadata_modified": "2026-12-16T09:08:51.426776",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -541,6 +558,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744797",
@@ -552,7 +570,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2024/UKR/v1/1km_ua/constrained/ukr_pop_2024_CN_1km_R2025A_UA_v1.tif",
       "id": "adcc31fd-00bb-4cb4-a297-60c4b5566ce9",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.369995",
+      "metadata_modified": "2026-12-16T09:08:51.426876",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -566,6 +584,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039772",
@@ -577,7 +596,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/UKR/v1/100m/constrained/ukr_pop_2025_CN_100m_R2025A_v1.tif",
       "id": "22d459ae-9f36-4e35-9cec-24a2f5cfb920",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370052",
+      "metadata_modified": "2026-12-16T09:08:51.426984",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -591,6 +610,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744798",
@@ -602,7 +622,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2025/UKR/v1/1km_ua/constrained/ukr_pop_2025_CN_1km_R2025A_UA_v1.tif",
       "id": "c350c341-64ab-44c3-b534-af46dbaa0db8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370109",
+      "metadata_modified": "2026-12-16T09:08:51.427089",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -616,6 +636,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039773",
@@ -627,7 +648,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/UKR/v1/100m/constrained/ukr_pop_2026_CN_100m_R2025A_v1.tif",
       "id": "317266ce-36e9-455a-b126-d21499779e93",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370168",
+      "metadata_modified": "2026-12-16T09:08:51.427193",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -641,6 +662,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744799",
@@ -652,7 +674,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2026/UKR/v1/1km_ua/constrained/ukr_pop_2026_CN_1km_R2025A_UA_v1.tif",
       "id": "f4bd89b6-c882-40d0-a742-184d880cb25a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370226",
+      "metadata_modified": "2026-12-16T09:08:51.427385",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -666,6 +688,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039774",
@@ -677,7 +700,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2027/UKR/v1/100m/constrained/ukr_pop_2027_CN_100m_R2025A_v1.tif",
       "id": "a3d8a68f-5867-47b7-a756-6fee541f3523",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370283",
+      "metadata_modified": "2026-12-16T09:08:51.427499",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -691,6 +714,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744800",
@@ -702,7 +726,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2027/UKR/v1/1km_ua/constrained/ukr_pop_2027_CN_1km_R2025A_UA_v1.tif",
       "id": "98c2f859-082b-470d-900b-5b5f5c68df7a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370341",
+      "metadata_modified": "2026-12-16T09:08:51.427609",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -716,6 +740,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039776",
@@ -727,7 +752,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2028/UKR/v1/100m/constrained/ukr_pop_2028_CN_100m_R2025A_v1.tif",
       "id": "18c34276-2402-46a4-9bdd-c11e615fb86a",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370398",
+      "metadata_modified": "2026-12-16T09:08:51.427718",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -741,6 +766,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744801",
@@ -752,7 +778,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2028/UKR/v1/1km_ua/constrained/ukr_pop_2028_CN_1km_R2025A_UA_v1.tif",
       "id": "92c91c88-9f6a-48e3-a66e-9290f6d30397",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370455",
+      "metadata_modified": "2026-12-16T09:08:51.427822",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -766,6 +792,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039777",
@@ -777,7 +804,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2029/UKR/v1/100m/constrained/ukr_pop_2029_CN_100m_R2025A_v1.tif",
       "id": "053b86a4-5fee-4e18-be17-ec4955a66c0b",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370542",
+      "metadata_modified": "2026-12-16T09:08:51.427923",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -791,6 +818,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744802",
@@ -802,7 +830,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2029/UKR/v1/1km_ua/constrained/ukr_pop_2029_CN_1km_R2025A_UA_v1.tif",
       "id": "d7a114df-2b2c-4a68-8a02-9d4e1fb89c9f",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370603",
+      "metadata_modified": "2026-12-16T09:08:51.428024",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -816,6 +844,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-01-31T04:25:35.039778",
@@ -827,7 +856,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2030/UKR/v1/100m/constrained/ukr_pop_2030_CN_100m_R2025A_v1.tif",
       "id": "94d4cc3a-bca5-41d4-a352-9f6d621e8442",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370661",
+      "metadata_modified": "2026-12-16T09:08:51.428124",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -841,6 +870,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-05-18T23:57:32.744803",
@@ -852,7 +882,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2030/UKR/v1/1km_ua/constrained/ukr_pop_2030_CN_1km_R2025A_UA_v1.tif",
       "id": "4b68aa88-f466-4754-bcc2-951d8d76e801",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:57:27.370718",
+      "metadata_modified": "2026-12-16T09:08:51.428248",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,

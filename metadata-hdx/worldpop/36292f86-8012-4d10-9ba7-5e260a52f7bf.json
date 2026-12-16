@@ -19,7 +19,7 @@
   "license_url": "http://www.opendefinition.org/licenses/cc-by",
   "maintainer": "37023db4-a571-4f28-8d1f-15f0353586af",
   "metadata_created": "2025-03-14T04:45:07.193011",
-  "metadata_modified": "2026-11-20T01:13:48.913110",
+  "metadata_modified": "2026-12-16T09:29:18.302986",
   "methodology": "Other",
   "methodology_other": "Methodology information can be found in the [Release Statement](https://data.worldpop.org/repo/prj/Global_2015_2030/R2025A/doc/Global2_Release_Statement_R2025A_v1.pdf)",
   "name": "worldpop-age-and-gender-structures-2015-2030-egy",
@@ -40,14 +40,14 @@
   },
   "owner_org": "3f077dff-1d05-484d-a7c2-4cb620f22689",
   "package_creator": "mcarans",
-  "pageviews_last_14_days": 7,
+  "pageviews_last_14_days": 51,
   "private": false,
   "qa_completed": false,
   "solr_additions": "{\"countries\": [\"Egypt\"]}",
   "state": "active",
   "subnational": "1",
   "title": "Egypt - Age and Gender Structures (2015-2030)",
-  "total_res_downloads": 48,
+  "total_res_downloads": 50,
   "type": "dataset",
   "updated_by_script": "HDX Scraper: WorldPop (2026-11-20T01:13:48.598449)",
   "url": null,
@@ -64,6 +64,7 @@
   ],
   "resources": [
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195293",
@@ -75,7 +76,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2015/EGY/v1/100m/egy_agesex_structures_2015_CN_100m_R2025A_v1.zip",
       "id": "f381869a-b024-4afe-9d44-39e1c48ee7d6",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.941538",
+      "metadata_modified": "2026-12-16T09:29:18.391950",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -115,6 +116,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195296",
@@ -126,7 +128,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2016/EGY/v1/100m/egy_agesex_structures_2016_CN_100m_R2025A_v1.zip",
       "id": "93242d0b-ac7a-42c3-a615-5e9bff3ceb6c",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.941780",
+      "metadata_modified": "2026-12-16T09:29:18.392243",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -166,6 +168,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195297",
@@ -177,7 +180,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2017/EGY/v1/100m/egy_agesex_structures_2017_CN_100m_R2025A_v1.zip",
       "id": "e7991db5-4089-42b6-b3be-96093fdbc804",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.941978",
+      "metadata_modified": "2026-12-16T09:29:18.397219",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -217,6 +220,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195298",
@@ -228,7 +232,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2018/EGY/v1/100m/egy_agesex_structures_2018_CN_100m_R2025A_v1.zip",
       "id": "e24d380e-06fe-4376-94b7-c15f6d370657",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.942170",
+      "metadata_modified": "2026-12-16T09:29:18.397548",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -268,6 +272,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195299",
@@ -279,7 +284,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2019/EGY/v1/100m/egy_agesex_structures_2019_CN_100m_R2025A_v1.zip",
       "id": "ed8fe25d-513d-4c0e-891d-2a766132b9f4",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.942370",
+      "metadata_modified": "2026-12-16T09:29:18.398291",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -319,6 +324,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195300",
@@ -330,7 +336,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2020/EGY/v1/100m/egy_agesex_structures_2020_CN_100m_R2025A_v1.zip",
       "id": "bb176a61-58bc-46a5-9e1b-25566b423926",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.942555",
+      "metadata_modified": "2026-12-16T09:29:18.398534",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -370,6 +376,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195301",
@@ -381,7 +388,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2021/EGY/v1/100m/egy_agesex_structures_2021_CN_100m_R2025A_v1.zip",
       "id": "36b9a9d7-3859-4995-9f2d-d60fc3dc47d8",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.942734",
+      "metadata_modified": "2026-12-16T09:29:18.398822",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -421,6 +428,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195302",
@@ -432,7 +440,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2022/EGY/v1/100m/egy_agesex_structures_2022_CN_100m_R2025A_v1.zip",
       "id": "a3122eb4-9e4b-4630-96fd-e63f0b6567a0",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.942915",
+      "metadata_modified": "2026-12-16T09:29:18.399094",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -472,6 +480,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195303",
@@ -483,7 +492,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2023/EGY/v1/100m/egy_agesex_structures_2023_CN_100m_R2025A_v1.zip",
       "id": "885d8150-1732-4e40-a08f-20c751c3f0c3",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.943094",
+      "metadata_modified": "2026-12-16T09:29:18.399311",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -523,6 +532,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195304",
@@ -534,7 +544,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2024/EGY/v1/100m/egy_agesex_structures_2024_CN_100m_R2025A_v1.zip",
       "id": "7b44ad00-5dfa-460d-ab3a-f338b0cafba7",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.943279",
+      "metadata_modified": "2026-12-16T09:29:18.399541",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -574,6 +584,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195305",
@@ -585,7 +596,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2025/EGY/v1/100m/egy_agesex_structures_2025_CN_100m_R2025A_v1.zip",
       "id": "b2b1f071-dea8-432d-a224-f846edee7536",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.943473",
+      "metadata_modified": "2026-12-16T09:29:18.399757",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -625,6 +636,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195306",
@@ -636,7 +648,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2026/EGY/v1/100m/egy_agesex_structures_2026_CN_100m_R2025A_v1.zip",
       "id": "6fada0ac-e03f-433e-a3e7-6975020902d5",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.943664",
+      "metadata_modified": "2026-12-16T09:29:18.399968",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -676,6 +688,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195307",
@@ -687,7 +700,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2027/EGY/v1/100m/egy_agesex_structures_2027_CN_100m_R2025A_v1.zip",
       "id": "4638f350-9dcf-4589-8a76-d308874bfd0d",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.943859",
+      "metadata_modified": "2026-12-16T09:29:18.400180",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -727,6 +740,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195309",
@@ -738,7 +752,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2028/EGY/v1/100m/egy_agesex_structures_2028_CN_100m_R2025A_v1.zip",
       "id": "785e6c2b-9ee4-49cd-8b2f-2f1d6f86587c",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.944054",
+      "metadata_modified": "2026-12-16T09:29:18.400392",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -778,6 +792,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195310",
@@ -789,7 +804,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2029/EGY/v1/100m/egy_agesex_structures_2029_CN_100m_R2025A_v1.zip",
       "id": "8d8ef620-124c-4fd1-b3fb-27a3b7f5dd97",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.944245",
+      "metadata_modified": "2026-12-16T09:29:18.400613",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,
@@ -829,6 +844,7 @@
       "url_type": "api"
     },
     {
+      "broken_link": true,
       "cache_last_updated": null,
       "cache_url": null,
       "created": "2025-03-14T04:45:07.195311",
@@ -840,7 +856,7 @@
       "hdx_rel_url": "https://data.worldpop.org/GIS/AgeSex_structures/Global_2015_2030/R2025A/2030/EGY/v1/100m/egy_agesex_structures_2030_CN_100m_R2025A_v1.zip",
       "id": "df12301a-33be-4782-bcef-027d1ffac7a5",
       "last_modified": "2025-09-01T00:00:00",
-      "metadata_modified": "2026-03-23T01:16:30.944430",
+      "metadata_modified": "2026-12-16T09:29:18.400827",
       "microdata": false,
       "mimetype": null,
       "mimetype_inner": null,

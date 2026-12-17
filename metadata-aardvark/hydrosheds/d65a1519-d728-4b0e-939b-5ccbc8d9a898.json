@@ -1,0 +1,64 @@
+{
+  "id": "hdx-d65a1519-d728-4b0e-939b-5ccbc8d9a898",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-16T15:38:06Z",
+  "dct_title_s": "Guinea - HydroATLAS Rivers, Lakes and Sub-Basins",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "[HydroATLAS](https://www.hydrosheds.org/hydroatlas) offers a global compendium of hydro-environmental characteristics for all sub-basins of HydroBASINS, all river reaches of HydroRIVERS, and all lake polygons of HydroLAKES. The HydroATLAS database is divided into three distinct sub-datasets: BasinATLAS, RiverATLAS, and LakeATLAS which represent sub-basin delineations (polygons), the river network (lines), and lake shorelines (polygons), respectively. In total, HydroATLAS contains 1.0 million sub-basins, 8.5 million river reaches, and 1.4 million lakes. HydroATLAS has been created by compiling and re-formatting a wide range of hydro-environmental attributes derived from existing global datasets in a consistent and organized manner. The resulting data compendium offers attributes grouped in seven categories: hydrology; physiography; climate; land cover & use; soils & geology; and anthropogenic influences. For each of the three sub-datasets, HydroATLAS contains 56 hydro-environmental variables, partitioned into 281 individual attributes."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "HydroSHEDS"
+  ],
+  "dcat_keyword_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_subject_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_spatial_sm": [
+    "Guinea"
+  ],
+  "locn_geometry": "ENVELOPE(-15.13, -7.83, 12.59, 7.31)",
+  "dcat_bbox": "ENVELOPE(-15.13, -7.83, 12.59, 7.31)",
+  "dct_temporal_sm": [
+    "2000-2019"
+  ],
+  "gbl_indexYear_im": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hydroatlas-gin\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/d65a1519-d728-4b0e-939b-5ccbc8d9a898/resource/e11a7555-bcab-4b26-840e-9b53a7add155/download/gin_basinatlas.gpkg\",\"label\":\"gin_basinatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/d65a1519-d728-4b0e-939b-5ccbc8d9a898/resource/354e37c1-a7a5-4d19-b737-12f157cd55fd/download/gin_lakeatlas.gpkg\",\"label\":\"gin_lakeatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/d65a1519-d728-4b0e-939b-5ccbc8d9a898/resource/9c2da53a-ef20-4e50-a648-d9f08e952657/download/gin_riveratlas.gpkg\",\"label\":\"gin_riveratlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/d65a1519-d728-4b0e-939b-5ccbc8d9a898/resource/12059342-b7d9-4f17-9b6e-f6ec76261d45/download/hydroatlas_techdoc_v10_1.pdf\",\"label\":\"HydroATLAS_TechDoc_v10_1.pdf (PDF)\"}]}"
+}

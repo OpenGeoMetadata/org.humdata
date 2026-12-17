@@ -1,0 +1,64 @@
+{
+  "id": "hdx-59317224-a451-408d-ba73-f9049b9912ea",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-16T15:51:14Z",
+  "dct_title_s": "Saint Kitts and Nevis - HydroATLAS Rivers, Lakes and Sub-Basins",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "[HydroATLAS](https://www.hydrosheds.org/hydroatlas) offers a global compendium of hydro-environmental characteristics for all sub-basins of HydroBASINS, all river reaches of HydroRIVERS, and all lake polygons of HydroLAKES. The HydroATLAS database is divided into three distinct sub-datasets: BasinATLAS, RiverATLAS, and LakeATLAS which represent sub-basin delineations (polygons), the river network (lines), and lake shorelines (polygons), respectively. In total, HydroATLAS contains 1.0 million sub-basins, 8.5 million river reaches, and 1.4 million lakes. HydroATLAS has been created by compiling and re-formatting a wide range of hydro-environmental attributes derived from existing global datasets in a consistent and organized manner. The resulting data compendium offers attributes grouped in seven categories: hydrology; physiography; climate; land cover & use; soils & geology; and anthropogenic influences. For each of the three sub-datasets, HydroATLAS contains 56 hydro-environmental variables, partitioned into 281 individual attributes."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "HydroSHEDS"
+  ],
+  "dcat_keyword_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_subject_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_spatial_sm": [
+    "Saint Kitts and Nevis"
+  ],
+  "locn_geometry": "ENVELOPE(-62.87, -62.53, 17.42, 17.1)",
+  "dcat_bbox": "ENVELOPE(-62.87, -62.53, 17.42, 17.1)",
+  "dct_temporal_sm": [
+    "2000-2019"
+  ],
+  "gbl_indexYear_im": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hydroatlas-kna\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/59317224-a451-408d-ba73-f9049b9912ea/resource/ca735e84-bae7-410b-8048-288356885438/download/kna_basinatlas.gpkg\",\"label\":\"kna_basinatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/59317224-a451-408d-ba73-f9049b9912ea/resource/6d3c2622-cc78-48c3-aa38-fd1b91962d23/download/kna_lakeatlas.gpkg\",\"label\":\"kna_lakeatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/59317224-a451-408d-ba73-f9049b9912ea/resource/9ec40df8-730d-4cfb-84c3-5f6f7882b6bb/download/hydroatlas_techdoc_v10_1.pdf\",\"label\":\"HydroATLAS_TechDoc_v10_1.pdf (PDF)\"}]}"
+}

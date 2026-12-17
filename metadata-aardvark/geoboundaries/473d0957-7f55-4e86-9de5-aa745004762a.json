@@ -1,21 +1,21 @@
 {
   "id": "hdx-473d0957-7f55-4e86-9de5-aa745004762a",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-15T02:18:30Z",
-  "dct_title_s": "Antarctica - Subnational Administrative Boundaries",
+  "gbl_mdModified_dt": "2026-12-17T00:22:09Z",
+  "dct_title_s": "Antarctica - geoBoundaries Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "This dataset contains the following administrative boundaries: ADM0. Produced and maintained since 2017, the geoBoundaries Global Database of Political Administrative Boundaries Database [www.geoboundaries.org](https://www.geoboundaries.org) is an open license, standardized resource of boundaries (i.e., state, county) for every country in the world."
+    "This dataset contains the following administrative boundaries: ADM0. Release: geoBoundaries gbOpen 8.0. Source, year and license by level: * **ADM0**: source Natural Earth; year represented 2020; license Public Domain ([license source](https://www.naturalearthdata.com/about/terms-of-use/)) Produced and maintained since 2017, the geoBoundaries Global Database of Political Administrative Boundaries Database [www.geoboundaries.org](https://www.geoboundaries.org) is an open license, standardized resource of boundaries (i.e., state, county) for every country in the world."
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "Natural Earth"
+    "geoBoundaries, Natural Earth"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -39,5 +39,5 @@
     2020
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/ata-geoboundaries-subnational-administrative-boundaries\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0_simplified.geojson\",\"label\":\"geoBoundaries-ATA-ADM0_simplified.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0.geojson\",\"label\":\"geoBoundaries-ATA-ADM0.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0.topojson\",\"label\":\"geoBoundaries-ATA-ADM0.topojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0-all.zip\",\"label\":\"geoBoundaries-ATA-ADM0-all.zip (SHP)\"}],\"http://geojson.org/geojson-spec.html\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0_simplified.geojson\"}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/ata-geoboundaries-subnational-administrative-boundaries\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0_simplified.geojson\",\"label\":\"geoBoundaries-ATA-ADM0_simplified.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0.geojson\",\"label\":\"geoBoundaries-ATA-ADM0.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0.topojson\",\"label\":\"geoBoundaries-ATA-ADM0.topojson (TopoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0-all.zip\",\"label\":\"geoBoundaries-ATA-ADM0-all.zip (SHP)\"}],\"http://geojson.org/geojson-spec.html\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ATA/ADM0/geoBoundaries-ATA-ADM0_simplified.geojson\"}"
 }

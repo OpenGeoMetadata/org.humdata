@@ -1,21 +1,21 @@
 {
   "id": "hdx-a72c35be-0ea1-4806-ab40-542ddf0592b3",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-15T01:55:48Z",
-  "dct_title_s": "Pitcairn - Subnational Administrative Boundaries",
+  "gbl_mdModified_dt": "2026-12-17T01:13:36Z",
+  "dct_title_s": "Pitcairn - geoBoundaries Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "This dataset contains the following administrative boundaries: ADM0. Produced and maintained since 2017, the geoBoundaries Global Database of Political Administrative Boundaries Database [www.geoboundaries.org](https://www.geoboundaries.org) is an open license, standardized resource of boundaries (i.e., state, county) for every country in the world."
+    "This dataset contains the following administrative boundaries: ADM0. Release: geoBoundaries gbOpen 8.0. Source, year and license by level: * **ADM0**: source Sentinel-2 10-Meter Land Use/LandCover; year represented 2021; license Creative Commons Attribution 4.0 (CC BY 4.0) ([license source](https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice)) Produced and maintained since 2017, the geoBoundaries Global Database of Political Administrative Boundaries Database [www.geoboundaries.org](https://www.geoboundaries.org) is an open license, standardized resource of boundaries (i.e., state, county) for every country in the world."
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "Sentinel-2 10-Meter Land Use/LandCover"
+    "geoBoundaries, Sentinel-2 10-Meter Land Use/LandCover"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -39,5 +39,5 @@
     2021
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/pcn-geoboundaries-subnational-administrative-boundaries\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0_simplified.geojson\",\"label\":\"geoBoundaries-PCN-ADM0_simplified.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0.geojson\",\"label\":\"geoBoundaries-PCN-ADM0.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0.topojson\",\"label\":\"geoBoundaries-PCN-ADM0.topojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0-all.zip\",\"label\":\"geoBoundaries-PCN-ADM0-all.zip (SHP)\"}],\"http://geojson.org/geojson-spec.html\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0_simplified.geojson\"}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/pcn-geoboundaries-subnational-administrative-boundaries\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0_simplified.geojson\",\"label\":\"geoBoundaries-PCN-ADM0_simplified.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0.geojson\",\"label\":\"geoBoundaries-PCN-ADM0.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0.topojson\",\"label\":\"geoBoundaries-PCN-ADM0.topojson (TopoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0-all.zip\",\"label\":\"geoBoundaries-PCN-ADM0-all.zip (SHP)\"}],\"http://geojson.org/geojson-spec.html\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PCN/ADM0/geoBoundaries-PCN-ADM0_simplified.geojson\"}"
 }

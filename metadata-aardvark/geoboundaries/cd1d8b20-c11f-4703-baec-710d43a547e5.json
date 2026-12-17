@@ -1,21 +1,21 @@
 {
   "id": "hdx-cd1d8b20-c11f-4703-baec-710d43a547e5",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-15T01:54:36Z",
-  "dct_title_s": "Congo - Subnational Administrative Boundaries",
+  "gbl_mdModified_dt": "2026-12-17T00:42:12Z",
+  "dct_title_s": "Congo - geoBoundaries Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "This dataset contains the following administrative boundaries: ADM0, ADM1, ADM2. Produced and maintained since 2017, the geoBoundaries Global Database of Political Administrative Boundaries Database [www.geoboundaries.org](https://www.geoboundaries.org) is an open license, standardized resource of boundaries (i.e., state, county) for every country in the world."
+    "This dataset contains the following administrative boundaries: ADM0, ADM1, ADM2. Release: geoBoundaries gbOpen 8.0. Source, year and license by level: * **ADM0**: source Open Data Portal of the Republic of the Congo; year represented 2021; license Open Data Commons Public Domain Dedication and License (PDDL) v1.0 ([license source](https://opendatacommons.org/licenses/pddl/1-0/)) * **ADM1**: source Wikimedia; year represented 2023; license Creative Commons Attribution 2.5 Generic ([license source](https://creativecommons.org/licenses/by/2.5/deed.en)) * **ADM2**: source New York University Spatial Data Repository, Stanford University, Map Maker Limited; year represented 2007; license Public Domain ([license source](https://geo.nyu.edu/catalog/stanford-hz799nq4536)) Produced and maintained since 2017, the geoBoundaries Global Database of Political Administrative Boundaries Database [www.geoboundaries.org](https://www.geoboundaries.org) is an open license, standardized resource of boundaries (i.e., state, county) for every country in the world."
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "New York University Spatial Data Repository, Stanford University, Map Maker LimitedOpenStreetMap, WambacherOpenStreetMap, Wambacher"
+    "geoBoundaries, Map Maker Limited, New York University Spatial Data Repository, Open Data Portal of the Republic of the Congo, Stanford University, Wikimedia"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,7 +33,7 @@
   "locn_geometry": "ENVELOPE(11.09, 18.45, 3.73, -5.04)",
   "dcat_bbox": "ENVELOPE(11.09, 18.45, 3.73, -5.04)",
   "dct_temporal_sm": [
-    "2007-2017"
+    "2007-2023"
   ],
   "gbl_indexYear_im": [
     2007,
@@ -46,8 +46,14 @@
     2014,
     2015,
     2016,
-    2017
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cog-geoboundaries-subnational-administrative-boundaries\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0_simplified.geojson\",\"label\":\"geoBoundaries-COG-ADM0_simplified.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0.geojson\",\"label\":\"geoBoundaries-COG-ADM0.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0.topojson\",\"label\":\"geoBoundaries-COG-ADM0.topojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0-all.zip\",\"label\":\"geoBoundaries-COG-ADM0-all.zip (SHP)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1_simplified.geojson\",\"label\":\"geoBoundaries-COG-ADM1_simplified.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1.geojson\",\"label\":\"geoBoundaries-COG-ADM1.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1.topojson\",\"label\":\"geoBoundaries-COG-ADM1.topojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1-all.zip\",\"label\":\"geoBoundaries-COG-ADM1-all.zip (SHP)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM2/geoBoundaries-COG-ADM2_simplified.geojson\",\"label\":\"geoBoundaries-COG-ADM2_simplified.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM2/geoBoundaries-COG-ADM2.geojson\",\"label\":\"geoBoundaries-COG-ADM2.geojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM2/geoBoundaries-COG-ADM2.topojson\",\"label\":\"geoBoundaries-COG-ADM2.topojson (GeoJSON)\"},{\"url\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM2/geoBoundaries-COG-ADM2-all.zip\",\"label\":\"geoBoundaries-COG-ADM2-all.zip (SHP)\"}],\"http://geojson.org/geojson-spec.html\":\"https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0_simplified.geojson\"}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cog-geoboundaries-subnational-administrative-boundaries\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0_simplified.geojson\",\"label\":\"geoBoundaries-COG-ADM0_simplified.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0.geojson\",\"label\":\"geoBoundaries-COG-ADM0.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0.topojson\",\"label\":\"geoBoundaries-COG-ADM0.topojson (TopoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0-all.zip\",\"label\":\"geoBoundaries-COG-ADM0-all.zip (SHP)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1_simplified.geojson\",\"label\":\"geoBoundaries-COG-ADM1_simplified.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1.geojson\",\"label\":\"geoBoundaries-COG-ADM1.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1.topojson\",\"label\":\"geoBoundaries-COG-ADM1.topojson (TopoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM1/geoBoundaries-COG-ADM1-all.zip\",\"label\":\"geoBoundaries-COG-ADM1-all.zip (SHP)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM2/geoBoundaries-COG-ADM2_simplified.geojson\",\"label\":\"geoBoundaries-COG-ADM2_simplified.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM2/geoBoundaries-COG-ADM2.geojson\",\"label\":\"geoBoundaries-COG-ADM2.geojson (GeoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM2/geoBoundaries-COG-ADM2.topojson\",\"label\":\"geoBoundaries-COG-ADM2.topojson (TopoJSON)\"},{\"url\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM2/geoBoundaries-COG-ADM2-all.zip\",\"label\":\"geoBoundaries-COG-ADM2-all.zip (SHP)\"}],\"http://geojson.org/geojson-spec.html\":\"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/COG/ADM0/geoBoundaries-COG-ADM0_simplified.geojson\"}"
 }

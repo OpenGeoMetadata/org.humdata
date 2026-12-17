@@ -1,0 +1,64 @@
+{
+  "id": "hdx-ede402ca-a588-4392-afad-cfa0ac912d54",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-16T15:33:55Z",
+  "dct_title_s": "Ecuador - HydroATLAS Rivers, Lakes and Sub-Basins",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "[HydroATLAS](https://www.hydrosheds.org/hydroatlas) offers a global compendium of hydro-environmental characteristics for all sub-basins of HydroBASINS, all river reaches of HydroRIVERS, and all lake polygons of HydroLAKES. The HydroATLAS database is divided into three distinct sub-datasets: BasinATLAS, RiverATLAS, and LakeATLAS which represent sub-basin delineations (polygons), the river network (lines), and lake shorelines (polygons), respectively. In total, HydroATLAS contains 1.0 million sub-basins, 8.5 million river reaches, and 1.4 million lakes. HydroATLAS has been created by compiling and re-formatting a wide range of hydro-environmental attributes derived from existing global datasets in a consistent and organized manner. The resulting data compendium offers attributes grouped in seven categories: hydrology; physiography; climate; land cover & use; soils & geology; and anthropogenic influences. For each of the three sub-datasets, HydroATLAS contains 56 hydro-environmental variables, partitioned into 281 individual attributes."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "HydroSHEDS"
+  ],
+  "dcat_keyword_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_subject_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_spatial_sm": [
+    "Ecuador"
+  ],
+  "locn_geometry": "ENVELOPE(-80.97, -75.23, 1.38, -4.96)",
+  "dcat_bbox": "ENVELOPE(-80.97, -75.23, 1.38, -4.96)",
+  "dct_temporal_sm": [
+    "2000-2019"
+  ],
+  "gbl_indexYear_im": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hydroatlas-ecu\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/ede402ca-a588-4392-afad-cfa0ac912d54/resource/ed942f9b-89ec-4c57-a0e8-4dc2837e7007/download/ecu_basinatlas.gpkg\",\"label\":\"ecu_basinatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/ede402ca-a588-4392-afad-cfa0ac912d54/resource/8ade571f-02f6-4859-8aee-bdbff7006d48/download/ecu_lakeatlas.gpkg\",\"label\":\"ecu_lakeatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/ede402ca-a588-4392-afad-cfa0ac912d54/resource/8b732a84-3b6d-4eb0-9286-e310421b8ff6/download/ecu_riveratlas.gpkg\",\"label\":\"ecu_riveratlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/ede402ca-a588-4392-afad-cfa0ac912d54/resource/c0b275cc-fb82-451f-8d77-48e734daf8d7/download/hydroatlas_techdoc_v10_1.pdf\",\"label\":\"HydroATLAS_TechDoc_v10_1.pdf (PDF)\"}]}"
+}

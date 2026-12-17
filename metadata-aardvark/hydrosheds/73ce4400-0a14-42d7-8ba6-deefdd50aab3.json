@@ -1,0 +1,64 @@
+{
+  "id": "hdx-73ce4400-0a14-42d7-8ba6-deefdd50aab3",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-16T15:30:41Z",
+  "dct_title_s": "Cayman Islands - HydroATLAS Rivers, Lakes and Sub-Basins",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "[HydroATLAS](https://www.hydrosheds.org/hydroatlas) offers a global compendium of hydro-environmental characteristics for all sub-basins of HydroBASINS, all river reaches of HydroRIVERS, and all lake polygons of HydroLAKES. The HydroATLAS database is divided into three distinct sub-datasets: BasinATLAS, RiverATLAS, and LakeATLAS which represent sub-basin delineations (polygons), the river network (lines), and lake shorelines (polygons), respectively. In total, HydroATLAS contains 1.0 million sub-basins, 8.5 million river reaches, and 1.4 million lakes. HydroATLAS has been created by compiling and re-formatting a wide range of hydro-environmental attributes derived from existing global datasets in a consistent and organized manner. The resulting data compendium offers attributes grouped in seven categories: hydrology; physiography; climate; land cover & use; soils & geology; and anthropogenic influences. For each of the three sub-datasets, HydroATLAS contains 56 hydro-environmental variables, partitioned into 281 individual attributes."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "HydroSHEDS"
+  ],
+  "dcat_keyword_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_subject_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_spatial_sm": [
+    "Cayman Islands"
+  ],
+  "locn_geometry": "ENVELOPE(-81.42, -79.72, 19.76, 19.26)",
+  "dcat_bbox": "ENVELOPE(-81.42, -79.72, 19.76, 19.26)",
+  "dct_temporal_sm": [
+    "2000-2019"
+  ],
+  "gbl_indexYear_im": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hydroatlas-cym\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/73ce4400-0a14-42d7-8ba6-deefdd50aab3/resource/3dc4df10-3ad1-4221-a9cd-069b63c7dbc2/download/cym_basinatlas.gpkg\",\"label\":\"cym_basinatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/73ce4400-0a14-42d7-8ba6-deefdd50aab3/resource/8bc5ba51-82b6-4a61-8534-b4ab195c683a/download/cym_riveratlas.gpkg\",\"label\":\"cym_riveratlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/73ce4400-0a14-42d7-8ba6-deefdd50aab3/resource/8165dd38-701a-4a8c-8773-322ff371263b/download/hydroatlas_techdoc_v10_1.pdf\",\"label\":\"HydroATLAS_TechDoc_v10_1.pdf (PDF)\"}]}"
+}

@@ -1,0 +1,64 @@
+{
+  "id": "hdx-d2109c59-ef06-48c6-b8bc-54e30cf88a03",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-16T15:29:00Z",
+  "dct_title_s": "Bolivia (Plurinational State of) - HydroATLAS Rivers, Lakes and Sub-Basins",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "[HydroATLAS](https://www.hydrosheds.org/hydroatlas) offers a global compendium of hydro-environmental characteristics for all sub-basins of HydroBASINS, all river reaches of HydroRIVERS, and all lake polygons of HydroLAKES. The HydroATLAS database is divided into three distinct sub-datasets: BasinATLAS, RiverATLAS, and LakeATLAS which represent sub-basin delineations (polygons), the river network (lines), and lake shorelines (polygons), respectively. In total, HydroATLAS contains 1.0 million sub-basins, 8.5 million river reaches, and 1.4 million lakes. HydroATLAS has been created by compiling and re-formatting a wide range of hydro-environmental attributes derived from existing global datasets in a consistent and organized manner. The resulting data compendium offers attributes grouped in seven categories: hydrology; physiography; climate; land cover & use; soils & geology; and anthropogenic influences. For each of the three sub-datasets, HydroATLAS contains 56 hydro-environmental variables, partitioned into 281 individual attributes."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "HydroSHEDS"
+  ],
+  "dcat_keyword_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_subject_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_spatial_sm": [
+    "Bolivia (Plurinational State of)"
+  ],
+  "locn_geometry": "ENVELOPE(-69.59, -57.5, -9.76, -22.87)",
+  "dcat_bbox": "ENVELOPE(-69.59, -57.5, -9.76, -22.87)",
+  "dct_temporal_sm": [
+    "2000-2019"
+  ],
+  "gbl_indexYear_im": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hydroatlas-bol\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/d2109c59-ef06-48c6-b8bc-54e30cf88a03/resource/157aa02e-709a-4498-9d43-66e74c5ff51b/download/bol_basinatlas.gpkg\",\"label\":\"bol_basinatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/d2109c59-ef06-48c6-b8bc-54e30cf88a03/resource/7402235a-4a4c-4809-9b94-99bc8148be3e/download/bol_lakeatlas.gpkg\",\"label\":\"bol_lakeatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/d2109c59-ef06-48c6-b8bc-54e30cf88a03/resource/a0b79220-f904-4b6c-ad96-507cafeba0b7/download/bol_riveratlas.gpkg\",\"label\":\"bol_riveratlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/d2109c59-ef06-48c6-b8bc-54e30cf88a03/resource/400c5d09-0631-4704-8ab9-e1ec49196804/download/hydroatlas_techdoc_v10_1.pdf\",\"label\":\"HydroATLAS_TechDoc_v10_1.pdf (PDF)\"}]}"
+}

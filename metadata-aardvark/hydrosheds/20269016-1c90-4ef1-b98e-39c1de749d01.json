@@ -1,0 +1,64 @@
+{
+  "id": "hdx-20269016-1c90-4ef1-b98e-39c1de749d01",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-16T15:39:16Z",
+  "dct_title_s": "Iceland - HydroATLAS Rivers, Lakes and Sub-Basins",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "[HydroATLAS](https://www.hydrosheds.org/hydroatlas) offers a global compendium of hydro-environmental characteristics for all sub-basins of HydroBASINS, all river reaches of HydroRIVERS, and all lake polygons of HydroLAKES. The HydroATLAS database is divided into three distinct sub-datasets: BasinATLAS, RiverATLAS, and LakeATLAS which represent sub-basin delineations (polygons), the river network (lines), and lake shorelines (polygons), respectively. In total, HydroATLAS contains 1.0 million sub-basins, 8.5 million river reaches, and 1.4 million lakes. HydroATLAS has been created by compiling and re-formatting a wide range of hydro-environmental attributes derived from existing global datasets in a consistent and organized manner. The resulting data compendium offers attributes grouped in seven categories: hydrology; physiography; climate; land cover & use; soils & geology; and anthropogenic influences. For each of the three sub-datasets, HydroATLAS contains 56 hydro-environmental variables, partitioned into 281 individual attributes."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "HydroSHEDS"
+  ],
+  "dcat_keyword_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_subject_sm": [
+    "environment",
+    "geodata",
+    "hydrology",
+    "rivers"
+  ],
+  "dct_spatial_sm": [
+    "Iceland"
+  ],
+  "locn_geometry": "ENVELOPE(-24.33, -13.61, 66.53, 63.5)",
+  "dcat_bbox": "ENVELOPE(-24.33, -13.61, 66.53, 63.5)",
+  "dct_temporal_sm": [
+    "2000-2019"
+  ],
+  "gbl_indexYear_im": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hydroatlas-isl\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/20269016-1c90-4ef1-b98e-39c1de749d01/resource/2043c37e-526d-4632-90cf-ae427a2ccc26/download/isl_basinatlas.gpkg\",\"label\":\"isl_basinatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/20269016-1c90-4ef1-b98e-39c1de749d01/resource/1197eae0-87c4-4825-8646-ba5ec2e23e6b/download/isl_lakeatlas.gpkg\",\"label\":\"isl_lakeatlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/20269016-1c90-4ef1-b98e-39c1de749d01/resource/90263d53-c26c-427f-8a5d-4fbca34d518b/download/isl_riveratlas.gpkg\",\"label\":\"isl_riveratlas.gpkg (Geopackage)\"},{\"url\":\"https://data.humdata.org/dataset/20269016-1c90-4ef1-b98e-39c1de749d01/resource/565cbe2b-15d9-49a4-8337-3d6674b818af/download/hydroatlas_techdoc_v10_1.pdf\",\"label\":\"HydroATLAS_TechDoc_v10_1.pdf (PDF)\"}]}"
+}

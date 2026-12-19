@@ -1,14 +1,14 @@
 {
   "id": "hdx-9ac1737f-cd33-4458-86e8-aec90eeffda2",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-09T18:09:32Z",
+  "gbl_mdModified_dt": "2026-12-18T15:54:24Z",
   "dct_title_s": "Seychelles - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Seychelles administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 4 - Admin 2: 8 - Admin 3: 27 Dates associated with this dataset: - 28 May 2020: valid for use by the humanitarian community - 28 May 2020: last edit to the dataset before publishing - 28 May 2020: boundaries created by the source Contributed by [OCHA Regional Office for Southern and Eastern Africa (ROSEA)](https://data.humdata.org/organization/ocha-rosea). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Seychelles administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 27 Dates associated with this dataset: - 28 May 2020: valid for use by the humanitarian community - 28 May 2020: last edit to the dataset before publishing - 28 May 2020: boundaries created by the source Contributed by [OCHA Regional Office for Southern and Eastern Africa (ROSEA)](https://data.humdata.org/organization/ocha-rosea). Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -39,5 +39,5 @@
     2020
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-syc\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/9ac1737f-cd33-4458-86e8-aec90eeffda2/resource/0ed6c5c4-3204-431d-ad36-37eda3d02a4c/download/syc_admin_boundaries.gdb.zip\",\"label\":\"syc_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/9ac1737f-cd33-4458-86e8-aec90eeffda2/resource/8438b5e0-182d-42bd-ba1c-31ed461b7ec4/download/syc_admin_boundaries.shp.zip\",\"label\":\"syc_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/9ac1737f-cd33-4458-86e8-aec90eeffda2/resource/b9165af0-3f45-4bd8-a417-8b80704fc1a5/download/syc_admin_boundaries.geojson.zip\",\"label\":\"syc_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/9ac1737f-cd33-4458-86e8-aec90eeffda2/resource/5dc940ca-d281-41ba-8a44-029fd344a0b6/download/syc_admin_boundaries.xlsx\",\"label\":\"syc_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-syc\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/9ac1737f-cd33-4458-86e8-aec90eeffda2/resource/0ed6c5c4-3204-431d-ad36-37eda3d02a4c/download/syc_admin_boundaries.gdb.zip\",\"label\":\"syc_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/9ac1737f-cd33-4458-86e8-aec90eeffda2/resource/53f21cf4-c57d-41ec-85ba-466e34a262ad/download/syc_admin_boundaries.shp.zip\",\"label\":\"syc_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/9ac1737f-cd33-4458-86e8-aec90eeffda2/resource/6db725a4-db07-4b15-b44d-2a1c4d41a189/download/syc_admin_boundaries.geojson.zip\",\"label\":\"syc_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/9ac1737f-cd33-4458-86e8-aec90eeffda2/resource/a0c49d30-5832-4899-bdb4-d18fa3e8194c/download/syc_admin_boundaries.xlsx\",\"label\":\"syc_admin_boundaries.xlsx (XLSX)\"}]}"
 }

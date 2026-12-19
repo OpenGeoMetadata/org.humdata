@@ -1,14 +1,14 @@
 {
   "id": "hdx-70f1cb54-a30c-43b2-a751-44e77d8f5ade",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-08T00:27:08Z",
+  "gbl_mdModified_dt": "2026-12-18T10:08:17Z",
   "dct_title_s": "Global - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Administrative level 1-4 boundaries for 225 countries / territories, edge-matched so neighbouring boundaries meet without gaps or overlaps. Each admin level from 1 to 4 is a zipped File Geodatabase with that level's polygons, boundary lines and label points. The metadata table lists the source of each location. **Related datasets** - [Country COD-AB datasets](https://data.humdata.org/dataset/?cod_level=cod-ab): for boundaries of a single country or territory. - [Global P-code List](https://data.humdata.org/dataset/global-pcodes): P-codes and names as CSV, for data collection tools such as ODK / Kobo."
+    "Administrative level 1-4 boundaries for 225 countries and territories, edge-matched so neighbouring boundaries meet without gaps or overlaps. Each admin level from 1 to 4 has its polygons, boundary lines and label points in zipped File Geodatabases. The metadata table lists the source of each location. **Related datasets** - [Country COD-AB datasets](https://data.humdata.org/dataset/?cod_level=cod-ab): for boundaries of a single country or territory. - [Global P-code List](https://data.humdata.org/dataset/global-pcodes): P-codes and names as CSV, for data collection tools such as ODK / Kobo."
   ],
   "dct_language_sm": [
     "eng"

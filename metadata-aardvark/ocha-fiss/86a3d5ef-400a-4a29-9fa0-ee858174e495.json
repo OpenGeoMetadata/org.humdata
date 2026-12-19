@@ -1,21 +1,21 @@
 {
   "id": "hdx-86a3d5ef-400a-4a29-9fa0-ee858174e495",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-09T18:08:43Z",
+  "gbl_mdModified_dt": "2026-12-18T15:43:38Z",
   "dct_title_s": "Romania - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Romania administrative level 0-2 boundaries (COD-AB) dataset version 01. This dataset is structured into 2 levels: - Admin 1: 8 - Admin 2: 42 Dates associated with this dataset: - 18 December 2024: dataset reviewed for accuracy and completeness - 27 April 2022: valid for use by the humanitarian community - 09 March 2022: last edit to the dataset before publishing - 09 March 2022: boundaries created by the source Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Romania administrative level 0-1 boundaries (COD-AB) dataset version 01. This dataset is structured into 1 level: - Admin 1: 42 Dates associated with this dataset: - 01 January 2015: valid for use by the humanitarian community - 01 January 2015: last edit to the dataset before publishing - 01 January 2015: boundaries created by the source Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
   ],
   "schema_provider_s": "Humanitarian Data Exchange",
   "dct_publisher_sm": [
-    "ANCPI - Agenția Națională de Cadastru și publicitate imobiliară"
+    "CNGCFT (National Center of Geodesie, Cartography, Fotogrametry and Remote Sensing)"
   ],
   "dcat_keyword_sm": [
     "administrative boundaries-divisions",
@@ -33,13 +33,11 @@
   "locn_geometry": "ENVELOPE(20.22, 29.63, 48.22, 43.69)",
   "dcat_bbox": "ENVELOPE(20.22, 29.63, 48.22, 43.69)",
   "dct_temporal_sm": [
-    "2022-2024"
+    "2015"
   ],
   "gbl_indexYear_im": [
-    2022,
-    2023,
-    2024
+    2015
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-rou\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/86a3d5ef-400a-4a29-9fa0-ee858174e495/resource/0ad870dc-83e5-44f8-9ffe-a97aa42721ba/download/rou_admin_boundaries.gdb.zip\",\"label\":\"rou_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/86a3d5ef-400a-4a29-9fa0-ee858174e495/resource/ef0997b6-5c7e-4ab1-ac01-f0d02b9cd4e5/download/rou_admin_boundaries.shp.zip\",\"label\":\"rou_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/86a3d5ef-400a-4a29-9fa0-ee858174e495/resource/a3d2a83a-62aa-44ad-8e84-f821cefcbd36/download/rou_admin_boundaries.geojson.zip\",\"label\":\"rou_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/86a3d5ef-400a-4a29-9fa0-ee858174e495/resource/c4b61a04-4be6-492e-879b-dd1e9f5ae432/download/rou_admin_boundaries.xlsx\",\"label\":\"rou_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-rou\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/86a3d5ef-400a-4a29-9fa0-ee858174e495/resource/0ad870dc-83e5-44f8-9ffe-a97aa42721ba/download/rou_admin_boundaries.gdb.zip\",\"label\":\"rou_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/86a3d5ef-400a-4a29-9fa0-ee858174e495/resource/852bb704-0a67-42eb-98e7-52d3a0d1277a/download/rou_admin_boundaries.shp.zip\",\"label\":\"rou_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/86a3d5ef-400a-4a29-9fa0-ee858174e495/resource/2528a3f7-3836-4681-9de0-3f85f0d5528a/download/rou_admin_boundaries.geojson.zip\",\"label\":\"rou_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/86a3d5ef-400a-4a29-9fa0-ee858174e495/resource/dc539ba5-9a43-40be-b736-3cc1d151e6c4/download/rou_admin_boundaries.xlsx\",\"label\":\"rou_admin_boundaries.xlsx (XLSX)\"}]}"
 }

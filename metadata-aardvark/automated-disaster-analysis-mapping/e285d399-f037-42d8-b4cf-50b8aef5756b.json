@@ -1,0 +1,43 @@
+{
+  "id": "hdx-e285d399-f037-42d8-b4cf-50b8aef5756b",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-20T21:22:51Z",
+  "dct_title_s": "Türkiye - Earthquake on Dec 19 2026",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "**ADAM ID: **[sm\\_us7000u7bn](https://api.adam.geospatial.wfp.org/api/collections/adam.adam_eq_events/items?uid=sm_us7000u7bn) Magnitude 5.8 earthquake at 10.0 depth occurred on Dec 19 2026 9km SW of Muradiye. The epicentre of the earthquake was located at latitude 38.91 longitude 43.7259. It impacted 325081 people within 50km. WFP’s Automated Disaster Analysis and Mapping (ADAM) system is an operational system for collecting, analysing and mapping geospatial and socio-economic information following sudden onset humanitarian emergencies."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "WFP ADAM API"
+  ],
+  "dcat_keyword_sm": [
+    "affected population",
+    "earthquake-tsunami",
+    "geodata"
+  ],
+  "dct_subject_sm": [
+    "affected population",
+    "earthquake-tsunami",
+    "geodata"
+  ],
+  "dct_spatial_sm": [
+    "Türkiye"
+  ],
+  "locn_geometry": "ENVELOPE(26.04, 44.79, 42.14, 35.82)",
+  "dcat_bbox": "ENVELOPE(26.04, 44.79, 42.14, 35.82)",
+  "dct_temporal_sm": [
+    "2026"
+  ],
+  "gbl_indexYear_im": [
+    2026
+  ],
+  "dct_format_s": "GeoJSON",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/tur-earthquake-sm-us7000u7bn\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/e285d399-f037-42d8-b4cf-50b8aef5756b/resource/091fbdef-a8c0-412d-8621-96c4efc12236/download/tur_wfpadam_earthquake_20261219.geojson\",\"label\":\"tur_wfpadam_earthquake_20261219.geojson (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/e285d399-f037-42d8-b4cf-50b8aef5756b/resource/0211b498-b7a2-459e-9f90-501ec9350920/download/tur_wfpadam_earthquake_20261219.csv\",\"label\":\"tur_wfpadam_earthquake_20261219.csv (CSV)\"},{\"url\":\"https://data.humdata.org/dataset/e285d399-f037-42d8-b4cf-50b8aef5756b/resource/9da0b238-62b4-4de6-a467-fd8d9b4a0236/download/tur_wfpadam_earthquake_20261219.xlsx\",\"label\":\"tur_wfpadam_earthquake_20261219.xlsx (XLSX)\"}],\"http://geojson.org/geojson-spec.html\":\"https://data.humdata.org/dataset/e285d399-f037-42d8-b4cf-50b8aef5756b/resource/091fbdef-a8c0-412d-8621-96c4efc12236/download/tur_wfpadam_earthquake_20261219.geojson\"}"
+}

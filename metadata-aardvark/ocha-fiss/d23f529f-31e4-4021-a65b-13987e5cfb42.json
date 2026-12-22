@@ -1,14 +1,14 @@
 {
   "id": "hdx-d23f529f-31e4-4021-a65b-13987e5cfb42",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-18T16:10:30Z",
+  "gbl_mdModified_dt": "2026-12-21T14:32:30Z",
   "dct_title_s": "Ukraine - Subnational Administrative Boundaries",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
     "Datasets"
   ],
   "dct_description_sm": [
-    "Ukraine administrative level 0-3 boundaries (COD-AB) dataset version 01. This dataset is structured into 3 levels: - Admin 1: 27 Oblast - Admin 2: 139 Raion - Admin 3: 1776 Hromada Note: Admin4 is a supplemental layer of settlement footprints, published in the country dataset only and excluded from the global build. adm0_srcid holds the admin0 GAUL code (338), taken from the previous release. Sevastopol hromada (government code UA8500000) is split into two admin3 units, one in each of its admin2 parents (Sevastopol and Bakhchysaraiskyi), each with its own P-code and the shared government code. Dates associated with this dataset: - 11 November 2026: valid for use by the humanitarian community - 11 November 2026: last edit to the dataset before publishing - 11 November 2026: boundaries created by the source Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
+    "Ukraine administrative level 0-4 boundaries (COD-AB) dataset version 01. This dataset is structured into 4 levels: - Admin 1: 27 Oblast - Admin 2: 139 Raion - Admin 3: 1776 Hromada - Admin 4: 29703 Settlement, partial coverage Note: The ukr_admin4 layer holds 29,703 settlement footprints. They cover only part of the country, so they are not a full admin 4 level and are not in the global dataset. adm0_srcid holds the admin0 GAUL code (338), taken from the previous release. Sevastopol hromada (government code UA8500000) is split into two admin3 units, one in each of its admin2 parents (Sevastopol and Bakhchysaraiskyi), each with its own P-code and the shared government code. Dates associated with this dataset: - 11 November 2026: valid for use by the humanitarian community - 11 November 2026: last edit to the dataset before publishing - 11 November 2026: boundaries created by the source Part of the dataset: [Global Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-global)"
   ],
   "dct_language_sm": [
     "eng"
@@ -39,5 +39,5 @@
     2026
   ],
   "dct_format_s": "GeoJSON",
-  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-ukr\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/d23f529f-31e4-4021-a65b-13987e5cfb42/resource/51ca7001-908b-4f57-be58-e85e10c6d3c4/download/ukr_admin_boundaries.gdb.zip\",\"label\":\"ukr_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/d23f529f-31e4-4021-a65b-13987e5cfb42/resource/a7943d1e-acb2-4d80-8dfc-127c51cc5066/download/ukr_admin_boundaries.shp.zip\",\"label\":\"ukr_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/d23f529f-31e4-4021-a65b-13987e5cfb42/resource/5d1efc9d-c093-47f8-a69f-3c506b5fdcc0/download/ukr_admin_boundaries.geojson.zip\",\"label\":\"ukr_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/d23f529f-31e4-4021-a65b-13987e5cfb42/resource/2abf4686-daef-4b06-8e78-4242eb8166de/download/ukr_admin_boundaries.xlsx\",\"label\":\"ukr_admin_boundaries.xlsx (XLSX)\"}]}"
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/cod-ab-ukr\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/d23f529f-31e4-4021-a65b-13987e5cfb42/resource/51ca7001-908b-4f57-be58-e85e10c6d3c4/download/ukr_admin_boundaries.gdb.zip\",\"label\":\"ukr_admin_boundaries.gdb.zip (Geodatabase)\"},{\"url\":\"https://data.humdata.org/dataset/d23f529f-31e4-4021-a65b-13987e5cfb42/resource/f4a4202d-3daa-436b-8684-13d62ab70bcf/download/ukr_admin_boundaries.shp.zip\",\"label\":\"ukr_admin_boundaries.shp.zip (SHP)\"},{\"url\":\"https://data.humdata.org/dataset/d23f529f-31e4-4021-a65b-13987e5cfb42/resource/329f4f3d-66e6-4e52-bc39-b06525b511cf/download/ukr_admin_boundaries.geojson.zip\",\"label\":\"ukr_admin_boundaries.geojson.zip (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/d23f529f-31e4-4021-a65b-13987e5cfb42/resource/e58f4f96-670b-4950-aa82-5b87d3a62730/download/ukr_admin_boundaries.xlsx\",\"label\":\"ukr_admin_boundaries.xlsx (XLSX)\"}]}"
 }

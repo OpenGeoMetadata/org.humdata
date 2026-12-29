@@ -1,0 +1,45 @@
+{
+  "id": "hdx-0bc2f361-a0b4-4d50-b0bc-4b8a63bddfb1",
+  "gbl_mdVersion_s": "Aardvark",
+  "gbl_mdModified_dt": "2026-12-28T10:19:51Z",
+  "dct_title_s": "Ecuador - Flood in Esmeraldas, Ecuador (EMSR943)",
+  "dct_accessRights_s": "Public",
+  "gbl_resourceClass_sm": [
+    "Datasets"
+  ],
+  "dct_description_sm": [
+    "This dataset contains Copernicus EMS Rapid Mapping products for activation EMSR943. During the night of 24 December and the early hours of 25 December 2026, the province of Esmeraldas experienced intense torrential rainfall and thunderstorms associated with the El Niño phenomenon. These heavy rains caused severe flooding, multiple landslides, and the collapse of residential buildings and road infrastructure in the cantons of Esmeraldas, Atacames, Muisne, Rioverde and Quinindé. Furthermore, bridges have collapsed, the Esmeraldas Refinery has been flooded, oil spill contamination in the Teaone River has been reported and essential services and strategic infrastructure have been disrupted. Copernicus EMS Rapid Mapping is requested to provide damage assessment emergency mapping. GDACS ID: FL1104167. **Citation:** Copernicus Emergency Management Service (© 2026 European Union), EMSR943 **Product types present in this dataset's resources:** **GRA (Grading)**: assesses damage to individual features (eg. buildings, infrastructure). Where a GeoPackage download is available for an Area of Interest/round, it already contains every layer with its official Copernicus styling and colours - prefer it in GIS software over the zipped shapefile download."
+  ],
+  "dct_language_sm": [
+    "eng"
+  ],
+  "schema_provider_s": "Humanitarian Data Exchange",
+  "dct_publisher_sm": [
+    "Copernicus"
+  ],
+  "dcat_keyword_sm": [
+    "flooding",
+    "geodata",
+    "hazards and risk",
+    "natural disasters"
+  ],
+  "dct_subject_sm": [
+    "flooding",
+    "geodata",
+    "hazards and risk",
+    "natural disasters"
+  ],
+  "dct_spatial_sm": [
+    "Ecuador"
+  ],
+  "locn_geometry": "ENVELOPE(-80.97, -75.23, 1.38, -4.96)",
+  "dcat_bbox": "ENVELOPE(-80.97, -75.23, 1.38, -4.96)",
+  "dct_temporal_sm": [
+    "2026"
+  ],
+  "gbl_indexYear_im": [
+    2026
+  ],
+  "dct_format_s": "Geopackage",
+  "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/ecu-flood-emsr943\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR943/AOI01/GRA_PRODUCT/EMSR943_AOI01_GRA_PRODUCT_v2.zip?type=gpkg\",\"label\":\"ecu_copernicus_ems_aoi01_grading_initial.gpkg (Geopackage)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR943/AOI01/GRA_PRODUCT/EMSR943_AOI01_GRA_PRODUCT_v2.zip?type=xlsx\",\"label\":\"ecu_copernicus_ems_aoi01_grading_initial.xlsx (XLSX)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR943/AOI01/GRA_PRODUCT/EMSR943_AOI01_GRA_PRODUCT_v2.zip?type=vectors\",\"label\":\"ecu_copernicus_ems_aoi01_grading_initial_vectors.zip (SHP)\"},{\"url\":\"https://rapidmapping.emergency.copernicus.eu/backend/EMSR943/AOI01/GRA_PRODUCT/EMSR943_AOI01_GRA_PRODUCT_v2.zip?type=pdf\",\"label\":\"ecu_copernicus_ems_aoi01_grading_initial.pdf (PDF)\"}]}"
+}

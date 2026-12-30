@@ -1,7 +1,7 @@
 {
   "id": "hdx-5ec88525-5ac7-4233-b41d-00ebfa8ab596",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-27T14:48:56Z",
+  "gbl_mdModified_dt": "2026-12-29T14:51:18Z",
   "dct_title_s": "Timor-Leste - GLIDE Disaster Events",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -43,7 +43,7 @@
   "locn_geometry": "ENVELOPE(124.97, 127.34, -8.27, -9.39)",
   "dcat_bbox": "ENVELOPE(124.97, 127.34, -8.27, -9.39)",
   "dct_temporal_sm": [
-    "2001-2023"
+    "2001-2026"
   ],
   "gbl_indexYear_im": [
     2001,
@@ -68,7 +68,10 @@
     2020,
     2021,
     2022,
-    2023
+    2023,
+    2024,
+    2025,
+    2026
   ],
   "dct_format_s": "CSV",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/tls-glide-events\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/5ec88525-5ac7-4233-b41d-00ebfa8ab596/resource/1d16105b-665c-4e70-8f22-5e1dcd26df04/download/tls_glide_events.csv\",\"label\":\"tls_glide_events.csv (CSV)\"},{\"url\":\"https://data.humdata.org/dataset/5ec88525-5ac7-4233-b41d-00ebfa8ab596/resource/cd28656b-5f40-46bb-b902-e0e85228759b/download/tls_glide_events.geojson\",\"label\":\"tls_glide_events.geojson (GeoJSON)\"}],\"http://geojson.org/geojson-spec.html\":\"https://data.humdata.org/dataset/5ec88525-5ac7-4233-b41d-00ebfa8ab596/resource/cd28656b-5f40-46bb-b902-e0e85228759b/download/tls_glide_events.geojson\"}"

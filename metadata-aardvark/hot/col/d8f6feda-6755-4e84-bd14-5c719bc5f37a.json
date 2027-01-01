@@ -1,7 +1,7 @@
 {
   "id": "hdx-d8f6feda-6755-4e84-bd14-5c719bc5f37a",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-03T10:51:21Z",
+  "gbl_mdModified_dt": "2027-01-01T04:06:44Z",
   "dct_title_s": "Roads of Colombia",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,10 +33,10 @@
   "locn_geometry": "ENVELOPE(-78.99, -66.88, 12.44, -4.3)",
   "dcat_bbox": "ENVELOPE(-78.99, -66.88, 12.44, -4.3)",
   "dct_temporal_sm": [
-    "2026"
+    "2027"
   ],
   "gbl_indexYear_im": [
-    2026
+    2027
   ],
   "dct_format_s": "HTML",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hotosm_col_roads\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/roads/hotosm_col_roads_report.html\",\"label\":\"Roads, Data Quality Report (HTML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/roads/hotosm_col_roads_osm_gpkg.zip\",\"label\":\"Roads (OSM), GeoPackage (Geopackage)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/roads/hotosm_col_roads_osm_shp.zip\",\"label\":\"Roads (OSM), Shapefile (SHP)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/_layers/osm/roads.parquet\",\"label\":\"Roads (OSM), GeoParquet (GeoParquet)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/roads/hotosm_col_roads_osm.pmtiles\",\"label\":\"Roads (OSM), Vector Tiles (PMTiles) (PMTiles)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/roads/hotosm_col_roads_osm_metadata.json\",\"label\":\"Roads (OSM), STAC Collection (JSON)\"}],\"https://github.com/protomaps/PMTiles\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/roads/hotosm_col_roads_osm.pmtiles\"}"

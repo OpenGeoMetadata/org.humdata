@@ -1,7 +1,7 @@
 {
   "id": "hdx-9c692d56-fcf3-417c-bf7f-d18a90524dbd",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-03T10:25:05Z",
+  "gbl_mdModified_dt": "2027-01-01T04:01:28Z",
   "dct_title_s": "Buildings of Colombia",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -31,10 +31,10 @@
   "locn_geometry": "ENVELOPE(-78.99, -66.88, 12.44, -4.3)",
   "dcat_bbox": "ENVELOPE(-78.99, -66.88, 12.44, -4.3)",
   "dct_temporal_sm": [
-    "2026"
+    "2027"
   ],
   "gbl_indexYear_im": [
-    2026
+    2027
   ],
   "dct_format_s": "HTML",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hotosm_col_buildings\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/buildings/hotosm_col_buildings_report.html\",\"label\":\"Buildings, Data Quality Report (HTML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/buildings/hotosm_col_buildings_osm_gpkg.zip\",\"label\":\"Buildings (OSM), GeoPackage (Geopackage)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/buildings/hotosm_col_buildings_osm_shp.zip\",\"label\":\"Buildings (OSM), Shapefile (SHP)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/_layers/osm/buildings.parquet\",\"label\":\"Buildings (OSM), GeoParquet (GeoParquet)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/buildings/hotosm_col_buildings_osm.pmtiles\",\"label\":\"Buildings (OSM), Vector Tiles (PMTiles) (PMTiles)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/buildings/hotosm_col_buildings_osm_metadata.json\",\"label\":\"Buildings (OSM), STAC Collection (JSON)\"}],\"https://github.com/protomaps/PMTiles\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/COL/buildings/hotosm_col_buildings_osm.pmtiles\"}"

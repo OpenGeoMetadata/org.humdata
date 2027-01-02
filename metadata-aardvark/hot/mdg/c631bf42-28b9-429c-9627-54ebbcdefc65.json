@@ -1,7 +1,7 @@
 {
   "id": "hdx-c631bf42-28b9-429c-9627-54ebbcdefc65",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-03T10:44:12Z",
+  "gbl_mdModified_dt": "2027-01-02T06:05:36Z",
   "dct_title_s": "Railways of Madagascar",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -35,10 +35,10 @@
   "locn_geometry": "ENVELOPE(43.25, 50.48, -12.04, -25.6)",
   "dcat_bbox": "ENVELOPE(43.25, 50.48, -12.04, -25.6)",
   "dct_temporal_sm": [
-    "2026"
+    "2027"
   ],
   "gbl_indexYear_im": [
-    2026
+    2027
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hotosm_mdg_railways\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/railways/hotosm_mdg_railways_report.html\",\"label\":\"Railways, Data Quality Report (HTML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/railways/hotosm_mdg_railways_osm_gpkg.zip\",\"label\":\"Railways (OSM), GeoPackage (Geopackage)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/railways/hotosm_mdg_railways_osm_shp.zip\",\"label\":\"Railways (OSM), Shapefile (SHP)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/railways/hotosm_mdg_railways_osm_geojson.zip\",\"label\":\"Railways (OSM), GeoJSON (GeoJSON)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/railways/hotosm_mdg_railways_osm_kml.zip\",\"label\":\"Railways (OSM), KML (KML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/_layers/osm/railways.parquet\",\"label\":\"Railways (OSM), GeoParquet (GeoParquet)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/railways/hotosm_mdg_railways_osm.pmtiles\",\"label\":\"Railways (OSM), Vector Tiles (PMTiles) (PMTiles)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/railways/hotosm_mdg_railways_osm_metadata.json\",\"label\":\"Railways (OSM), STAC Collection (JSON)\"}],\"https://github.com/protomaps/PMTiles\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/MDG/railways/hotosm_mdg_railways_osm.pmtiles\"}"

@@ -1,7 +1,7 @@
 {
   "id": "hdx-16032b05-4d43-4801-ab3b-2afdc4b8bd51",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-03T09:11:27Z",
+  "gbl_mdModified_dt": "2027-01-02T08:16:26Z",
   "dct_title_s": "Ports and Ferry Terminals of Solomon Islands",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,10 +33,10 @@
   "locn_geometry": "ENVELOPE(156.49, 162.4, -6.6, -10.83)",
   "dcat_bbox": "ENVELOPE(156.49, 162.4, -6.6, -10.83)",
   "dct_temporal_sm": [
-    "2026"
+    "2027"
   ],
   "gbl_indexYear_im": [
-    2026
+    2027
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hotosm_slb_sea_ports\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/sea_ports/hotosm_slb_sea_ports_report.html\",\"label\":\"Ports and Ferry Terminals, Data Quality Report (HTML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/sea_ports/hotosm_slb_sea_ports_osm_gpkg.zip\",\"label\":\"Ports and Ferry Terminals (OSM), GeoPackage (Geopackage)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/sea_ports/hotosm_slb_sea_ports_osm_shp.zip\",\"label\":\"Ports and Ferry Terminals (OSM), Shapefile (SHP)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/sea_ports/hotosm_slb_sea_ports_osm_geojson.zip\",\"label\":\"Ports and Ferry Terminals (OSM), GeoJSON (GeoJSON)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/sea_ports/hotosm_slb_sea_ports_osm_kml.zip\",\"label\":\"Ports and Ferry Terminals (OSM), KML (KML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/_layers/osm/sea_ports.parquet\",\"label\":\"Ports and Ferry Terminals (OSM), GeoParquet (GeoParquet)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/sea_ports/hotosm_slb_sea_ports_osm.pmtiles\",\"label\":\"Ports and Ferry Terminals (OSM), Vector Tiles (PMTiles) (PMTiles)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/sea_ports/hotosm_slb_sea_ports_osm_metadata.json\",\"label\":\"Ports and Ferry Terminals (OSM), STAC Collection (JSON)\"}],\"https://github.com/protomaps/PMTiles\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/SLB/sea_ports/hotosm_slb_sea_ports_osm.pmtiles\"}"

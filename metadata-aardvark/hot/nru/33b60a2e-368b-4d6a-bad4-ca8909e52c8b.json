@@ -1,7 +1,7 @@
 {
   "id": "hdx-33b60a2e-368b-4d6a-bad4-ca8909e52c8b",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-03T09:30:03Z",
+  "gbl_mdModified_dt": "2027-01-02T06:43:37Z",
   "dct_title_s": "Buildings of Naoero",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -31,10 +31,10 @@
   "locn_geometry": "ENVELOPE(166.9, 166.96, -0.49, -0.56)",
   "dcat_bbox": "ENVELOPE(166.9, 166.96, -0.49, -0.56)",
   "dct_temporal_sm": [
-    "2026"
+    "2027"
   ],
   "gbl_indexYear_im": [
-    2026
+    2027
   ],
   "dct_format_s": "HTML",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hotosm_nru_buildings\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/NRU/buildings/hotosm_nru_buildings_report.html\",\"label\":\"Buildings, Data Quality Report (HTML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/NRU/buildings/hotosm_nru_buildings_osm_gpkg.zip\",\"label\":\"Buildings (OSM), GeoPackage (Geopackage)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/NRU/buildings/hotosm_nru_buildings_osm_shp.zip\",\"label\":\"Buildings (OSM), Shapefile (SHP)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/NRU/_layers/osm/buildings.parquet\",\"label\":\"Buildings (OSM), GeoParquet (GeoParquet)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/NRU/buildings/hotosm_nru_buildings_osm.pmtiles\",\"label\":\"Buildings (OSM), Vector Tiles (PMTiles) (PMTiles)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/NRU/buildings/hotosm_nru_buildings_osm_metadata.json\",\"label\":\"Buildings (OSM), STAC Collection (JSON)\"}],\"https://github.com/protomaps/PMTiles\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/NRU/buildings/hotosm_nru_buildings_osm.pmtiles\"}"

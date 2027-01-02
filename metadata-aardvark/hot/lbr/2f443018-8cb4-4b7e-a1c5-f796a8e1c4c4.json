@@ -1,7 +1,7 @@
 {
   "id": "hdx-2f443018-8cb4-4b7e-a1c5-f796a8e1c4c4",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-03T09:10:07Z",
+  "gbl_mdModified_dt": "2027-01-02T04:41:59Z",
   "dct_title_s": "Waterways of Liberia",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,10 +33,10 @@
   "locn_geometry": "ENVELOPE(-11.44, -7.54, 8.54, 4.36)",
   "dcat_bbox": "ENVELOPE(-11.44, -7.54, 8.54, 4.36)",
   "dct_temporal_sm": [
-    "2026"
+    "2027"
   ],
   "gbl_indexYear_im": [
-    2026
+    2027
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/hotosm_lbr_waterways\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/waterways/hotosm_lbr_waterways_report.html\",\"label\":\"Waterways, Data Quality Report (HTML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/waterways/hotosm_lbr_waterways_osm_gpkg.zip\",\"label\":\"Waterways (OSM), GeoPackage (Geopackage)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/waterways/hotosm_lbr_waterways_osm_shp.zip\",\"label\":\"Waterways (OSM), Shapefile (SHP)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/waterways/hotosm_lbr_waterways_osm_geojson.zip\",\"label\":\"Waterways (OSM), GeoJSON (GeoJSON)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/waterways/hotosm_lbr_waterways_osm_kml.zip\",\"label\":\"Waterways (OSM), KML (KML)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/_layers/osm/waterways.parquet\",\"label\":\"Waterways (OSM), GeoParquet (GeoParquet)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/waterways/hotosm_lbr_waterways_osm.pmtiles\",\"label\":\"Waterways (OSM), Vector Tiles (PMTiles) (PMTiles)\"},{\"url\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/waterways/hotosm_lbr_waterways_osm_metadata.json\",\"label\":\"Waterways (OSM), STAC Collection (JSON)\"}],\"https://github.com/protomaps/PMTiles\":\"https://production-raw-data-api.s3.amazonaws.com/ISO3/LBR/waterways/hotosm_lbr_waterways_osm.pmtiles\"}"

@@ -1,7 +1,7 @@
 {
   "id": "hdx-09d5b62a-afda-4ef1-a874-a84ad8dfb074",
   "gbl_mdVersion_s": "Aardvark",
-  "gbl_mdModified_dt": "2026-12-31T10:04:51Z",
+  "gbl_mdModified_dt": "2027-01-01T17:20:10Z",
   "dct_title_s": "Burnt Areas (MODIS)",
   "dct_accessRights_s": "Public",
   "gbl_resourceClass_sm": [
@@ -33,10 +33,11 @@
   "locn_geometry": "ENVELOPE(-180.0, 180.0, 90.0, -90.0)",
   "dcat_bbox": "ENVELOPE(-180.0, 180.0, 90.0, -90.0)",
   "dct_temporal_sm": [
-    "2026"
+    "2026-2027"
   ],
   "gbl_indexYear_im": [
-    2026
+    2026,
+    2027
   ],
   "dct_format_s": "GeoJSON",
   "dct_references_s": "{\"http://schema.org/url\":\"https://data.humdata.org/dataset/copernicus-burnt-areas\",\"http://schema.org/downloadUrl\":[{\"url\":\"https://data.humdata.org/dataset/09d5b62a-afda-4ef1-a874-a84ad8dfb074/resource/84f93aa1-2a9e-4aac-861f-e739ab6876bb/download/copernicus_burnt_areas_modis_last_1d.geojson\",\"label\":\"copernicus_burnt_areas_modis_last_1d.geojson (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/09d5b62a-afda-4ef1-a874-a84ad8dfb074/resource/7a13b043-2265-4a89-a484-aab6d58192fc/download/copernicus_burnt_areas_modis_last_7d.geojson\",\"label\":\"copernicus_burnt_areas_modis_last_7d.geojson (GeoJSON)\"},{\"url\":\"https://data.humdata.org/dataset/09d5b62a-afda-4ef1-a874-a84ad8dfb074/resource/d6127692-1fcb-440a-b035-1ab09d1d5a71/download/copernicus_burnt_areas_modis_last_30d.geojson\",\"label\":\"copernicus_burnt_areas_modis_last_30d.geojson (GeoJSON)\"}],\"http://geojson.org/geojson-spec.html\":\"https://data.humdata.org/dataset/09d5b62a-afda-4ef1-a874-a84ad8dfb074/resource/84f93aa1-2a9e-4aac-861f-e739ab6876bb/download/copernicus_burnt_areas_modis_last_1d.geojson\"}"
